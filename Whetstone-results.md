@@ -57,7 +57,7 @@ _Note: HP C `+O2` is roughly equivalent to GCC `-O1`_
 #### GCC 4.2.3: 100,000 loops
 
 | Options           | Duration       | Rating          |
-|:-----------------:|:--------------:|:---------------:|
+|-------------------|:--------------:|:---------------:|
 | none              | 69 seconds     | 144.9 MWIPS     |
 | `-O1`             | 45 seconds     | 222.2 MWIPS     |
 | `-O2`             | 31 seconds     | 322.6 MWIPS     |
