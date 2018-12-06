@@ -39,3 +39,12 @@ A mid-range Unix workstation released in 1999, based on HP's indigenous PA-8500 
 | `+O3`   | 27 seconds      | 370.4 MWIPS     |
 | `+O4`   | 27 seconds      | 370.4 MWIPS     |
 | `-fast` | **11 seconds**  | **909.1 MWIPS** |
+
+#### GCC 4.2.3: 100,000 loops
+
+| Options  | Duration       | Rating          |
+|:--------:|:--------------:|:---------------:|
+| none     | 69 seconds     | 144.9 MWIPS     |
+| `-O1`    | 45 seconds     | 222.2 MWIPS     |
+| `-O2`    | 31 seconds     | 322.6 MWIPS     |
+| `-O3`    | **26 seconds** | **384.6 MWIPS** |
