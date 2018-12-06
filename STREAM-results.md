@@ -14,11 +14,11 @@ Released in late 2006 as one of Lenovo's first entries into the United States ma
 ### HP VISUALIZE C3000 (9000/785/C3000)
 A mid-range Unix workstation released in 1999, based on HP's indigenous PA-8500 microprocessor with 1 MiB of on-die data cache, 512 KiB of on-die instruction cache and a clock frequency of 400 MHz. The C3000's microprocessor is interfaced to the "Astro" chipset through a 120 MHz Runway+ bus. The particular system tested had 2,560 megabytes of SDRAM, also running at 120 MHz, and was _not_ specifically configured for benchmarking. All tests are performed under HP-UX 11.11 (11i v1).
 
-#### HP C B.11.11.16, `+O3`: 10,000,000 element array
+#### HP C B.11.11.16, `+O4`: 10,000,000 element array
 
 | Copy       | Scale      | Add        | **Triad**      |
 |:----------:|:----------:|:----------:|:--------------:|
-| 724.3 MB/s | 680.8 MB/s | 628.9 MB/s | **617.6 MB/s** |
+| 732.1 MB/s | 681.1 MB/s | 631.6 MB/s | **625.6 MB/s** |
 
 #### GCC 4.2.3, `-O3`: 10,000,000 element array
 
