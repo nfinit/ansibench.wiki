@@ -1,5 +1,11 @@
 This page stores various results obtained from running the LINPACK benchmark included in this package. _Italic_ text distinguishes the best result at a given optimization level (if applicable) while **bold** entries are both the best at their optimization level and the best overall result at that given precision.
 
+## Desktops/Personal Computers
+### Lenovo 3000 J (7387-26U)
+Lenovo's first entry into the United States market under their own name; a fairly average entry-level PC based on AMD's Athlon 64 X2 3800+ microprocessor.
+
+(results coming soon)
+
 ## Workstations
 ### HP VISUALIZE C3000 (9000/785/C3000)
 A mid-range Unix workstation with a five-figure price tag released in 1999, based on HP's indigenous PA-8500 microprocessor with 1 MiB of on-die data cache, 512 KiB of on-die instruction cache and a clock frequency of 400 MHz. The C3000's microprocessor is interfaced to the "Astro" chipset through a 120 MHz Runway+ bus. The particular system tested had 2,560 megabytes of memory, also running at 120 MHz, and was _not_ specifically configured for benchmarking. All tests are performed under HP-UX 11.11 (11i v1).
