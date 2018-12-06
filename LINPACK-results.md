@@ -17,4 +17,4 @@ A mid-range Unix workstation released in 1999, based on HP's indigenous PA-8500 
 | HP C B.11.11.16 | +O4           | 358.645 MFLOPS     | 144.540 MFLOPS     |
 | HP C B.11.11.16 | -fast         | **399.206 MFLOPS** | **147.076 MFLOPS** |
 
-Note that -Ofast is not tested with GCC since it is not available in versions previous to 4.7.
+Note that -Ofast is not tested with GCC since it is not available in versions prior to 4.7.
