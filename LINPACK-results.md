@@ -1,4 +1,4 @@
-This page stores various results obtained from running the LINPACK benchmark included in this package. _Italic_ text distinguishes the best result at a given optimization level (if applicable) while **bold** entries are both the best at their optimization level and the best overall result at that given precision.
+This page stores various results obtained from running the LINPACK benchmark included in this package. **Bold** text indicates the highest result for a given precision.
 
 ## Desktops/Personal Computers
 ### Lenovo 3000 J115 (7387-26U)
@@ -6,15 +6,25 @@ Released in late 2006 as one of Lenovo's first entries into the United States ma
 
 **All results reflect single-threaded execution. This version of LINPACK does not take any advantage of multi-core processors.**
 
-#### 1000 x 1000 matrices
+#### GCC 4.8.5: 100 x 100 matrices
 
-| Compiler        | Options       | Single-precision   | Double-precision   |
-|:---------------:|:-------------:|:------------------:|:------------------:|
-| GCC 4.8.5       | none          | 169.574 MFLOPS     | 159.683 MFLOPS     |
-| GCC 4.8.5       | -O1           | 588.304 MFLOPS     | 368.498 MFLOPS     |
-| GCC 4.8.5       | -O2           | 644.872 MFLOPS     | **374.674 MFLOPS** |
-| GCC 4.8.5       | -O3           | 715.378 MFLOPS     | 352.982 MFLOPS     |
-| GCC 4.8.5       | -Ofast        | **717.291 MFLOPS** | 349.305 MFLOPS     |
+| Options       | Single-precision | Double-precision |
+|:-------------:|:----------------:|:----------------:|
+| none          | 155.954 MFLOPS   | 164.460 MFLOPS   |
+| -O1           | 804.030 MFLOPS   | 952.140 MFLOPS   |
+| -O2           | 1.049 GFLOPS     | **1.005 GFLOPS** |
+| -O3           | 1.234 GFLOPS     | **1.005 GFLOPS** |
+| -Ofast        | **1.304 GFLOPS** | **1.005 GFLOPS** |
+
+#### GCC 4.8.5: 1000 x 1000 matrices
+
+| Options       | Single-precision   | Double-precision   |
+|:-------------:|:------------------:|:------------------:|
+| none          | 169.574 MFLOPS     | 159.683 MFLOPS     |
+| -O1           | 588.304 MFLOPS     | 368.498 MFLOPS     |
+| -O2           | 644.872 MFLOPS     | **374.674 MFLOPS** |
+| -O3           | 715.378 MFLOPS     | 352.982 MFLOPS     |
+| -Ofast        | **717.291 MFLOPS** | 349.305 MFLOPS     |
 
 ## Workstations
 ### HP VISUALIZE C3000 (9000/785/C3000)
