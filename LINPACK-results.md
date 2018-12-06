@@ -1,7 +1,25 @@
 This page stores various results obtained from running the LINPACK benchmark included in this package. **Bold** text indicates the highest result for a given precision.
 
+## Laptops/Portables
+### Dell Latitude E6420
+
+The E6420 is a midrange 14-inch business notebook introduced in early 2012, this particular configuration features Intel's dual-core, hyperthreaded Core i5 "Sandy Bridge" microprocessor with 32+32 KiB per-core instruction and data caches, 256 KiB per-core second level cache, a 3 MiB shared tertiary cache and a standard 2.6 GHz clock and maximum frequency of 3.3 GHz. All models of the E6420 are built around Intel's QM67 express chipset, connected to the system processor through a 5 GT/s Direct Media Interface. This system is configured with 4 GiB of DDR3 SDRAM clocked at 667 MHz (for 1333 MT/s data rate) and directly interfaced to the processor's on-die memory controller. All tests are performed under CentOS 7.5.1804 on a system not specifically configured for benchmarking.
+
+**All results reflect single-threaded execution. This version of LINPACK does not take any advantage of multi-core and multi-threaded processors.**
+
+#### GCC 4.8.5: 100 x 100 matrices
+
+| Options  | Single-precision | Double-precision |
+|:--------:|:----------------:|:----------------:|
+| none     | 583.570 MFLOPS   | 580.643 MFLOPS   |
+| `-O1`    | 1.809 GFLOPS     | 1.886 GFLOPS     |
+| `-O2`    | 2.407 GFLOPS     | 2.160 GFLOPS     |
+| `-O3`    | **3.112 GFLOPS** | **2.731 GFLOPS** |
+| `-Ofast` | 2.731 GFLOPS     | 2.412 GFLOPS     |
+
 ## Desktops/Personal Computers
 ### Lenovo 3000 J115 (7387-26U)
+
 Released in late 2006 as one of Lenovo's first entries into the United States market under their own name; a fairly average entry-level PC built around AMD's dual-core Athlon 64 X2 microprocessor with 64+64 KiB shared instruction and data caches, 512 KiB per-core second level cache and a 2 GHz clock frequency (model 3800+). The 3000 J115 employs NVIDIA's nForce 410 chipset, which connects to the system processor through a 1 GHz HyperTransport bus. This system is configured with 1 GiB of DDR2 SDRAM clocked at 266 MHz (for 533 MT/s data rate) and directly interfaced to the Athlon 64 X2's on-die memory controller. All tests are performed under CentOS 7.5.1804 on a system not specifically configured for benchmarking.
 
 **All results reflect single-threaded execution. This version of LINPACK does not take any advantage of multi-core processors.**
