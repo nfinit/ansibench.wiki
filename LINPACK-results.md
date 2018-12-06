@@ -41,4 +41,13 @@ A mid-range Unix workstation with a five-figure price tag released in 1999, base
 | +O4     | 144.725 MFLOPS     | 148.284 MFLOPS       |
 | -fast   | **291.785 MFLOPS** | **235.709 MFLOPS**   |
 
-Note that -Ofast is not tested with GCC since it is not available in versions prior to 4.7.
+#### HP C B.11.11.16: 1000 x 1000 matrices
+
+| Options | Single-precision   | Double-precision     |
+|:-------:|:------------------:|:--------------------:|
+| none    | 39.731 MFLOPS      | 40.256 MFLOPS        |
+| +O1     | 40.844 MFLOPS      | 47.363 MFLOPS        |
+| +O2     | 349.761 MFLOPS     | 147.037 MFLOPS       |
+| +O3     | 364.493 MFLOPS     | 148.542 MFLOPS       |
+| +O4     | 357.689 MFLOPS     | 148.707 MFLOPS       |
+| -fast   | **396.844 MFLOPS** | **150.542 MFLOPS**   |
