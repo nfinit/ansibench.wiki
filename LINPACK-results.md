@@ -1,14 +1,16 @@
 This page stores various results obtained from running the LINPACK benchmark included in this package. _Italic_ text distinguishes the best result at a given optimization level (if applicable) while **bold** entries are both the best at their optimization level and the best overall result at that given precision.
 
 ## Desktops/Personal Computers
-### Lenovo 3000 J (7387-26U)
-Lenovo's first entry into the United States market under their own name; a fairly average entry-level PC based on AMD's Athlon 64 X2 3800+ microprocessor.
+### Lenovo 3000 J115 (7387-26U)
+Released in late 2006 as one of Lenovo's first entries into the United States market under their own name; a fairly average entry-level PC built around AMD's Athlon 64 X2 microprocessor with 64+64 KiB shared instruction and data caches, 512 KiB per-core second level cache and a 2 GHz clock frequency (model 3800+). The 3000 J115 employs NVIDIA's nForce 410 chipset, which connects to the system processor through a 1 GHz HyperTransport bus. This system is configured with 1 GiB of DDR2 SDRAM clocked at 266 MHz (for 533 MT/s data rate) and directly interfaced to the Athlon 64 X2's on-die memory controller. All tests are performed under CentOS 7.5.1804.
+
+**All results reflect single-threaded execution. This version of LINPACK does not take any advantage of multi-core processors.**
 
 (results coming soon)
 
 ## Workstations
 ### HP VISUALIZE C3000 (9000/785/C3000)
-A mid-range Unix workstation with a five-figure price tag released in 1999, based on HP's indigenous PA-8500 microprocessor with 1 MiB of on-die data cache, 512 KiB of on-die instruction cache and a clock frequency of 400 MHz. The C3000's microprocessor is interfaced to the "Astro" chipset through a 120 MHz Runway+ bus. The particular system tested had 2,560 megabytes of memory, also running at 120 MHz, and was _not_ specifically configured for benchmarking. All tests are performed under HP-UX 11.11 (11i v1).
+A mid-range Unix workstation with a five-figure price tag released in 1999, based on HP's indigenous PA-8500 microprocessor with 1 MiB of on-die data cache, 512 KiB of on-die instruction cache and a clock frequency of 400 MHz. The C3000's microprocessor is interfaced to the "Astro" chipset through a 120 MHz Runway+ bus. The particular system tested had 2,560 megabytes of SDRAM, also running at 120 MHz, and was _not_ specifically configured for benchmarking. All tests are performed under HP-UX 11.11 (11i v1).
 
 #### 1000 x 1000 matrices
 
