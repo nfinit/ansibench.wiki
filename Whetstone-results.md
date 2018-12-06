@@ -24,7 +24,7 @@ Released in late 2006 as one of Lenovo's first entries into the United States ma
 | `-O2`    | 137 seconds | 729.9 MWIPS |
 | `-O3`    | 136 seconds | 735.3 MWIPS |
 
-_Note: `-Ofast` omitted due to over-optimization affecting program output_
+_Note: `-Ofast` omitted due to possible over-optimization affecting program output_
 
 ## Workstations
 ### HP VISUALIZE C3000 (9000/785/C3000)
