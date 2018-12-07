@@ -1,7 +1,7 @@
 This page stores various results obtained from running the STREAM benchmark included in this package. **Bold** text indicates the best result in a given category.
 
 _Jump to: [Laptops and Portables](https://github.com/nfinit/ansibench/wiki/STREAM-results#laptops-and-portables), 
-          [Desktops/PCs](https://github.com/nfinit/ansibench/wiki/STREAM-results##desktopspersonal-computers), 
+          [Desktops/PCs](https://github.com/nfinit/ansibench/wiki/STREAM-results#desktopspersonal-computers), 
           [Workstations](https://github.com/nfinit/ansibench/wiki/STREAM-results#workstations)_
 
 ## Laptops and Portables
