@@ -1,6 +1,31 @@
 This page stores various results obtained from running the LINPACK benchmark included in this package. **Bold** text indicates the highest result for a given precision.
 
 ## Laptops/Portables
+### Panasonic ToughBook U1
+The ToughBook U1 is a unique and highly ruggedized UMPC released by Panasonic in 2008, and built around Intel's hyper-threaded "Silverthorne" Atom microprocessor, featuring a 32 KiB instruction cache and a 24 KiB data cache, along with a unified 512 KiB secondary cache. The Z520 model featured in the U1 has a 1.33 GHz clock frequency, and is connected to an Intel US15W System Controller Hub using a 533 MHz front-side bus. The US15W SCH features an integrated memory controller connected to 1 GiB of on-board DDR2 memory, likely with 533 MT/s data rate, though 400 MT/s is possible. All tests are performed under Windows XP with the Cygwin environment, on a system not specifically configured for benchmarking.
+
+#### GCC 5.4.0: 100 x 100 matrices
+
+| Options  | Single-precision   | Double-precision   |
+|:--------:|:------------------:|:------------------:|
+| none     | 48.319 MFLOPS      | 48.656 MFLOPS      |
+| `-O1`    | 163.421 MFLOPS     | 160.663 MFLOPS     |
+| `-O2`    | 152.214 MFLOPS     | 152.728 MFLOPS     |
+| `-O3`    | **169.706 MFLOPS** | **165.363 MFLOPS** |
+| `-Ofast` | 160.667 MFLOPS     | 160.949 MFLOPS     |
+
+#### GCC 5.4.0: 1000 x 1000 matrices
+
+| Options  | Single-precision   | Double-precision   |
+|:--------:|:------------------:|:------------------:|
+| none     | 50.978 MFLOPS      | 49.399 MFLOPS      |
+| `-O1`    | 162.586 MFLOPS     | 145.276 MFLOPS     |
+| `-O2`    | 160.025 MFLOPS     | **146.818 MFLOPS** |
+| `-O3`    | **163.737 MFLOPS** | 144.105 MFLOPS     |
+| `-Ofast` | 157.878 MFLOPS     | 140.956 MFLOPS     |
+
+---
+
 ### Dell Latitude E6420
 
 The E6420 is a midrange 14-inch business notebook introduced in early 2012, this particular configuration features Intel's dual-core, hyperthreaded Core i5 "Sandy Bridge" microprocessor with 32+32 KiB per-core instruction and data caches, 256 KiB per-core second level cache, a 3 MiB shared tertiary cache and a standard 2.6 GHz clock and maximum frequency of 3.3 GHz. All models of the E6420 are built around Intel's QM67 express chipset, connected to the system processor through a 5 GT/s Direct Media Interface. This system is configured with 4 GiB of DDR3 SDRAM clocked at 667 MHz (for 1333 MT/s data rate) and directly interfaced to the processor's on-die memory controller. All tests are performed under CentOS 7.5.1804 on a system not specifically configured for benchmarking.
