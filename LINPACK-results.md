@@ -31,8 +31,7 @@ The ToughBook U1 is a unique and highly ruggedized UMPC released by Panasonic in
 ---
 
 ### Dell Latitude E6420
-
-The E6420 is a midrange 14-inch business notebook introduced in early 2012, this particular configuration features Intel's dual-core, hyperthreaded Core i5 "Sandy Bridge" microprocessor with 32+32 KiB per-core instruction and data caches, 256 KiB per-core second level cache, a 3 MiB shared tertiary cache and a standard 2.6 GHz clock and maximum frequency of 3.3 GHz. All models of the E6420 are built around Intel's QM67 express chipset, connected to the system processor through a 5 GT/s Direct Media Interface. This system is configured with 4 GiB of DDR3 SDRAM clocked at 667 MHz (for 1333 MT/s data rate) and directly interfaced to the processor's on-die memory controller. All tests are performed under CentOS 7.5.1804 on a system not specifically configured for benchmarking.
+The E6420 is a midrange 14-inch business notebook introduced in early 2012, this particular configuration features Intel's dual-core, hyper-threaded Core i5 "Sandy Bridge" microprocessor with 32+32 KiB per-core instruction and data caches, 256 KiB per-core second level cache, a 3 MiB shared tertiary cache and a standard 2.6 GHz clock and maximum frequency of 3.3 GHz. All models of the E6420 are built around Intel's QM67 express chipset, connected to the system processor through a 5 GT/s Direct Media Interface. This system is configured with 4 GiB of DDR3 SDRAM clocked at 667 MHz (for 1333 MT/s data rate) and directly interfaced to the processor's on-die memory controller. All tests are performed under CentOS 7.5.1804 on a system not specifically configured for benchmarking.
 
 **All results reflect single-threaded execution. This version of LINPACK does not take any advantage of multi-core and multi-threaded processors.**
 
@@ -45,6 +44,16 @@ The E6420 is a midrange 14-inch business notebook introduced in early 2012, this
 | `-O2`    | 2.407 GFLOPS     | 2.160 GFLOPS     |
 | `-O3`    | **3.112 GFLOPS** | **2.731 GFLOPS** |
 | `-Ofast` | 2.731 GFLOPS     | 2.412 GFLOPS     |
+
+#### GCC 4.8.5: 1000 x 1000 matrices
+
+| Options  | Single-precision | Double-precision |
+|:--------:|:----------------:|:----------------:|
+| none     | 696.797 MFLOPS   | 668.994 MFLOPS   |
+| `-O1`    | 2.395 GFLOPS     | 2.108 GFLOPS     |
+| `-O2`    | 3.312 GFLOPS     | **2.579 GFLOPS** |
+| `-O3`    | **3.364 GFLOPS** | 2.473 GFLOPS     |
+| `-Ofast` | 3.353 GFLOPS     | 2.353 GFLOPS     |
 
 ## Desktops/Personal Computers
 ### Lenovo 3000 J115 (7387-26U)
