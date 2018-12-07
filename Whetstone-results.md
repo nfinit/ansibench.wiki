@@ -4,6 +4,16 @@ This page stores various results obtained from running the Whetstone benchmark i
 ### Panasonic ToughBook U1
 The ToughBook U1 is a unique and highly ruggedized UMPC released by Panasonic in 2008, and built around Intel's then-novel "Silverthorne" Atom microprocessor, featuring a 32 KiB instruction cache and a 24 KiB data cache, along with a unified 512 KiB secondary cache. The Z520 model featured in the U1 has a 1.33 GHz clock frequency, and is connected to an Intel US15W System Controller Hub using a 533 MHz front-side bus. The US15W SCH features an integrated memory controller connected to 1 GiB of on-board DDR2 memory, likely with 533 MT/s data rate, though 400 MT/s is possible. All tests are performed under Windows XP with the Cygwin environment, on a system not specifically configured for benchmarking.
 
+#### GCC 5.4.0: 100,000 loops
+
+| Options  | Duration      | Rating           |
+|:--------:|:-------------:|:----------------:|
+| none     | 31 seconds    | 322.6 MWIPS      |
+| `-O1`    | 26 seconds    | 384.6 MWIPS      |
+| `-O2`    | 15 seconds    | 666.7 MWIPS      |
+| `-O3`    | 14 seconds    | 714.3 MWIPS      |
+| `-Ofast` | **6 seconds** | **1666.7 MWIPS** |
+
 #### GCC 5.4.0: 1,000,000 loops
 
 | Options | Duration         | Rating          |
@@ -12,7 +22,7 @@ The ToughBook U1 is a unique and highly ruggedized UMPC released by Panasonic in
 | `-O1`   | 779 seconds      | 128.4 MWIPS     |
 | `-O2`   | 686 seconds      | 145.8 MWIPS     |
 | `-O3`   | 633 seconds      | 158.0 MWIPS     |
-| `-fast` | **281 seconds**  | **355.9 MWIPS** |
+| `-Ofast` | **281 seconds** | **355.9 MWIPS** |
 
 ## Desktops/Personal Computers
 ### Lenovo 3000 J115 (7387-26U)
