@@ -1,7 +1,7 @@
 This page stores various results obtained from running the Whetstone benchmark included in this package. **Bold** text indicates the best result from a given compiler.
 
 _Jump to: [Laptops and Portables](https://github.com/nfinit/ansibench/wiki/Whetstone-results#laptops-and-portables), 
-          [Desktops/PCs](https://github.com/nfinit/ansibench/wiki/Whetstone-results##desktopspersonal-computers), 
+          [Desktops/PCs](https://github.com/nfinit/ansibench/wiki/Whetstone-results#desktopspersonal-computers), 
           [Workstations](https://github.com/nfinit/ansibench/wiki/Whetstone-results#workstations)_
 
 ## Laptops and Portables
