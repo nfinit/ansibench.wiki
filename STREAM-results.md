@@ -14,6 +14,8 @@ The ToughBook U1 is a unique and highly ruggedized UMPC released by Panasonic in
 |:----------:|:----------:|:----------:|:--------------:|
 | 1.506 GB/s | 1.506 GB/s | 1.746 GB/s | **1.746 GB/s** |
 
+---
+
 ### Dell Latitude E6420
 The E6420 is a midrange 14-inch business notebook introduced in early 2012, this particular configuration features Intel's dual-core, hyper-threaded Core i5 "Sandy Bridge" microprocessor with 32+32 KiB per-core instruction and data caches, 256 KiB per-core second level cache, a 3 MiB shared tertiary cache and a standard 2.6 GHz clock and maximum frequency of 3.3 GHz. All models of the E6420 are built around Intel's QM67 express chipset, connected to the system processor through a 5 GT/s Direct Media Interface. This system is configured with 4 GiB of DDR3 SDRAM clocked at 667 MHz (for 1333 MT/s data rate) and directly interfaced to the processor's on-die memory controller. All tests are performed under CentOS 7.5.1804 on a system not specifically configured for benchmarking.
 
