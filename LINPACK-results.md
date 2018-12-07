@@ -1,7 +1,7 @@
 This page stores various results obtained from running the LINPACK benchmark included in this package. **Bold** text indicates the highest result for a given precision.
 
-_Jump to: [Laptops and Portables](https://github.com/nfinit/ansibench/wiki/LINPACK-results#laptopsandportables), 
-          [Desktops and PCs](https://github.com/nfinit/ansibench/wiki/LINPACK-results#desktopsandpersonalcomputers), 
+_Jump to: [Laptops and Portables](https://github.com/nfinit/ansibench/wiki/LINPACK-results#laptops-and-portables), 
+          [Desktops/PCs](https://github.com/nfinit/ansibench/wiki/LINPACK-results#desktopspersonal-computers), 
           [Workstations](https://github.com/nfinit/ansibench/wiki/LINPACK-results#workstations)_
 
 ## Laptops and Portables
@@ -46,7 +46,7 @@ The E6420 is a midrange 14-inch business notebook introduced in early 2012, this
 | `-O3`    | **3.112 GFLOPS** | **2.731 GFLOPS** |
 | `-Ofast` | 2.731 GFLOPS     | 2.412 GFLOPS     |
 
-## Desktops and Personal Computers
+## Desktops/Personal Computers
 ### Lenovo 3000 J115 (7387-26U)
 
 Released in late 2006 as one of Lenovo's first entries into the United States market under their own name; a fairly average entry-level PC built around AMD's dual-core Athlon 64 X2 microprocessor with 64+64 KiB shared instruction and data caches, 512 KiB per-core second level cache and a 2 GHz clock frequency (model 3800+). The 3000 J115 employs NVIDIA's nForce 410 chipset, which connects to the system processor through a 1 GHz HyperTransport bus. This system is configured with 1 GiB of DDR2 SDRAM clocked at 266 MHz (for 533 MT/s data rate) and directly interfaced to the Athlon 64 X2's on-die memory controller. All tests are performed under CentOS 7.5.1804 on a system not specifically configured for benchmarking.
