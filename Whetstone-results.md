@@ -6,7 +6,7 @@ _Jump to: [Laptops and Portables](https://github.com/nfinit/ansibench/wiki/Whets
 
 ## Laptops and Portables
 ### Panasonic ToughBook U1
-The ToughBook U1 is a unique and highly ruggedized UMPC released by Panasonic in 2008, and built around Intel's hyper-threaded "Silverthorne" Atom microprocessor, featuring a 32 KiB instruction cache and a 24 KiB data cache, along with a unified 512 KiB secondary cache. The Z520 model featured in the U1 has a 1.33 GHz clock frequency, and is connected to an Intel US15W System Controller Hub using a 533 MHz front-side bus. The US15W SCH features an integrated memory controller connected to 1 GiB of on-board DDR2 memory, likely with 533 MT/s data rate, though 400 MT/s is possible. All tests are performed under Windows XP with the Cygwin environment, on a system not specifically configured for benchmarking.
+The ToughBook U1 is a unique and highly ruggedized UMPC released by Panasonic in 2008, and built around Intel's hyper-threaded "Silverthorne" Atom microprocessor, featuring a 32 KiB instruction cache and a 24 KiB data cache, along with a unified 512 KiB secondary cache. The Z520 model featured in the U1 has a 1.33 GHz clock frequency. All tests are performed under Windows XP with the Cygwin environment, on a system not specifically configured for benchmarking.
 
 #### GCC 5.4.0: 100,000 loops
 
@@ -27,6 +27,30 @@ The ToughBook U1 is a unique and highly ruggedized UMPC released by Panasonic in
 | `-O2`   | 686 seconds      | 145.8 MWIPS     |
 | `-O3`   | 633 seconds      | 158.0 MWIPS     |
 | `-Ofast` | **281 seconds** | **355.9 MWIPS** |
+
+### Dell Latitude E6420
+The E6420 is a midrange 14-inch business notebook introduced in early 2012, this particular configuration features Intel's dual-core, hyper-threaded Core i5 "Sandy Bridge" microprocessor with 32+32 KiB per-core instruction and data caches, 256 KiB per-core second level cache, a 3 MiB shared tertiary cache and a standard 2.6 GHz clock and maximum frequency of 3.3 GHz. All tests are performed under CentOS 7.5.1804 on a system not specifically configured for benchmarking.
+
+#### GCC 4.8.5: 500,000 loops
+
+| Options  | Duration       | Rating           |
+|:--------:|:--------------:|:----------------:|
+| none     | 17 seconds     | 2941.2 MWIPS     |
+| `-O1`    | 13 seconds     | 3846.2 MWIPS     |
+| `-O2`    | **10 seconds** | **5000.0 MWIPS** |
+| `-O3`    | 11 seconds     | 4545.5 MWIPS     |
+
+#### GCC 4.8.5: 1,000,000 loops
+
+| Options  | Duration       | Rating           |
+|:--------:|:--------------:|:----------------:|
+| none     | 48 seconds     | 2083.3 MWIPS     |
+| `-O1`    | 39 seconds     | 2564.1 MWIPS     |
+| `-O2`    | **35 seconds** | **2857.1 MWIPS** |
+| `-O3`    | **35 seconds** | **2857.1 MWIPS** |
+
+_Note: 100,000 loop results omitted due to possible inaccuracy_
+_Note: `-Ofast` omitted due to possible over-optimization affecting program output_
 
 ## Desktops/Personal Computers
 ### Lenovo 3000 J115 (7387-26U)
