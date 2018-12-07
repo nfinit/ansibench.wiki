@@ -1,5 +1,19 @@
 This page stores various results obtained from running the Whetstone benchmark included in this package. **Bold** text indicates the best result from a given compiler.
 
+## Laptops/Portables
+### Panasonic ToughBook U1
+The ToughBook U1 is a unique and highly ruggedized UMPC released by Panasonic in 2008, and built around Intel's then-novel "Silverthorne" Atom microprocessor, featuring a 32 KiB instruction cache and a 24 KiB data cache, along with a unified 512 KiB secondary cache. The Z520 model featured in the U1 has a 1.33 GHz clock frequency, and is connected to an Intel US15W System Controller Hub using a 533 MHz front-side bus. The US15W SCH features an integrated memory controller connected to 1 GiB of on-board DDR2 memory, likely with 533 MT/s data rate, though 400 MT/s is possible. All tests are performed under Windows XP with the Cygwin environment, on a system not specifically configured for benchmarking.
+
+#### GCC 5.4.0: 1,000,000 loops
+
+| Options | Duration         | Rating          |
+|:-------:|:----------------:|:---------------:|
+| none    | 1292 seconds     | 77.4 MWIPS      |
+| `-O1`   | 779 seconds      | 128.4 MWIPS     |
+| `-O2`   | 686 seconds      | 145.8 MWIPS     |
+| `-O3`   | 633 seconds      | 158.0 MWIPS     |
+| `-fast` | **281 seconds**  | **355.9 MWIPS** |
+
 ## Desktops/Personal Computers
 ### Lenovo 3000 J115 (7387-26U)
 Released in late 2006 as one of Lenovo's first entries into the United States market under their own name; a fairly average entry-level PC built around AMD's dual-core Athlon 64 X2 microprocessor with 64+64 KiB shared instruction and data caches, 512 KiB per-core second level cache and a 2 GHz clock frequency (model 3800+). All tests are performed under CentOS 7.5.1804 on a system not specifically configured for benchmarking.
@@ -8,21 +22,21 @@ Released in late 2006 as one of Lenovo's first entries into the United States ma
 
 #### GCC 4.8.5: 250,000 loops
 
-| Options  | Duration    | Rating       |
-|:--------:|:-----------:|:------------:|
-| none     | 16 seconds  | 1562.5 MWIPS |
-| `-O1`    | 10 seconds  | 2500.0 MWIPS |
-| `-O2`    | 7 seconds   | 3571.4 MWIPS |
-| `-O3`    | 6 seconds   | 4166.7 MWIPS |
+| Options  | Duration      | Rating           |
+|:--------:|:-------------:|:----------------:|
+| none     | 16 seconds    | 1562.5 MWIPS     |
+| `-O1`    | 10 seconds    | 2500.0 MWIPS     |
+| `-O2`    | 7 seconds     | 3571.4 MWIPS     |
+| `-O3`    | **6 seconds** | **4166.7 MWIPS** |
 
 #### GCC 4.8.5: 1,000,000 loops
 
-| Options  | Duration    | Rating      |
-|:--------:|:-----------:|:-----------:|
-| none     | 196 seconds | 510.2 MWIPS |
-| `-O1`    | 151 seconds | 662.3 MWIPS |
-| `-O2`    | 137 seconds | 729.9 MWIPS |
-| `-O3`    | 136 seconds | 735.3 MWIPS |
+| Options  | Duration        | Rating          |
+|:--------:|:---------------:|:---------------:|
+| none     | 196 seconds     | 510.2 MWIPS     |
+| `-O1`    | 151 seconds     | 662.3 MWIPS     |
+| `-O2`    | 137 seconds     | 729.9 MWIPS     |
+| `-O3`    | **136 seconds** | **735.3 MWIPS** |
 
 _Note: `-Ofast` omitted due to possible over-optimization affecting program output_
 
