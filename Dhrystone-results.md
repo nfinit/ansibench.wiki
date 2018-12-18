@@ -6,7 +6,7 @@ _Jump to: [Workstations](https://github.com/nfinit/ansibench/wiki/Dhrystone-resu
 ### HP VISUALIZE C3000 (9000/785/C3000)
 A mid-range Unix workstation released in 1999, based on HP's indigenous PA-8500 microprocessor with 1 MiB of on-die data cache, 512 KiB of on-die instruction cache and a clock frequency of 400 MHz. All tests are performed under HP-UX 11.11 (11i v1) on a system not specifically configured for benchmarking.
 
-The differences in performance between Dhrystone run with and without register variables is minimal or identical, likely due to the PA-8500's large number of general-purpose registers (32 general-purpose and 32 floating-point) and spacious on-die caches.
+The differences in performance between Dhrystone run with and without register variables is minimal, likely due to the PA-8500's large number of general-purpose registers (32 general-purpose and 32 floating-point) and spacious on-die caches.
 
 #### HP C B.11.11.16: 50,000,000 loops, without register variables
 | Options | Dhrystones/second | VAX MIPS    |
