@@ -141,7 +141,7 @@ The particular example tested was equipped with dual 200 MHz Pentium Pro micropr
 #### Microsoft Visual C++ 5.0: 100 x 100 matrices
 
 | Options                             | Single-precision | Double-precision |
-|:-----------------------------------:|:----------------:|:----------------:|
+|:------------------------------------|:-----------------|:-----------------|
 | No optimizations                    | 20.012 MFLOPS    | 18.091 MFLOPS    |
 | Full optimization, 80486 code       | 59.081 MFLOPS    | 48.319 MFLOPS    |
 | Full optimization, Pentium code     | 62.270 MFLOPS    | 45.227 MFLOPS    |
@@ -151,7 +151,7 @@ The particular example tested was equipped with dual 200 MHz Pentium Pro micropr
 #### Microsoft Visual C++ 5.0: 1000 x 1000 matrices
 
 | Options                             | Single-precision | Double-precision |
-|:-----------------------------------:|:----------------:|:----------------:|
+|:------------------------------------|:-----------------|:-----------------|
 | No optimizations                    | 19.404 MFLOPS    | 11.989 MFLOPS    |
 | Full optimization, 80486 code       | 31.472 MFLOPS    | 13.396 MFLOPS    |
 | Full optimization, Pentium code     | 31.558 MFLOPS    | 13.413 MFLOPS    |
