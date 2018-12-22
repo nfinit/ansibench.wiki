@@ -129,3 +129,23 @@ _Note: `-Ofast` is only available in GCC >=4.7_
 | `-fast` | **396.844 MFLOPS** | **150.542 MFLOPS**   |
 
 _Note: HP C `+O2` is roughly equivalent to GCC `-O1`_
+
+## Non-Unix Workstations
+The following results are from workstations not running a Unix-like operating system, compatibility environment or otherwise lacking the proper accommodations to build the LINPACK sources provided in this package as-is. Source/build tweaks are noted on a per-system basis.
+
+### HP Vectra XU 6/200
+The Vectra XU 6/200 was first released in early 1996, succeeding the XU 6/150 as the pinnacle of the Vectra line and HP's PC-compatible systems overall, built around one or two Intel Pentium Pro microprocessors with 8+8 KiB instruction and data caches, 256 or 512 KiB of off-die, on-package full-speed secondary cache and clock frequencies of 200 MHz. The system processors are interfaced to Intel's 440FX "Natoma" chipset through a 66 MHz front-side bus.
+
+The particular example tested was equipped with dual 200 MHz Pentium Pro microprocessors with 512 KiB secondary caches and 128 MiB of memory running at 66 MHz. This system was freshly configured, but not specifically customized for optimal benchmark performance. All tests are performed under Windows NT 4.0, service pack 6.
+
+#### Microsoft Visual C++ 5.0: 100 x 100 matrices
+
+| Options                                   | Single-precision | Double-precision |
+|:-----------------------------------------:|:----------------:|:----------------:|
+| No optimizations, blended code generation | 19.099 MFLOPS    | 18.076 MFLOPS    |
+
+#### Microsoft Visual C++ 5.0: 1000 x 1000 matrices
+
+| Options                                   | Single-precision | Double-precision |
+|:-----------------------------------------:|:----------------:|:----------------:|
+| No optimizations, blended code generation | 19.283 MFLOPS    | 12.030 MFLOPS    |
