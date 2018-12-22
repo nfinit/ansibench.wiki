@@ -158,3 +158,5 @@ The particular example tested was equipped with dual 200 MHz Pentium Pro micropr
 | Full optimization, Pentium code     | 31.558 MFLOPS    | 13.413 MFLOPS    |
 | Full optimization, Pentium Pro code | 31.561 MFLOPS    | 13.413 MFLOPS    |
 | Full optimization, blended code     | 31.469 MFLOPS    | 13.296 MFLOPS    |
+
+_Build notes: No modifications to the LINPACK sources are required for Visual C++ 5.0, but build configurations were used instead of the standard makefile. These configurations were derived from the default `Win32 Debug` configuration with optimizations added as needed._
