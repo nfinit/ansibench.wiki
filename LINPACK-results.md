@@ -142,7 +142,8 @@ The particular example tested was equipped with dual 200 MHz Pentium Pro micropr
 
 | Options                             | Single-precision | Double-precision |
 |:-----------------------------------:|:----------------:|:----------------:|
-| No optimizations, 80486 code        | 20.012 MFLOPS    | 18.091 MFLOPS    |
+| No optimizations                    | 20.012 MFLOPS    | 18.091 MFLOPS    |
+| Full optimization, 80486 code       | 59.081 MFLOPS    | 48.319 MFLOPS    |
 | Full optimization, Pentium code     | 62.270 MFLOPS    | 45.227 MFLOPS    |
 | Full optimization, Pentium Pro code | 65.737 MFLOPS    | 48.319 MFLOPS    | 
 | Full optimization, blended code     | 67.138 MFLOPS    | 48.319 MFLOPS    |
@@ -151,7 +152,8 @@ The particular example tested was equipped with dual 200 MHz Pentium Pro micropr
 
 | Options                             | Single-precision | Double-precision |
 |:-----------------------------------:|:----------------:|:----------------:|
-| No optimizations, 80486 code        | 19.404 MFLOPS    | 11.989 MFLOPS    |
+| No optimizations                    | 19.404 MFLOPS    | 11.989 MFLOPS    |
+| Full optimization, 80486 code       | 31.472 MFLOPS    | 13.396 MFLOPS    |
 | Full optimization, Pentium code     | 31.558 MFLOPS    | 13.413 MFLOPS    |
 | Full optimization, Pentium Pro code | 31.561 MFLOPS    | 13.413 MFLOPS    |
 | Full optimization, blended code     | 31.469 MFLOPS    | 13.296 MFLOPS    |
