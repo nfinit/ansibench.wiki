@@ -1,9 +1,33 @@
 This page stores various results obtained from running the LINPACK benchmark included in this package. **Bold** text indicates the highest result for a given precision.
 
-_Jump to: [Laptops and Portables](https://github.com/nfinit/ansibench/wiki/LINPACK-results#laptops-and-portables), 
+_Jump to: [Embedded Systems](https://github.com/nfinit/ansibench/wiki/LINPACK-results#embedded-systems), 
+          [Laptops and Portables](https://github.com/nfinit/ansibench/wiki/LINPACK-results#laptops-and-portables), 
           [Desktops/PCs](https://github.com/nfinit/ansibench/wiki/LINPACK-results#desktopspersonal-computers), 
           [Workstations](https://github.com/nfinit/ansibench/wiki/LINPACK-results#workstations)
           [ (+non-unix)](https://github.com/nfinit/ansibench/wiki/LINPACK-results#non-unix-workstations)_
+
+## Embedded Systems
+### HP t5325
+The t5325 is a miniscule low-power thin client unveiled by HP in late 2009, designed around a Marvell Kirkwood 88F6281 system-on-a-chip implementing a Marvell designed ARMv5TE-compliant "Sheeva" processor core clocked at 1.2 GHz with independent 16 KiB instruction and data caches and a 256 KiB unified secondary cache. The Sheeva core is connected to an internal 800 MT/s DDR2 memory controller through a 64-bit internal data bus, which interfaces to 512 MiB of off-chip DDR2 memory with a 16-bit interface. All tests are performed under the HP "ThinPro" operating system, a lightly customized variant of Debian Lenny, on a system not specifically configured for benchmarking.
+
+#### GCC 4.2: 100 x 100 matrices
+
+| Options           | Single-precision  | Double-precision  |
+|:-----------------:|:-----------------:|:-----------------:|
+| none              | 14.101 MFLOPS     | 9.319 MFLOPS      |
+| `-O1`             | 18.844 MFLOPS     | 11.537 MFLOPS     |
+| `-O2`             | **19.003 MFLOPS** | 11.778 MFLOPS     |
+| `-O3`             | 18.650 MFLOPS     | **11.902 MFLOPS** |
+| `-O3 -ffast-math` | 18.384 MFLOPS     | 11.839 MFLOPS     |
+
+#### GCC 4.2: 1000 x 1000 matrices
+
+| Options           | Single-precision  | Double-precision  |
+|:-----------------:|:-----------------:|:-----------------:|
+| none              | 13.787 MFLOPS     | 9.422 MFLOPS      |
+| `-O1`             | 18.009 MFLOPS     | 11.185 MFLOPS     |
+| `-O2`             | **18.284 MFLOPS** | 11.298 MFLOPS     |
+| `-O3`             | 18.304 MFLOPS     | **11.275 MFLOPS** |
 
 ## Laptops and Portables
 ### Panasonic ToughBook U1
