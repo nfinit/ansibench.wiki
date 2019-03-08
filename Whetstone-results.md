@@ -11,7 +11,7 @@ The t5325 is a miniscule low-power thin client unveiled by HP in late 2009, desi
 
 With no floating point unit of any kind, the t5325's Kirkwood processor returns abysmal results on Whetstone and similar FP-heavy applications despite its reasonable 1.2 GHz clock frequency and on-die secondary cache, even with maximal optimization.
 
-_we're still gathering data on this system_
+_(we're still gathering data on this system)_
 
 ## Laptops and Portables
 ### Panasonic ToughBook U1
