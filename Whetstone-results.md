@@ -1,8 +1,17 @@
 This page stores various results obtained from running the Whetstone benchmark included in this package. **Bold** text indicates the best result from a given compiler.
 
-_Jump to: [Laptops and Portables](https://github.com/nfinit/ansibench/wiki/Whetstone-results#laptops-and-portables), 
+_Jump to: [Embedded Systems](https://github.com/nfinit/ansibench/wiki/Whetstone-results#embedded-systems), 
+          [Laptops and Portables](https://github.com/nfinit/ansibench/wiki/Whetstone-results#laptops-and-portables), 
           [Desktops/PCs](https://github.com/nfinit/ansibench/wiki/Whetstone-results#desktopspersonal-computers), 
           [Workstations](https://github.com/nfinit/ansibench/wiki/Whetstone-results#workstations)_
+
+## Embedded Systems
+### HP t5325
+The t5325 is a miniscule low-power thin client unveiled by HP in late 2009, designed around a Marvell Kirkwood 88F6281 system-on-a-chip implementing a Marvell designed ARMv5TE-compliant "Sheeva" processor core clocked at 1.2 GHz with independent 16 KiB instruction and data caches and a 256 KiB unified secondary cache. Derived from the ARM926EJ-S, the Sheeva core does _not_ feature an on-chip floating point unit. All tests are performed under the HP "ThinPro" operating system, a lightly customized variant of Debian Lenny, on a system not specifically configured for benchmarking.
+
+With no floating point unit of any kind, the t5325's Kirkwood processor returns abysmal results on Whetstone and similar FP-heavy applications despite its reasonable 1.2 GHz clock frequency and on-die secondary cache, even with maximal optimization.
+
+_we're still gathering data on this system_
 
 ## Laptops and Portables
 ### Panasonic ToughBook U1
