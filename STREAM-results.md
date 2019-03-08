@@ -11,9 +11,9 @@ The t5325 is a miniscule low-power thin client unveiled by HP in late 2009, desi
 
 #### GCC 4.2 **w/ OpenMP**, 1 thread, `-O2`: 10,000,000 element array
 
-| **Copy**       | Scale      | Add        | Triad      |
-|:--------------:|:----------:|:----------:|:----------:|
-| **784.0 MB/s** | 184.2 MB/s | 178.6 MB/s | 114.1 MB/s |
+| Copy       | Scale      | Add        | **Triad**      |
+|:----------:|:----------:|:----------:|:--------------:|
+| 784.0 MB/s | 184.2 MB/s | 178.6 MB/s | **114.1 MB/s** |
 
 ## Laptops and Portables
 ### Panasonic ToughBook U1
