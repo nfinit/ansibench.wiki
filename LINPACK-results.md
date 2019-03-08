@@ -8,7 +8,11 @@ _Jump to: [Embedded Systems](https://github.com/nfinit/ansibench/wiki/LINPACK-re
 
 ## Embedded Systems
 ### HP t5325
-The t5325 is a miniscule low-power thin client unveiled by HP in late 2009, designed around a Marvell Kirkwood 88F6281 system-on-a-chip implementing a Marvell designed ARMv5TE-compliant "Sheeva" processor core clocked at 1.2 GHz with independent 16 KiB instruction and data caches and a 256 KiB unified secondary cache. The Sheeva core is connected to an internal 800 MT/s DDR2 memory controller through a 64-bit internal data bus, which interfaces to 512 MiB of off-chip DDR2 memory with a 16-bit interface. All tests are performed under the HP "ThinPro" operating system, a lightly customized variant of Debian Lenny, on a system not specifically configured for benchmarking.
+The t5325 is a miniscule low-power thin client unveiled by HP in late 2009, designed around a Marvell Kirkwood 88F6281 system-on-a-chip implementing a Marvell designed ARMv5TE-compliant "Sheeva" processor core clocked at 1.2 GHz with independent 16 KiB instruction and data caches and a 256 KiB unified secondary cache. Derived from the ARM926EJ-S, the Sheeva core does _not_ feature an on-chip floating point unit. 
+
+The t5325 features 512 MiB of onboard DDR2 memory with 800 MT/s data rate, connected to the Kirkwood SoC's on-die memory controller through a 16-bit interface. All tests are performed under the HP "ThinPro" operating system, a lightly customized variant of Debian Lenny, on a system not specifically configured for benchmarking.
+
+With no floating point unit of any kind, the t5325's Kirkwood processor returns abysmal results on LINPACK and similar FP-heavy applications even with maximal optimization.
 
 #### GCC 4.2: 100 x 100 matrices
 
@@ -26,8 +30,10 @@ The t5325 is a miniscule low-power thin client unveiled by HP in late 2009, desi
 |:-----------------:|:-----------------:|:-----------------:|
 | none              | 13.787 MFLOPS     | 9.422 MFLOPS      |
 | `-O1`             | 18.009 MFLOPS     | 11.185 MFLOPS     |
-| `-O2`             | **18.284 MFLOPS** | **11.298 MFLOPS** |
+| `-O2`             | 18.284 MFLOPS     | **11.298 MFLOPS** |
 | `-O3`             | 18.304 MFLOPS     | 11.275 MFLOPS     |
+| `-O3 -ffast-math` | **18.314 MFLOPS** | 11.245 MFLOPS     |
+
 
 ## Laptops and Portables
 ### Panasonic ToughBook U1
