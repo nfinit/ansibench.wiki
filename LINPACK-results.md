@@ -26,8 +26,8 @@ The t5325 is a miniscule low-power thin client unveiled by HP in late 2009, desi
 |:-----------------:|:-----------------:|:-----------------:|
 | none              | 13.787 MFLOPS     | 9.422 MFLOPS      |
 | `-O1`             | 18.009 MFLOPS     | 11.185 MFLOPS     |
-| `-O2`             | **18.284 MFLOPS** | 11.298 MFLOPS     |
-| `-O3`             | 18.304 MFLOPS     | **11.275 MFLOPS** |
+| `-O2`             | **18.284 MFLOPS** | **11.298 MFLOPS** |
+| `-O3`             | 18.304 MFLOPS     | 11.275 MFLOPS     |
 
 ## Laptops and Portables
 ### Panasonic ToughBook U1
