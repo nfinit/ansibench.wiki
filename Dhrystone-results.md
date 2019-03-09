@@ -1,6 +1,7 @@
 This page stores various results obtained from running the Dhrystone benchmark included in this package. **Bold** text indicates the best result from a given compiler.
 
-_Jump to: [Workstations](https://github.com/nfinit/ansibench/wiki/Dhrystone-results#workstations)_
+_Jump to: [Embedded Systems](https://github.com/nfinit/ansibench/wiki/Dhrystone-results#embedded-systems)
+[Workstations](https://github.com/nfinit/ansibench/wiki/Dhrystone-results#workstations)_
 
 ## Embedded Systems
 ### HP t5325
@@ -21,7 +22,7 @@ The t5325 is a miniscule low-power thin client unveiled by HP in late 2009, desi
 | none              | 769,230.8         | 437.8       |
 | `-O1`             | 1,250,000         | 711.4       |
 | `-O2`             | 1,250,000         | 711.4       |
-| `-O3`             | 1,428,571.4       | 813.1       |
+| `-O3`             | ***1,428,571.4*** | ***813.1*** |
 | `-O3 -ffast-math` | ***1,428,571.4*** | ***813.1*** |
 
 ## Workstations
