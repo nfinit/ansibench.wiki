@@ -9,7 +9,7 @@ _Jump to: [Embedded Systems](https://github.com/nfinit/ansibench/wiki/STREAM-res
 ### HP t5325
 The t5325 is a miniscule low-power thin client unveiled by HP in late 2009, designed around a Marvell Kirkwood 88F6281 system-on-a-chip implementing a Marvell designed ARMv5TE-compliant "Sheeva" processor core clocked at 1.2 GHz with independent 16 KiB instruction and data caches and a 256 KiB unified secondary cache. The Sheeva core is connected to an internal 800 MT/s DDR2 memory controller through a 64-bit internal data bus, which interfaces to 512 MiB of off-chip DDR2 memory with a 16-bit interface. All tests are performed under the HP "ThinPro" operating system, a lightly customized variant of Debian Lenny, on a system not specifically configured for benchmarking.
 
-#### GCC 4.2 **w/ OpenMP**, 1 thread, `-O2`: 10,000,000 element array
+#### GCC 4.2.4 **w/ OpenMP**, 1 thread, `-O2`: 10,000,000 element array
 
 | Copy       | Scale      | Add        | **Triad**      |
 |:----------:|:----------:|:----------:|:--------------:|
