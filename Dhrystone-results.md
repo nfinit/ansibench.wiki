@@ -2,6 +2,28 @@ This page stores various results obtained from running the Dhrystone benchmark i
 
 _Jump to: [Workstations](https://github.com/nfinit/ansibench/wiki/Dhrystone-results#workstations)_
 
+## Embedded Systems
+### HP t5325
+The t5325 is a miniscule low-power thin client unveiled by HP in late 2009, designed around a Marvell Kirkwood 88F6281 system-on-a-chip implementing a Marvell designed ARMv5TE-compliant "Sheeva" processor core clocked at 1.2 GHz with independent 16 KiB instruction and data caches and a 256 KiB unified secondary cache. All tests are performed under the HP "ThinPro" operating system, a lightly customized variant of Debian Lenny, on a system not specifically configured for benchmarking.
+
+#### GCC 4.2.4: 10,000,000 loops, without register variables
+| Options           | Dhrystones/second | VAX MIPS    |
+|:-----------------:|:-----------------:|:-----------:|
+| none              | 714,285.7         | 406.5       |
+| `-O1`             | 1,428,571.4       | 813.1       |
+| `-O2`             | 1,428,571.4       | 813.1       |
+| `-O3`             | ***1,666,666.7*** | ***948.6*** |
+| `-O3 -ffast-math` | ***1,666,666.7*** | ***948.6*** |
+
+#### GCC 4.2.4: 10,000,000 loops, with register variables
+| Options           | Dhrystones/second | VAX MIPS    |
+|:-----------------:|:-----------------:|:-----------:|
+| none              | 769,230.8         | 437.8       |
+| `-O1`             | 1,250,000         | 711.4       |
+| `-O2`             | 1,250,000         | 711.4       |
+| `-O3`             | 1,428,571.4       | 813.1       |
+| `-O3 -ffast-math` | ***1,428,571.4*** | ***813.1*** |
+
 ## Workstations
 ### HP VISUALIZE C3000 (9000/785/C3000)
 A mid-range Unix workstation released in 1999, based on HP's indigenous PA-8500 microprocessor with 1 MiB of on-die data cache, 512 KiB of on-die instruction cache and a clock frequency of 400 MHz. All tests are performed under HP-UX 11.11 (11i v1) on a system not specifically configured for benchmarking, using `time()` for timing and with an `HZ` value of 100.
