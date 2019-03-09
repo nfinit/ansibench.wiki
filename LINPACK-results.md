@@ -14,7 +14,7 @@ The t5325 features 512 MiB of onboard DDR2 memory with 800 MT/s data rate, conne
 
 With no floating point unit of any kind, the t5325's Kirkwood processor returns abysmal results on LINPACK and similar FP-heavy applications despite its reasonable 1.2 GHz clock frequency and on-die secondary cache, even with maximal optimization.
 
-#### GCC 4.2: 100 x 100 matrices
+#### GCC 4.2.4: 100 x 100 matrices
 
 | Options           | Single-precision  | Double-precision  |
 |:-----------------:|:-----------------:|:-----------------:|
@@ -24,7 +24,7 @@ With no floating point unit of any kind, the t5325's Kirkwood processor returns 
 | `-O3`             | 18.650 MFLOPS     | **11.902 MFLOPS** |
 | `-O3 -ffast-math` | 18.384 MFLOPS     | 11.839 MFLOPS     |
 
-#### GCC 4.2: 1000 x 1000 matrices
+#### GCC 4.2.4: 1000 x 1000 matrices
 
 | Options           | Single-precision  | Double-precision  |
 |:-----------------:|:-----------------:|:-----------------:|
