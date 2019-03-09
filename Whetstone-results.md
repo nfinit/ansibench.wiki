@@ -11,8 +11,15 @@ The t5325 is a miniscule low-power thin client unveiled by HP in late 2009, desi
 
 With no floating point unit of any kind, the t5325's Kirkwood processor returns abysmal results on Whetstone and similar FP-heavy applications despite its reasonable 1.2 GHz clock frequency and on-die secondary cache, even with maximal optimization.
 
-_(we're still gathering data on this system)_
+#### GCC 4.2.4: 25,000 loops
 
+| Options           | Duration       | Rating         |
+|:-----------------:|:--------------:|:--------------:|
+| none              | 56 seconds     | 44.6 MWIPS     |
+| `-O1`             | 51 seconds     | 49.0 MWIPS     |
+| `-O2`             | 51 seconds     | 49.0 MWIPS     |
+| `-O3`             | 41 seconds     | 61.0 MWIPS     |
+| `-O3 -ffast-math` | **30 seconds** | **83.3 MWIPS** |
 ## Laptops and Portables
 ### Panasonic ToughBook U1
 The ToughBook U1 is a unique and highly ruggedized UMPC released by Panasonic in 2008, and built around Intel's hyper-threaded "Silverthorne" Atom microprocessor, featuring a 32 KiB instruction cache and a 24 KiB data cache, along with a unified 512 KiB secondary cache. The Z520 model featured in the U1 has a 1.33 GHz clock frequency. All tests are performed under Windows XP with the Cygwin environment, on a system not specifically configured for benchmarking.
