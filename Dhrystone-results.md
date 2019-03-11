@@ -1,6 +1,6 @@
 This page stores various results obtained from running the Dhrystone benchmark included in this package. **Bold** text indicates the best result from a given compiler.
 
-_Jump to: [Embedded Systems](https://github.com/nfinit/ansibench/wiki/Dhrystone-results#embedded-systems)
+_Jump to: [Embedded Systems](https://github.com/nfinit/ansibench/wiki/Dhrystone-results#embedded-systems),
 [Workstations](https://github.com/nfinit/ansibench/wiki/Dhrystone-results#workstations)_
 
 ## Embedded Systems
