@@ -72,7 +72,13 @@ The T1 utilized in the T1000 is clocked at 1 GHz, and is directly interfaced to 
 
 All tests are performed on a T1000 with an 8-core UltraSPARC T1 running Solaris 10 10/09 with no specific configuration for benchmarking purposes.
 
-#### Sun Studio 12/Sun C 5.9, `-xO3`: 10,000,000 element array
+#### Sun Studio 12/Sun C 5.9 **w/ OpenMP**, 1 thread, `-xO3`: 10,000,000 element array
+
+| Copy       | Scale      | Add        | **Triad**      |
+|:----------:|:----------:|:----------:|:--------------:|
+| 542.1 MB/s | 273.4 MB/s | 301.1 MB/s | **220.8 MB/s** |
+
+#### Sun Studio 12/Sun C 5.9 **w/ OpenMP**, 32 threads, `-xO3`: 10,000,000 element array
 
 | Copy       | Scale      | Add        | **Triad**      |
 |:----------:|:----------:|:----------:|:--------------:|
