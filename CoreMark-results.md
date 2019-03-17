@@ -49,7 +49,7 @@ _Note: `-Ofast` is only available in GCC >=4.7_
 ### Sun Fire T1000
 The Sun Fire T1000 is an entry-level 1U rackmounted server released in early 2006 as one of the first systems to use Sun's radically multi-threaded UltraSPARC T1 "Niagra" microprocessor, derived from a SPARC implementation originally developed by [Afara Websystems](https://en.wikipedia.org/wiki/Afara_Websystems) that features four, six or eight relatively simple SPARC V9 cores with individual 16 KiB instruction caches and 8 KiB data caches, a shared 3 MiB secondary cache and a single floating-point unit shared among all cores. Each core also has four threads, all sharing a single pipeline and a massive register file composed of 640 64-bit registers that allows for a thread's state to be quickly saved and resumed in a single cycle in order to maximize processor utilization in heavily multi-threaded workloads. The T1 utilized in the T1000 is clocked at 1 GHz.
 
-All tests are performed on a T1000 with an 8-core UltraSPARC T1 running Solaris 10 10/09 with no specific configuration for benchmarking purposes. **Because the ANSIbench makefile is not yet set up to build CoreMark with multi-thread support, all results are for execution on one thread only.** Keep this in mind when interpreting these results, as the T1's single-thread performance is incredibly weak, even weaker than many low-power embedded processors like the ARM9 chip found in the [HP t5325](https://github.com/nfinit/ansibench/wiki/CoreMark-results#hp-t5325) above.
+All tests are performed on a T1000 with an 8-core UltraSPARC T1 running Solaris 10 10/09 with no specific configuration for benchmarking purposes. **Because the ANSIbench makefile is not yet set up to build CoreMark with multi-thread support, all results are for execution on one thread only.** Keep this in mind when interpreting these results, as the T1's single-thread performance can be incredibly weak, even weaker than many low-power embedded processors like the ARM9 chip found in the [HP t5325](https://github.com/nfinit/ansibench/wiki/CoreMark-results#hp-t5325) above.
 
 #### Sun Studio 12/Sun C 5.9: 20,000 iterations, 1 thread
 | Options | Iterations/second |
@@ -61,3 +61,12 @@ All tests are performed on a T1000 with an 8-core UltraSPARC T1 running Solaris 
 | `-xO4`  | **1087.55**       |
 | `-xO5`  | 1058.20           |
 | `-fast` | 1048.77           |
+
+#### GCC 5.5.0: 20,000 iterations, 1 thread
+| Options  | Iterations/second |
+|:--------:|:-----------------:|
+| none     | 253.07            |
+| `-O1`    | 1086.96           |
+| `-O2`    | 1327.14           |
+| `-O3`    | 1407.46           |
+| `-Ofast` | **1408.45**       |
