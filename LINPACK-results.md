@@ -202,6 +202,26 @@ All tests are performed on a T1000 with an 8-core UltraSPARC T1 running Solaris 
 
 Although the ANSIbench-packaged LINPACK sources do not support multi-threading, it probably doesn't make much difference due to the T1 only having a single floating-point unit shared among all eight cores.
 
+#### GCC 5.5.0: 100 x 100 matrices
+
+| Options  | Single-precision   | Double-precision   |
+|:--------:|:------------------:|:------------------:|
+| none     | 13.460 MFLOPS      | 12.633 MFLOPS      |
+| `-O1`    | 21.955 MFLOPS      | 21.744 MFLOPS      |
+| `-O2`    | **22.170 MFLOPS**  | **24.513 MFLOPS**  |
+| `-O3`    | 21.862 MFLOPS      | 20.510 MFLOPS      |
+| `-Ofast` | **22.170 MFLOPS**  | 20.558 MFLOPS      |
+
+#### GCC 5.5.0: 1000 x 1000 matrices
+
+| Options  | Single-precision   | Double-precision   |
+|:--------:|:------------------:|:------------------:|
+| none     | 13.937 MFLOPS      | 13.233 MFLOPS      |
+| `-O1`    | 22.004 MFLOPS      | **20.422 MFLOPS**  |
+| `-O2`    | 22.047 MFLOPS      | 20.397 MFLOPS      |
+| `-O3`    | 21.903 MFLOPS      | 20.262 MFLOPS      |
+| `-Ofast` | **21.917 MFLOPS**  | 20.299 MFLOPS      |
+
 #### Sun Studio 12/Sun C 5.9: 100 x 100 matrices
 
 | Options | Single-precision   | Double-precision     |
