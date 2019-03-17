@@ -3,7 +3,8 @@ This page stores various results obtained from running the STREAM benchmark incl
 _Jump to: [Embedded Systems](https://github.com/nfinit/ansibench/wiki/STREAM-results#embedded-systems), 
           [Laptops and Portables](https://github.com/nfinit/ansibench/wiki/STREAM-results#laptops-and-portables), 
           [Desktops/PCs](https://github.com/nfinit/ansibench/wiki/STREAM-results#desktopspersonal-computers), 
-          [Workstations](https://github.com/nfinit/ansibench/wiki/STREAM-results#workstations)_
+          [Workstations](https://github.com/nfinit/ansibench/wiki/STREAM-results#workstations), 
+          [Servers](https://github.com/nfinit/ansibench/wiki/STREAM-results#servers)_
 
 ## Embedded Systems
 ### HP t5325
