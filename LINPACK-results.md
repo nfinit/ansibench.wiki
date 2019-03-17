@@ -190,3 +190,37 @@ The particular example tested was equipped with dual 200 MHz Pentium Pro micropr
 | Full optimization, blended code     | 31.469 MFLOPS     | 13.296 MFLOPS     |
 
 _Build notes: No modifications to the LINPACK sources are required for Visual C++ 5.0, but build configurations were used instead of the standard makefile. These configurations were derived from the default `Win32 Debug` configuration with optimizations added as needed._
+
+## Servers
+### Sun Fire T1000
+The Sun Fire T1000 is an entry-level 1U rackmounted server released in early 2006 as one of the first systems to use Sun's radically multi-threaded UltraSPARC T1 "Niagra" microprocessor, derived from a SPARC implementation originally developed by [Afara Websystems](https://en.wikipedia.org/wiki/Afara_Websystems) that features four, six or eight relatively simple SPARC V9 cores with individual 16 KiB instruction caches and 8 KiB data caches, a shared 3 MiB secondary cache and a single floating-point unit shared among all cores. Each core also has four threads, all sharing a single pipeline and a massive register file composed of 640 64-bit registers that allows for a thread's state to be quickly saved and resumed in a single cycle in order to maximize processor utilization in heavily multi-threaded workloads. 
+
+The T1 utilized in the T1000 is clocked at 1 GHz, and is directly interfaced to 16 GiB of error-correcting 533 MT/s DDR2 memory through two on-die memory controllers with 128-bit data buses. The T1 possesses a total of four on-die memory controllers, however the T1000 only utilizes two of them to support two banks of four memory modules each. The T1000 is capable of supporting modules of up to 2 GiB in size.
+
+All tests are performed on a T1000 with an 8-core UltraSPARC T1 running Solaris 10 10/09 with no specific configuration for benchmarking purposes.
+
+Although the ANSIbench-packaged LINPACK sources do not support multi-threading, it probably doesn't make much difference due to the T1 only having a single floating-point unit shared among all eight cores.
+
+#### Sun Studio 12/Sun C 5.9: 100 x 100 matrices
+
+| Options | Single-precision   | Double-precision     |
+|:-------:|:------------------:|:--------------------:|
+| none    | 18.237 MFLOPS      | 14.684 MFLOPS        |
+| `-xO1`  | 12.848 MFLOPS      | 12.563 MFLOPS        |
+| `-xO2`  | 21.744 MFLOPS      | **21.955 MFLOPS**    |
+| `-xO3`  | **22.389 MFLOPS**  | 19.924 MFLOPS        |
+| `-xO4`  | 21.743 MFLOPS      | 20.558 MFLOPS        |
+| `-xO5`  | 22.170 MFLOPS      | 20.465 MFLOPS        |
+| `-fast` | 21.955 MFLOPS      | 21.134 MFLOPS        |       
+
+#### Sun Studio 12/Sun C 5.9: 1000 x 1000 matrices
+
+| Options | Single-precision   | Double-precision     |
+|:-------:|:------------------:|:--------------------:|
+| none    |
+| `-xO1`  |
+| `-xO2`  |
+| `-xO3`  |
+| `-xO4`  |
+| `-xO5`  |
+| `-fast` |
