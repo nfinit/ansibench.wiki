@@ -4,7 +4,8 @@ _Jump to: [Embedded Systems](https://github.com/nfinit/ansibench/wiki/LINPACK-re
           [Laptops and Portables](https://github.com/nfinit/ansibench/wiki/LINPACK-results#laptops-and-portables), 
           [Desktops/PCs](https://github.com/nfinit/ansibench/wiki/LINPACK-results#desktopspersonal-computers), 
           [Workstations](https://github.com/nfinit/ansibench/wiki/LINPACK-results#workstations)
-          [ (+non-unix)](https://github.com/nfinit/ansibench/wiki/LINPACK-results#non-unix-workstations)_
+          [ (+non-unix)](https://github.com/nfinit/ansibench/wiki/LINPACK-results#non-unix-workstations), 
+          [Servers](https://github.com/nfinit/ansibench/wiki/LINPACK-results#servers)_
 
 ## Embedded Systems
 ### HP t5325
@@ -217,10 +218,10 @@ Although the ANSIbench-packaged LINPACK sources do not support multi-threading, 
 
 | Options | Single-precision   | Double-precision     |
 |:-------:|:------------------:|:--------------------:|
-| none    |
-| `-xO1`  |
-| `-xO2`  |
-| `-xO3`  |
-| `-xO4`  |
-| `-xO5`  |
-| `-fast` |
+| none    | 19.587 MFLOPS      | 14.669 MFLOPS        |
+| `-xO1`  | 14.245 MFLOPS      | 13.500 MFLOPS        |
+| `-xO2`  | 21.775 MFLOPS      | 20.201 MFLOPS        |
+| `-xO3`  | 21.803 MFLOPS      | 20.056 MFLOPS        |
+| `-xO4`  | 21.860 MFLOPS      | 20.176 MFLOPS        |
+| `-xO5`  | 21.860 MFLOPS      | 20.176 MFLOPS        |
+| `-fast` | **22.208 MFLOPS**  | **20.460 MFLOPS**    |
