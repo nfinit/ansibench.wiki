@@ -72,3 +72,49 @@ _Note: HP C `+O2` is roughly equivalent to GCC `-O1`_
 | `-O3 -ffast-math` | ***1,162,790.7*** | ***661.8*** |
 
 _Note: `-Ofast` is only available in GCC >=4.7_
+
+## Servers
+### Sun Fire T1000
+The Sun Fire T1000 is an entry-level 1U rackmounted server released in early 2006 as one of the first systems to use Sun's radically multi-threaded UltraSPARC T1 "Niagra" microprocessor, derived from a SPARC implementation originally developed by [Afara Websystems](https://en.wikipedia.org/wiki/Afara_Websystems) that features four, six or eight relatively simple SPARC V9 cores with individual 16 KiB instruction caches and 8 KiB data caches, a shared 3 MiB secondary cache and a single floating-point unit shared among all cores. Each core also has four threads, all sharing a single pipeline and a massive register file composed of 640 64-bit registers that allows for a thread's state to be quickly saved and resumed in a single cycle in order to maximize processor utilization in heavily multi-threaded workloads. The T1 utilized in the T1000 is clocked at 1 GHz.
+
+All tests are performed on a T1000 with an 8-core UltraSPARC T1 running Solaris 10 10/09 with no specific configuration for benchmarking purposes. **Because Dhrystone does not support multiple threads/processors, all results are for execution on one thread only.** Keep this in mind when interpreting these results, as the T1's single-thread performance can be incredibly weak.
+
+#### Sun Studio 12/Sun C 5.9: 10,000,000 iterations, without register variables
+| Options | Dhrystones/second | VAX MIPS      |
+|:-------:|:-----------------:|:-------------:|
+| none    | 625,000           | 355.7         |
+| `-xO1`  | 370,370.4         | 210.8         |
+| `-xO2`  | 833,333.3         | 474.3         |
+| `-xO3`  | 909,090.9         | 517.4         |
+| `-xO4`  | 909,090.9         | 517.4         |
+| `-xO5`  | **1,000,000**     | **569.2**     |
+| `-fast` | 909,090.9         | 517.4         |
+
+#### Sun Studio 12/Sun C 5.9: 10,000,000 iterations, with register variables
+| Options | Dhrystones/second | VAX MIPS      |
+|:-------:|:-----------------:|:-------------:|
+| none    | 666,666.7         | 379.4         |
+| `-xO1`  | 357,142.9         | 203.3         |
+| `-xO2`  | 909,090.9         | 517.4         |
+| `-xO3`  | 833,333.3         | 474.3         |
+| `-xO4`  | **1,000,000**     | **569.2**     |
+| `-xO5`  | 909,090.9         | 517.4         |
+| `-fast` | 909,090.9         | 517.4         |
+
+#### GCC 5.5.0: 20,000 iterations, without register variables
+| Options  | Dhrystones/second | VAX MIPS      |
+|:--------:|:-----------------:|:-------------:|
+| none     | 434,782.6         | 247.5         |
+| `-O1`    | 909,090.9         | 517.4         |
+| `-O2`    | **1,000,000**     | **569.2**     |
+| `-O3`    | **1,000,000**     | **569.2**     |
+| `-Ofast` | **1,000,000**     | **569.2**     |
+
+#### GCC 5.5.0: 20,000 iterations, with register variables
+| Options  | Dhrystones/second | VAX MIPS      |
+|:--------:|:-----------------:|:-------------:|
+| none     | 500,000           | 284.6         |
+| `-O1`    | 909,090.9         | 517.4         |
+| `-O2`    | **1,000,000**     | **569.2**     |
+| `-O3`    | **1,000,000**     | **569.2**     |
+| `-Ofast` | **1,000,000**     | **569.2**     |
