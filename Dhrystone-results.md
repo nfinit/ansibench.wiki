@@ -80,7 +80,7 @@ The Sun Fire T1000 is an entry-level 1U rackmounted server released in early 200
 
 All tests are performed on a T1000 with an 8-core UltraSPARC T1 running Solaris 10 10/09 with no specific configuration for benchmarking purposes. **Because Dhrystone does not support multiple threads/processors, all results are for execution on one thread only.** Keep this in mind when interpreting these results, as the T1's single-thread performance can be incredibly weak.
 
-#### Sun Studio 12/Sun C 5.9: 10,000,000 iterations, without register variables
+#### Sun Studio 12/Sun C 5.9: 10,000,000 loops, without register variables
 | Options | Dhrystones/second | VAX MIPS      |
 |:-------:|:-----------------:|:-------------:|
 | none    | 625,000           | 355.7         |
@@ -91,7 +91,7 @@ All tests are performed on a T1000 with an 8-core UltraSPARC T1 running Solaris 
 | `-xO5`  | **1,000,000**     | **569.2**     |
 | `-fast` | 909,090.9         | 517.4         |
 
-#### Sun Studio 12/Sun C 5.9: 10,000,000 iterations, with register variables
+#### Sun Studio 12/Sun C 5.9: 10,000,000 loops, with register variables
 | Options | Dhrystones/second | VAX MIPS      |
 |:-------:|:-----------------:|:-------------:|
 | none    | 666,666.7         | 379.4         |
@@ -102,7 +102,7 @@ All tests are performed on a T1000 with an 8-core UltraSPARC T1 running Solaris 
 | `-xO5`  | 909,090.9         | 517.4         |
 | `-fast` | 909,090.9         | 517.4         |
 
-#### GCC 5.5.0: 20,000 iterations, without register variables
+#### GCC 5.5.0: 20,000 loops, without register variables
 | Options  | Dhrystones/second | VAX MIPS      |
 |:--------:|:-----------------:|:-------------:|
 | none     | 434,782.6         | 247.5         |
@@ -111,7 +111,7 @@ All tests are performed on a T1000 with an 8-core UltraSPARC T1 running Solaris 
 | `-O3`    | **1,000,000**     | **569.2**     |
 | `-Ofast` | **1,000,000**     | **569.2**     |
 
-#### GCC 5.5.0: 20,000 iterations, with register variables
+#### GCC 5.5.0: 20,000 loops, with register variables
 | Options  | Dhrystones/second | VAX MIPS      |
 |:--------:|:-----------------:|:-------------:|
 | none     | 500,000           | 284.6         |
