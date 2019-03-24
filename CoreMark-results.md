@@ -19,6 +19,17 @@ The t5325 is a miniscule low-power thin client unveiled by HP in late 2009, desi
 | `-O3`             | **2214.84**       |
 
 ## Workstations
+### Apple Power Mac G5 (Late 2005/2.3DC)
+The mid range of Apple's final generation of PowerPC-based professional systems, the 2.3DC was introduced in October 2005 and featured IBM's new dual-core 64-bit PowerPC 970MP processor, which featured two PowerPC 970 cores each with 32 KiB data cache, 64 KiB instruction cache, and a unified 1 MiB secondary cache. This system has a clock frequency of 2.3 GHz. All tests are performed under Mac OS 10.4.11, on a system not specifically configured for benchmarking.
+
+#### Apple GCC 4.0.1: 60,000 iterations
+| Options           | Iterations/second |
+|:-----------------:|:-----------------:|
+| none              | 851.79            |
+| `-O1`             | 3742.98           |
+| `-O2`             | 4350.98           |
+| `-O3`             | **5080.44**       |
+
 ### HP VISUALIZE C3000 (9000/785/C3000)
 A mid-range Unix workstation released in 1999, based on HP's indigenous PA-8500 microprocessor with 1 MiB of on-die data cache, 512 KiB of on-die instruction cache and a clock frequency of 400 MHz. All tests are performed under HP-UX 11.11 (11i v1) on a system not specifically configured for benchmarking.
 
