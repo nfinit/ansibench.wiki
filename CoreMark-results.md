@@ -7,6 +7,18 @@ _Jump to: [Embedded systems](https://github.com/nfinit/ansibench/wiki/CoreMark-r
           [Servers](https://github.com/nfinit/ansibench/wiki/CoreMark-results#servers)_
 
 ## Embedded Systems
+### HP t5700
+Released in early 2003, the t5700 was among HP's first PC-compatible thin clients, featuring Transmeta's low-power Crusoe TM5800 x86-compatible 128-bit VLIW microprocessor with independent 64 KiB instruction and data caches as well as a 256 KiB unified secondary cache. All tests are performed under Debian 9.8 on a system not specifically configured for benchmarking.
+
+#### GCC 6.3.0: 40,000 iterations
+| Options           | Iterations/second |
+|:-----------------:|:-----------------:|
+| none              | 925.37            |
+| `-O1`             | 1732.35           |
+| `-O2`             | 2171.08           |
+| `-O3`             | **2283.91**       |
+| `-Ofast`          | 2280.42           |
+
 ### HP t5325
 The t5325 is a miniscule low-power thin client unveiled by HP in late 2009, designed around a Marvell Kirkwood 88F6281 system-on-a-chip implementing a Marvell designed ARMv5TE-compliant "Sheeva" processor core clocked at 1.2 GHz with independent 16 KiB instruction and data caches and a 256 KiB unified secondary cache. All tests are performed under the HP "ThinPro" operating system, a lightly customized variant of Debian Lenny, on a system not specifically configured for benchmarking.
 
