@@ -8,7 +8,7 @@ _Jump to: [Embedded systems](https://github.com/nfinit/ansibench/wiki/CoreMark-r
 
 ## Embedded Systems
 ### HP t5700
-Released in early 2003, the t5700 was among HP's first PC-compatible thin clients, featuring Transmeta's low-power Crusoe TM5800 x86-compatible 128-bit VLIW microprocessor with independent 64 KiB instruction and data caches as well as a 256 KiB unified secondary cache. All tests are performed under Debian 9.8 on a system not specifically configured for benchmarking.
+Released in early 2003, the t5700 was among HP's first PC-compatible thin clients, featuring Transmeta's low-power Crusoe TM5800 x86-compatible 128-bit VLIW microprocessor with independent 64 KiB instruction and data caches as well as a 512 KiB unified secondary cache. All tests are performed under Debian 9.8 on a system not specifically configured for benchmarking.
 
 #### GCC 6.3.0: 40,000 iterations
 | Options           | Iterations/second |
