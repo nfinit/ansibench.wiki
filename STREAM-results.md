@@ -7,6 +7,19 @@ _Jump to: [Embedded Systems](https://github.com/nfinit/ansibench/wiki/STREAM-res
           [Servers](https://github.com/nfinit/ansibench/wiki/STREAM-results#servers)_
 
 ## Embedded Systems
+### HP t5700
+Released in early 2003, the t5700 was among HP's first PC-compatible thin clients, featuring Transmeta's Crusoe TM5800 x86-compatible 128-bit VLIW microprocessor with independent 64 KiB instruction and data caches as well as a 512 KiB unified secondary cache. One of the Crusoe's dual on-die memory controllers is directly interfaced to 256 MiB of 266 MT/s DDR memory through a 64-bit wide data bus. All tests are performed under Debian 9.0.3 on a system not specifically configured for benchmarking.
+
+#### GCC 6.3.0 **w/ OpenMP**, 1 thread, `-O2`: 500,000 element array
+| Copy       | Scale      | Add        | **Triad**      |
+|:----------:|:----------:|:----------:|:--------------:|
+| 345.6 MB/s | 338.2 MB/s | 408.2 MB/s | **408.5 MB/s** |
+
+#### GCC 6.3.0 **w/ OpenMP**, 1 thread, `-O2`: 5,000 element array **(fits in cache)**
+| Copy       | Scale      | Add        | **Triad**      |
+|:----------:|:----------:|:----------:|:--------------:|
+| 1.194 GB/s | 1.375 GB/s | 1.603 GB/s | **1.485 GB/s** |
+
 ### HP t5325
 The t5325 is a miniscule low-power thin client unveiled by HP in late 2009, designed around a Marvell Kirkwood 88F6281 system-on-a-chip implementing a Marvell designed ARMv5TE-compliant "Sheeva" processor core clocked at 1.2 GHz with independent 16 KiB instruction and data caches and a 256 KiB unified secondary cache. The Sheeva core is connected to an internal DDR2 memory controller through a 64-bit internal data bus, which interfaces to 512 MiB of off-chip 800 MT/s DDR2 memory through a 16-bit external data bus. All tests are performed under the HP "ThinPro" operating system, a lightly customized variant of Debian Lenny, on a system not specifically configured for benchmarking.
 
