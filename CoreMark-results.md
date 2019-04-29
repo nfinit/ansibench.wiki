@@ -3,6 +3,7 @@ This page stores various results obtained from running the CoreMark benchmark in
 The results presented on this page are strictly unofficial, please refer to [the CoreMark scores page on the EEMBC website](https://www.eembc.org/coremark/scores.php) for official results.
 
 _Jump to: [Embedded systems](https://github.com/nfinit/ansibench/wiki/CoreMark-results#embedded-systems),
+          [Laptops and Portables](https://github.com/nfinit/ansibench/wiki/CoreMark-results#laptops-and-portables),
           [Workstations](https://github.com/nfinit/ansibench/wiki/CoreMark-results#workstations),
           [Servers](https://github.com/nfinit/ansibench/wiki/CoreMark-results#servers)_
 
@@ -29,6 +30,18 @@ The t5325 is a miniscule low-power thin client unveiled by HP in late 2009, desi
 | `-O1`             | 1747.49           |
 | `-O2`             | 1873.54           |
 | `-O3`             | **2214.84**       |
+
+## Laptops and Portables
+### Apple iBook G4 (Mid-2005/1.33)
+The last and fastest of the 12'' consumer-oriented iBook G4 line, the mid-2005 model is built around the 32-bit PowerPC 7447a microprocessor fabricated by Freescale Semiconductor, then recently spun off from Motorola in the previous year. The 7447a is the final desktop iteration of the PowerPC 7400 'G4' microprocessor used by Apple in their systems, featuring two 32 KiB primary caches for instructions and data, a single 512 KiB on-die unified secondary cache, and some additional mobile-oriented features, such as dynamic frequency scaling and an on-chip thermal diode. As implied by the system model, the processor clock is 1.33 GHz.
+
+#### Apple GCC 4.0.1: 80,000 iterations
+| Options           | Iterations/second |
+|:-----------------:|:-----------------:|
+| none              | 847.37            |
+| `-O1`             | 3153.33           |
+| `-O2`             | 3430.53           |
+| `-O3`             | **4012.04**       |
 
 ## Workstations
 ### Apple Power Mac G5 (Late 2005/2.3DC)
