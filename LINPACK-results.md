@@ -87,6 +87,27 @@ The E6420 is a midrange 14-inch business notebook introduced in early 2012, this
 | `-O3`    | **3.364 GFLOPS** | 2.473 GFLOPS     |
 | `-Ofast` | 3.353 GFLOPS     | 2.353 GFLOPS     |
 
+### Apple iBook G4 (Mid-2005/1.33)
+The last and fastest of the 12'' consumer-oriented iBook G4 line, the mid-2005 model is built around a 1.33 GHz-clocked, 32-bit PowerPC 7447a microprocessor fabricated by Freescale Semiconductor, then recently spun off from Motorola in the previous year. The 7447a is the final desktop iteration of the PowerPC 7400 'G4' microprocessor used by Apple in their systems, featuring two 32 KiB primary caches for instructions and data, a single 512 KiB on-die unified secondary cache, and some additional mobile-oriented features, such as dynamic frequency scaling and an on-chip thermal diode. The 7447a is interfaced to 512 MiB of on-board 333 MT/s DDR memory through the Intrepid ASIC, to which it is attached via a 133 MHz, 64-bit wide data bus. Intrepid also provides I/O device control and most other functionality to the complete system.
+
+#### Apple GCC 4.0.1: 100 x 100 Matrices
+
+| Options  | Single-precision   | Double-precision   |
+|:--------:|:------------------:|:------------------:|
+| none     | 66.266 MFLOPS      | 66.510 MFLOPS      |
+| `-O1`    | 402.015 MFLOPS     | 488.936 MFLOPS     |
+| `-O2`    | 441.236 MFLOPS     | 433.309 MFLOPS     |
+| `-O3`    | **502.518 MFLOPS** | **509.596 MFLOPS** |
+
+#### Apple GCC 4.0.1: 1000 x 1000 Matrices
+
+| Options  | Single-precision   | Double-precision   |
+|:--------:|:------------------:|:------------------:|
+| none     | 59.509 MFLOPS      | 45.686 MFLOPS      |
+| `-O1`    | 209.747 MFLOPS     | **85.544 MFLOPS**  |
+| `-O2`    | **205.568 MFLOPS** | 84.948 MFLOPS      |
+| `-O3`    | 204.940 MFLOPS     | **85.544 MFLOPS**  |
+
 ## Desktops/Personal Computers
 ### Lenovo 3000 J115 (7387-26U)
 
