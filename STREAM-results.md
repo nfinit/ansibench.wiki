@@ -20,6 +20,8 @@ Released in early 2003, the t5700 was among HP's first PC-compatible thin client
 |:----------:|:----------:|:----------:|:--------------:|
 | 345.6 MB/s | 338.2 MB/s | 408.2 MB/s | **408.5 MB/s** |
 
+---
+
 ### HP t5325
 The t5325 is a miniscule low-power thin client unveiled by HP in late 2009, designed around a Marvell Kirkwood 88F6281 system-on-a-chip implementing a Marvell designed ARMv5TE-compliant "Sheeva" processor core clocked at 1.2 GHz with independent 16 KiB instruction and data caches and a 256 KiB unified secondary cache. The Sheeva core is connected to an internal DDR2 memory controller through a 64-bit internal data bus, which interfaces to 512 MiB of off-chip 800 MT/s DDR2 memory through a 16-bit external data bus. All tests are performed under the HP "ThinPro" operating system, a lightly customized variant of Debian Lenny, on a system not specifically configured for benchmarking.
 
@@ -51,6 +53,17 @@ The E6420 is a midrange 14-inch business notebook introduced in early 2012, this
 | Copy       | Scale      | Add        | **Triad**      |
 |:----------:|:----------:|:----------:|:--------------:|
 | 8.647 GB/s | 6.333 GB/s | 7.117 GB/s | **7.115 GB/s** |
+
+---
+
+### Apple iBook G4 (Mid-2005/1.33)
+The last and fastest of the 12'' consumer-oriented iBook G4 line, the mid-2005 model is built around a 1.33 GHz-clocked, 32-bit PowerPC 7447a microprocessor fabricated by Freescale Semiconductor, then recently spun off from Motorola in the previous year. The 7447a is the final desktop iteration of the PowerPC 7400 'G4' microprocessor used by Apple in their systems, featuring two 32 KiB primary caches for instructions and data, a single 512 KiB on-die unified secondary cache, and some additional mobile-oriented features, such as dynamic frequency scaling and an on-chip thermal diode. The 7447a is interfaced to 512 MiB of on-board 333 MT/s DDR memory through the Intrepid ASIC, to which it is attached via a 133 MHz, 64-bit wide data bus. Intrepid also provides I/O device control and most other functionality to the complete system.
+
+#### Apple GCC 4.0.1, `-O2`: 10,000,000 element array
+
+| Copy       | Scale      | Add        | **Triad**      |
+|:----------:|:----------:|:----------:|:--------------:|
+| 425.6 MB/s | 421.7 MB/s | 433.4 MB/s | **450.7 MB/s** |
 
 ## Desktops/Personal Computers
 ### Lenovo 3000 J115 (7387-26U)
