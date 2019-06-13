@@ -141,17 +141,13 @@ The following results are from desktops not running a Unix-like operating system
 
 ### Apple Power Mac G4 500DP
 
-#### Metrowerks CodeWarrior 6.0: 100 x 100 matrices
+#### Metrowerks CodeWarrior 6.0
+##### _Level 4 optimizations + AltiVec target, G4-specific instructions, peephole optimization, FMADD & FMSUB instructions, instruction scheduling_
 
-| Options                                   | Single-precision   | Double-precision   |
-|:-----------------------------------------:|:------------------:|:------------------:|
-| Level 4 optimizations, AltiVec, processor-specific instructions, peephole optimization, FMADD & FMSUB, schedule instructions | 155.606 MFLOPS     | 165.716 MFLOPS     |
-
-#### Metrowerks CodeWarrior 6.0: 1000 x 1000 matrices
-
-| Options                                   | Single-precision   | Double-precision   |
-|:-----------------------------------------:|:------------------:|:------------------:|
-| Level 4 optimizations, AltiVec, processor-specific instructions, peephole optimization, FMADD & FMSUB, schedule instructions | 91.471 MFLOPS     | 46.845 MFLOPS     |
+| _n_   | Single-precision | Double-precision |
+|:-----:|:----------------:|:----------------:|
+| 100   | 155.606 MFLOPS   | 165.716 MFLOPS   |
+| 1,000 | 91.471 MFLOPS    | 46.845 MFLOPS    |
 
 ## Workstations
 ### HP VISUALIZE C3000 (9000/785/C3000)
