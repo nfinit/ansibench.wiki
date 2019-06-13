@@ -111,7 +111,6 @@ The last and fastest of the 12'' consumer-oriented iBook G4 line, the mid-2005 m
 
 ## Desktops/Personal Computers
 ### Lenovo 3000 J115 (7387-26U)
-
 Released in late 2006 as one of Lenovo's first entries into the United States market under their own name; a fairly average entry-level PC built around AMD's dual-core Athlon 64 X2 microprocessor with 64+64 KiB shared instruction and data caches, 512 KiB per-core second level cache and a 2 GHz clock frequency (model 3800+). The 3000 J115 employs NVIDIA's nForce 410 chipset, which connects to the system processor through a 1 GHz HyperTransport bus. This system is configured with 1 GiB of DDR2 SDRAM clocked at 266 MHz (for 533 MT/s data rate) and directly interfaced to the Athlon 64 X2's on-die memory controller. All tests are performed under CentOS 7.5.1804 on a system not specifically configured for benchmarking.
 
 **All results reflect single-threaded execution. This version of LINPACK does not take any advantage of multi-core processors.**
@@ -139,7 +138,10 @@ Released in late 2006 as one of Lenovo's first entries into the United States ma
 ## Non-Unix Desktops
 The following results are from desktops not running a Unix-like operating system, compatibility environment or otherwise lacking the proper accommodations to build the LINPACK sources provided in this package as-is. Source/build tweaks are noted on a per-system basis.
 
-### Apple Power Mac G4 500DP
+### Apple Power Mac G4 (500 DP)
+Apple's flagship Power Macintosh through the year 2000, featuring dual Motorola PowerPC 7400 'G4' microprocessors each with two on-die 32 KiB primary caches for instructions and data and 1 MiB off-die unified "backside" secondary caches. Both processors share a single module and directly interface to the 'UniNorth' controller ASIC and 512 MiB of 100 MHz SDRAM through a shared 100 MHz, 64-bit data bus.
+
+All tests are performed under Mac OS 9.0.4 unless noted otherwise.
 
 #### Metrowerks CodeWarrior 6.0
 ##### _Level 4 optimizations + AltiVec target, G4-specific instructions, peephole optimization, FMADD & FMSUB instructions, instruction scheduling_
