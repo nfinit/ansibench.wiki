@@ -2,7 +2,8 @@ This page stores various results obtained from running the LINPACK benchmark inc
 
 _Jump to: [Embedded Systems](https://github.com/nfinit/ansibench/wiki/LINPACK-results#embedded-systems), 
           [Laptops and Portables](https://github.com/nfinit/ansibench/wiki/LINPACK-results#laptops-and-portables), 
-          [Desktops/PCs](https://github.com/nfinit/ansibench/wiki/LINPACK-results#desktopspersonal-computers), 
+          [Desktops/PCs](https://github.com/nfinit/ansibench/wiki/LINPACK-results#desktopspersonal-computers)
+          [ (+non-unix)](https://github.com/nfinit/ansibench/wiki/LINPACK-results#non-unix-desktop),
           [Workstations](https://github.com/nfinit/ansibench/wiki/LINPACK-results#workstations)
           [ (+non-unix)](https://github.com/nfinit/ansibench/wiki/LINPACK-results#non-unix-workstations), 
           [Servers](https://github.com/nfinit/ansibench/wiki/LINPACK-results#servers)_
@@ -134,6 +135,23 @@ Released in late 2006 as one of Lenovo's first entries into the United States ma
 | `-O2`    | 644.872 MFLOPS     | **374.674 MFLOPS** |
 | `-O3`    | 715.378 MFLOPS     | 352.982 MFLOPS     |
 | `-Ofast` | **717.291 MFLOPS** | 349.305 MFLOPS     |
+
+## Non-Unix Desktops
+The following results are from desktops not running a Unix-like operating system, compatibility environment or otherwise lacking the proper accommodations to build the LINPACK sources provided in this package as-is. Source/build tweaks are noted on a per-system basis.
+
+### Apple Power Mac G4 500DP
+
+#### Metrowerks CodeWarrior 6.0: 100 x 100 matrices
+
+| Options                                   | Single-precision   | Double-precision   |
+|:-----------------------------------------:|:------------------:|:------------------:|
+| Level 4 optimizations, AltiVec, processor-specific instructions, peephole optimization, FMADD & FMSUB, schedule instructions | 155.606 MFLOPS     | 165.716 MFLOPS     |
+
+#### Metrowerks CodeWarrior 6.0: 1000 x 1000 matrices
+
+| Options                                   | Single-precision   | Double-precision   |
+|:-----------------------------------------:|:------------------:|:------------------:|
+| Level 4 optimizations, AltiVec, processor-specific instructions, peephole optimization, FMADD & FMSUB, schedule instructions | 91.471 MFLOPS     | 46.845 MFLOPS     |
 
 ## Workstations
 ### HP VISUALIZE C3000 (9000/785/C3000)
