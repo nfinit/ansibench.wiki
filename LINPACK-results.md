@@ -3,7 +3,7 @@ This page stores various results obtained from running the LINPACK benchmark inc
 _Jump to: [Embedded Systems](https://github.com/nfinit/ansibench/wiki/LINPACK-results#embedded-systems), 
           [Laptops and Portables](https://github.com/nfinit/ansibench/wiki/LINPACK-results#laptops-and-portables), 
           [Desktops/PCs](https://github.com/nfinit/ansibench/wiki/LINPACK-results#desktopspersonal-computers)
-          [ (+non-unix)](https://github.com/nfinit/ansibench/wiki/LINPACK-results#non-unix-desktop),
+          [ (+non-unix)](https://github.com/nfinit/ansibench/wiki/LINPACK-results#non-unix-desktops),
           [Workstations](https://github.com/nfinit/ansibench/wiki/LINPACK-results#workstations)
           [ (+non-unix)](https://github.com/nfinit/ansibench/wiki/LINPACK-results#non-unix-workstations), 
           [Servers](https://github.com/nfinit/ansibench/wiki/LINPACK-results#servers)_
