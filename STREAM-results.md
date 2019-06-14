@@ -76,6 +76,18 @@ Released in late 2006 as one of Lenovo's first entries into the United States ma
 | 4.164 GB/s | 2.296 GB/s | 2.444 GB/s | **2.410 GB/s** |
 
 ## Workstations
+
+### Apple Power Mac G5 (Late 2005/2.3DC)
+The mid-range offering of Apple's final generation of PowerPC-based professional systems, the 2.3DC was introduced in October 2005 and was designed around IBM's new dual-core 64-bit PowerPC 970MP processor, which featured two PowerPC 970 cores each with 32 KiB data cache, 64 KiB instruction cache, and a unified 1 MiB secondary cache, all running at a clock frequency of 2.3 GHz. The 970MP is interfaced to an off-chip DDR2 memory controller by a 1.15 GHz, 64-bit data bus composed of two separate 32-bit uni-directional buses. This system is outfitted with 8 GiB of error-correcting DDR2 memory clocked at 266 MHz (with an effective 533 MT/s data rate.)
+
+All tests are performed under Mac OS 10.4.11, on a system not specifically configured for benchmarking. Note that the version of GCC 4.0.1 that ships with 10.4's Xcode tools does not support OpenMP.
+
+#### Apple GCC 4.0.1, **1 thread**, `-O2`: 10,000,000 element array
+
+| Copy       | Scale      | Add        | **Triad**      |
+|:----------:|:----------:|:----------:|:--------------:|
+| 2.759 GB/s | 2.767 GB/s | 3.227 GB/s | **3.225 GB/s** |
+
 ### HP VISUALIZE C3000 (9000/785/C3000)
 A mid-range Unix workstation released in 1999, based on HP's indigenous PA-8500 microprocessor with 1 MiB of on-die data cache, 512 KiB of on-die instruction cache and a clock frequency of 400 MHz. The C3000's microprocessor is interfaced to the "Astro" chipset through a 120 MHz Runway+ bus. The particular system tested had 2,560 megabytes of SDRAM, also running at 120 MHz, and was _not_ specifically configured for benchmarking. All tests are performed under HP-UX 11.11 (11i v1).
 
