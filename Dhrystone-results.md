@@ -27,6 +27,26 @@ The t5325 is a miniscule low-power thin client unveiled by HP in late 2009, desi
 | `-O3 -ffast-math` | ***1,428,571.4*** | ***813.1*** |
 
 ## Workstations
+The mid-range offering of Apple's final generation of PowerPC-based professional systems, the 2.3DC was introduced in October 2005 and was designed around IBM's new dual-core 64-bit PowerPC 970MP processor, which featured two PowerPC 970 cores each with 32 KiB data cache, 64 KiB instruction cache, and a unified 1 MiB secondary cache, all running at a clock frequency of 2.3 GHz. The 970MP is interfaced to an off-chip DDR2 memory controller by a 1.15 GHz, 64-bit data bus composed of two separate 32-bit uni-directional buses. This system is outfitted with 8 GiB of error-correcting DDR2 memory clocked at 266 MHz (with an effective 533 MT/s data rate.)
+
+All tests are performed under Mac OS 10.4.11, on a system not specifically configured for benchmarking.
+
+#### Apple GCC 4.0.1: 50,000,000 loops, without register variables
+| Options           | Dhrystones/second | VAX MIPS      |
+|:-----------------:|:-----------------:|:-------------:|
+| none              | 1,515,151.5       | 862.4         |
+| `-O1`             | 4,545,454.5       | 2587.1        |
+| `-O2`             | 5,000,000.0       | 2,845.8       |
+| `-O3`             | ***6,250,000.0*** | ***3,557.2*** |
+
+#### Apple GCC 4.0.1: 50,000,000 loops, without register variables
+| Options           | Dhrystones/second | VAX MIPS      |
+|:-----------------:|:-----------------:|:-------------:|
+| none              | 1,612,903.2       | 918.0         |
+| `-O1`             | 5,000,000.0       | 2,845.8       |
+| `-O2`             | 5,000,000.0       | 2,845.8       |
+| `-O3`             | ***7,142,857.1*** | ***4,065.4*** |
+
 ### HP VISUALIZE C3000 (9000/785/C3000)
 A mid-range Unix workstation released in 1999, based on HP's indigenous PA-8500 microprocessor with 1 MiB of on-die data cache, 512 KiB of on-die instruction cache and a clock frequency of 400 MHz. All tests are performed under HP-UX 11.11 (11i v1) on a system not specifically configured for benchmarking, using `time()` for timing and with an `HZ` value of 100.
 
