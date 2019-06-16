@@ -98,6 +98,27 @@ _Note: 100,000 loop results omitted due to possible inaccuracy_
 _Note: `-Ofast` omitted due to possible over-optimization affecting program output_
 
 ## Workstations
+### Apple Power Mac G5 2.3DC
+The mid-range offering of Apple's final generation of PowerPC-based professional systems, the 2.3DC was introduced in October 2005 and was designed around IBM's new dual-core 64-bit PowerPC 970MP processor, which featured two PowerPC 970 cores each with 32 KiB data cache, 64 KiB instruction cache, and a unified 1 MiB secondary cache, all running at a clock frequency of 2.3 GHz.
+
+All tests are performed under Mac OS 10.4.11, on a system not specifically configured for benchmarking.
+
+#### Apple GCC 4.0.1: 250,000 loops
+| Options  | Duration      | Rating           |
+|:--------:|:-------------:|:----------------:|
+| none     | 37 seconds    | 675.7 MWIPS      |
+| `-O1`    | 14 seconds    | 1785.6 MWIPS     |
+| `-O2`    | 15 seconds    | 1666.7 MWIPS     |
+| `-O3`    | 9 seconds     | 2777.8 MWIPS     |
+
+#### Apple GCC 4.0.1: 1,000,000 loops
+| Options  | Duration      | Rating           |
+|:--------:|:-------------:|:----------------:|
+| none     | 153 seconds   | 653.6 MWIPS      |
+| `-O1`    | 66 seconds    | 1515.2 MWIPS     |
+| `-O2`    | 67 seconds    | 1492.5 MWIPS     |
+| `-O3`    | 45 seconds    | 2222.2 MWIPS     |
+
 ### HP VISUALIZE C3000 (9000/785/C3000)
 A mid-range Unix workstation released in 1999, based on HP's indigenous PA-8500 microprocessor with 1 MiB of on-die data cache, 512 KiB of on-die instruction cache and a clock frequency of 400 MHz. All tests are performed under HP-UX 11.11 (11i v1) on a system not specifically configured for benchmarking.
 
