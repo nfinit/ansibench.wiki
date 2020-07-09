@@ -157,3 +157,12 @@ _Note: HP C `+O2` is roughly equivalent to GCC `-O1`_
 | `-O3 -ffast-math` | **24 seconds** | **416.7 MWIPS** |
 
 _Note: `-Ofast` is only available in GCC >=4.7_
+
+### DEC VAXstation 4000 VLC
+An entry-level workstation introduced by DEC in 1991, and the smallest full-featured VAX ever built. The VAXstation 4000 VLC is designed around DEC's highly integrated CVAX "SOC" microprocessor with a 1 KiB shared primary instruction/data cache, a novel 8 KiB DRAM secondary cache, and a 25 MHz clock frequency. All tests are performed under OpenVMS 6.1 in an environment not specifically configured for benchmarking.
+
+#### DEC C/C++ 1.2: 1,000 loops
+
+| Options           | Duration       | Rating          |
+|-------------------|:--------------:|:---------------:|
+| none              | 24 seconds     | 4.2 MWIPS       |
