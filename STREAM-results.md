@@ -4,6 +4,7 @@ _Jump to: [Embedded Systems](https://github.com/nfinit/ansibench/wiki/STREAM-res
           [Laptops and Portables](https://github.com/nfinit/ansibench/wiki/STREAM-results#laptops-and-portables), 
           [Desktops/PCs](https://github.com/nfinit/ansibench/wiki/STREAM-results#desktopspersonal-computers), 
           [Workstations](https://github.com/nfinit/ansibench/wiki/STREAM-results#workstations), 
+          [ (+non-unix)](https://github.com/nfinit/ansibench/wiki/STREAM-results#non-unix-workstations),
           [Servers](https://github.com/nfinit/ansibench/wiki/STREAM-results#servers)_
 
 ## Embedded Systems
@@ -103,6 +104,64 @@ A mid-range Unix workstation released in 1999, based on HP's indigenous PA-8500 
 |:----------:|:----------:|:----------:|:--------------:|
 | 399.4 MB/s | 413.5 MB/s | 506.9 MB/s | **508.1 MB/s** |
 
+## Non-Unix Workstations
+The following results are from workstations not running a Unix-like operating system, compatibility environment or otherwise lacking the proper accommodations to build the LINPACK sources provided in this package as-is. Source/build tweaks are noted on a per-system basis.
+
+### DEC VAXstation 4000 VLC
+Introduced by DEC in 1991 as the most inexpensive entry in the new VAXstation 4000 line, the VLC was the smallest full-featured VAX ever built, designed around DEC's highly integrated CVAX "SOC" microprocessor with a 1 KiB shared primary instruction/data cache and an innovative on-die 8 KiB DRAM secondary cache. Through a 32-bit data bus, the SOC attaches to the DC7201 "S-chip" ASIC which provides a 32-bit interface to up to 24 MiB of error-correcting memory to the CPU, as well as ethernet and SCSI subsystems via DMA channels.
+
+Due to the various differences of the OpenVMS environment, building STREAM on this system required some significant modifications to the timing logic, mainly a [VMS-friendly reimplementation](http://www.cs.cmu.edu/afs/cs/project/amulet/amulet3/amulet/bin/OpenVMS/gettimeofday.c) of the `gettimeofday()` function based on the following snippet:
+
+```C
+/* purloined from source code for Xanim, from Mark Podlipec
+   not clear if this was the original of this code
+
+   mangled to kill the timezone pieces */
+/*      
+ *      Provide the UNIX gettimeofday() function for VMS C.
+ *      The timezone is currently unsupported.
+ */
+
+#include <time.h>
+
+int sys$gettim();
+int lib$subx();
+int lib$ediv();
+
+int gettimeofday( struct timeval *tp, int * tzp)
+{
+   long curr_time[2];   /* Eight byte VAX time variable */
+   long jan_01_1970[2] = { 0x4BEB4000,0x7C9567} ;
+   long diff[2];
+   long result;
+   long vax_sec_conv = 10000000;
+ 
+   result = sys$gettim( &curr_time );
+ 
+   result = lib$subx( &curr_time, &jan_01_1970, &diff);
+ 
+   if ( tp != 0) {
+       result = lib$ediv( &vax_sec_conv, &diff,
+                          &(tp->tv_sec), &(tp->tv_usec) );
+       tp->tv_usec = tp->tv_usec / 10;  /* convert 1.e-7 to 1.e-6 */
+   }
+   return ( 0);
+}
+```
+Additional modifications to the base source include:
+* Supplying the DEC run-time library functions `sys$gettim()`, `lib$subx()` and `lib$ediv()` as well as the `timeval` struct required inclusion of the following header files: `lib$routines.h` (for `lib$subx()` and `lib$ediv()`), `starlet.h` (for `sys$gettim()`) and `socket.h` (for `timeval`)
+
+* Any inclusions of `sys/time.h` were replaced with references to `time.h`.
+
+* As OpenVMS does not define `ssize_t`, it was locally defined to `int` for this benchmark.
+
+Performing the above modifications allowed STREAM to compile and run, delivering results in line with expectations compared to other workstations of the time (the 4000 VLC seems to be about 20-30% slower than the officially posted results of some higher-end competitors like the SPARCstation 1 or SGI 4D/25.)
+
+#### DEC C/C++ 1.2, `/OPTIMIZE=ALL`: 100,000 element array
+
+| Copy     | Scale    | Add       | **Triad**    |
+|:--------:|:--------:|:---------:|:------------:|
+| 8.9 MB/s | 8.4 MB/s | 10.0 MB/s | **7.7 MB/s** |
 ## Servers
 ### Sun Fire T1000
 The Sun Fire T1000 is an entry-level 1U rackmounted server released in early 2006 as one of the first systems to use Sun's radically multi-threaded UltraSPARC T1 "Niagra" microprocessor, derived from a SPARC implementation originally developed by [Afara Websystems](https://en.wikipedia.org/wiki/Afara_Websystems) that features four, six or eight relatively simple SPARC V9 cores with individual 16 KiB instruction caches and 8 KiB data caches, a shared 3 MiB secondary cache and a single floating-point unit shared among all cores. Each core also has four threads, all sharing a single pipeline and a massive register file composed of 640 64-bit registers that allows for a thread's state to be quickly saved and resumed in a single cycle in order to maximize processor utilization in heavily multi-threaded workloads. 
