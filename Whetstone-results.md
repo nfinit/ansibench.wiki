@@ -3,7 +3,8 @@ This page stores various results obtained from running the Whetstone benchmark i
 _Jump to: [Embedded Systems](https://github.com/nfinit/ansibench/wiki/Whetstone-results#embedded-systems), 
           [Laptops and Portables](https://github.com/nfinit/ansibench/wiki/Whetstone-results#laptops-and-portables), 
           [Desktops/PCs](https://github.com/nfinit/ansibench/wiki/Whetstone-results#desktopspersonal-computers), 
-          [Workstations](https://github.com/nfinit/ansibench/wiki/Whetstone-results#workstations)_
+          [Workstations](https://github.com/nfinit/ansibench/wiki/Whetstone-results#workstations)
+          [ (+non-unix)](https://github.com/nfinit/ansibench/wiki/Whetstone-results#non-unix-workstations)_
 
 ## Embedded Systems
 ### HP t5325
@@ -158,11 +159,19 @@ _Note: HP C `+O2` is roughly equivalent to GCC `-O1`_
 
 _Note: `-Ofast` is only available in GCC >=4.7_
 
+## Non-Unix Workstations
+The following results are from workstations not running a Unix-like operating system, compatibility environment or otherwise lacking the proper accommodations to build the LINPACK sources provided in this package as-is. Source/build tweaks are noted on a per-system basis.
+
 ### DEC VAXstation 4000 VLC
-An entry-level workstation introduced by DEC in 1991, and the smallest full-featured VAX ever built. The VAXstation 4000 VLC is designed around DEC's highly integrated CVAX "SOC" microprocessor with a 1 KiB shared primary instruction/data cache, a novel 8 KiB DRAM secondary cache, and a 25 MHz clock frequency. All tests are performed under OpenVMS 6.1 in an environment not specifically configured for benchmarking.
+An entry-level workstation introduced by DEC in 1991, and the smallest full-featured VAX ever built. The VAXstation 4000 VLC is designed around DEC's highly integrated CVAX "SOC" microprocessor with a 1 KiB shared primary instruction/data cache, a novel 8 KiB DRAM secondary cache, and a 25 MHz clock frequency. 
+
+All tests are performed under OpenVMS 6.1 in an environment not specifically configured for benchmarking. No source modifications were required to build this file in a VMS environment.
 
 #### DEC C/C++ 1.2: 1,000 loops
 
 | Options           | Duration       | Rating          |
 |-------------------|:--------------:|:---------------:|
 | none              | 24 seconds     | 4.2 MWIPS       |
+| /OPTIMIZE=ALL     | 24 seconds     | 4.2 MWIPS       |
+
+DEC compiler optimizations do not seem to meaningfully impact performance of this benchmark.
