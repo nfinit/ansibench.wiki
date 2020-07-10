@@ -235,7 +235,7 @@ The particular example tested was equipped with dual 200 MHz Pentium Pro micropr
 #### Microsoft Visual C++ 5.0: 100 x 100 matrices
 
 | Options                             | Single-precision  | Double-precision  |
-|:------------------------------------|:-----------------:|:-----------------:|
+|:-----------------------------------:|:-----------------:|:-----------------:|
 | No optimizations                    | 20.012 MFLOPS     | 18.091 MFLOPS     |
 | Full optimization, 80486 code       | 59.081 MFLOPS     | **48.319 MFLOPS** |
 | Full optimization, Pentium code     | 62.270 MFLOPS     | 45.227 MFLOPS     |
@@ -245,7 +245,7 @@ The particular example tested was equipped with dual 200 MHz Pentium Pro micropr
 #### Microsoft Visual C++ 5.0: 1000 x 1000 matrices
 
 | Options                             | Single-precision  | Double-precision  |
-|:------------------------------------|:-----------------:|:-----------------:|
+|:-----------------------------------:|:-----------------:|:-----------------:|
 | No optimizations                    | 19.404 MFLOPS     | 11.989 MFLOPS     |
 | Full optimization, 80486 code       | 31.472 MFLOPS     | 13.396 MFLOPS     |
 | Full optimization, Pentium code     | 31.558 MFLOPS     | **13.413 MFLOPS** |
@@ -253,6 +253,26 @@ The particular example tested was equipped with dual 200 MHz Pentium Pro micropr
 | Full optimization, blended code     | 31.469 MFLOPS     | 13.296 MFLOPS     |
 
 _Build notes: No modifications to the LINPACK sources are required for Visual C++ 5.0, but build configurations were used instead of the standard makefile. These configurations were derived from the default `Win32 Debug` configuration with optimizations added as needed._
+
+### DEC VAXstation 4000VLC
+
+Introduced by DEC in 1991 as the most inexpensive entry in the new VAXstation 4000 line, the VLC was the smallest full-featured VAX ever built, designed around DEC's highly integrated CVAX "SOC" microprocessor with a 1 KiB shared primary instruction/data cache and an innovative on-die 8 KiB DRAM secondary cache. Through a 32-bit data bus, the SOC attaches to the DC7201 "S-chip" ASIC which provides a 32-bit interface to up to 24 MiB of error-correcting memory to the CPU, as well as ethernet and SCSI subsystems via DMA channels.
+
+#### DEC C/C++ 1.2: 100 x 100 matrices
+
+| Options         | Single-precision | Double-precision   |
+|:---------------:|:----------------:|:------------------:|
+| None            | **1.055 MFLOPS** | **706.667 KFLOPS** |
+| `/OPTIMIZE=ALL` | **1.055 MFLOPS** | 681.124 KFLOPS     |
+
+#### DEC C/C++ 1.2: 1000 x 1000 matrices
+
+| Options         | Single-precision | Double-precision   |
+|:---------------:|:----------------:|:------------------:|
+| None            | **1.254 MFLOPS** | **721.519 KFLOPS** |
+| `/OPTIMIZE=ALL` | **1.254 MFLOPS** | 721.023 KFLOPS     |
+
+_Build notes: No special accommodations were required to build LINPACK under OpenVMS._
 
 ## Servers
 ### Sun Fire T1000
