@@ -76,6 +76,17 @@ Released in late 2006 as one of Lenovo's first entries into the United States ma
 |:----------:|:----------:|:----------:|:--------------:|
 | 4.164 GB/s | 2.296 GB/s | 2.444 GB/s | **2.410 GB/s** |
 
+### Apple iMac G5 (1.6 GHz 17'')
+Introduced with the original lineup in August 2004, the 1.6 GHz 17'' model was the slowest generally available G5 system sold by Apple, designed around IBM's 64-bit PowerPC 970FX microprocessor featuring a 32 KiB data cache, 64 KiB instruction cache and a unified 512 KiB secondary cache on-chip. The 970FX interfaces to an off-chip DDR memory controller by a 533 MHz, 64-bit data bus composed of two separate 32-bit uni-directional buses. This system is outfitted with 256 MiB of DDR memory clocked at 200 MHz (with an effective 400 MT/s data rate.)
+
+All tests are performed under Mac OS 10.3.5, on a system not specifically configured for benchmarking. 
+
+#### Apple GCC 3.3, `-O2`: 1,000,000 element array
+
+| Copy       | Scale      | Add        | **Triad**      |
+|:----------:|:----------:|:----------:|:--------------:|
+| 1.209 GB/s | 1.224 GB/s | 1.347 GB/s | **1.350 GB/s** |
+
 ## Workstations
 
 ### Apple Power Mac G5 (Late 2005/2.3DC)
