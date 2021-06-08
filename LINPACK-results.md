@@ -12,7 +12,7 @@ _Jump to: [Embedded Systems](https://github.com/nfinit/ansibench/wiki/LINPACK-re
 
 ## Embedded Systems
 ### HP t5325
-The t5325 is a miniscule low-power thin client unveiled by HP in late 2009, designed around a Marvell Kirkwood 88F6281 system-on-a-chip implementing a Marvell designed ARMv5TE-compliant "Sheeva" processor core clocked at 1.2 GHz with independent 16 KiB instruction and data caches and a 256 KiB unified secondary cache. Derived from the ARM926EJ-S, the Sheeva core does _not_ feature an on-chip floating point unit. 
+The t5325 is a miniscule low-power thin client unveiled by HP in late 2009, designed around a Marvell Kirkwood 88F6281 system-on-a-chip implementing a Marvell designed ARMv5TE-compliant "Sheeva" processor core clocked at 1.2 GHz with independent 16 KiB instruction and data caches and a 256 KiB unified secondary cache. The Sheeva core does _not_ feature an on-chip floating point unit. 
 
 The t5325 features 512 MiB of onboard DDR2 memory with 800 MT/s data rate, connected to the Kirkwood SoC's on-die memory controller through a 16-bit interface. All tests are performed under the HP "ThinPro" operating system, a lightly customized variant of Debian Lenny, on a system not specifically configured for benchmarking.
 
@@ -37,6 +37,34 @@ With no floating point unit of any kind, the t5325's Kirkwood processor returns 
 | `-O2`             | 18.284 MFLOPS     | **11.298 MFLOPS** |
 | `-O3`             | 18.304 MFLOPS     | 11.275 MFLOPS     |
 | `-O3 -ffast-math` | **18.314 MFLOPS** | 11.245 MFLOPS     |
+
+### HP Media Vault Pro mv5150
+HP's second-generation Media Vault network storage appliance, first released in 2008, based on a Marvell Orion 88F5182 system-on-a-chip implementing a Marvell designed ARMv5TE-compliant "Feroceon" processor core clocked at 500 MHz with independent 32 KiB instruction and data
+caches. 
+
+The mv5150 features 128 MiB of onboard DDR2 memory with 800 MT/s data rate, connected to the Orion SoC's on-die memory controller through a 16-bit interface. All tests are performed under the Media Vault's embedded Linux 2.6.12.6 operating system, which has not been specifically configured for benchmarking.
+
+With no floating point unit of any kind, the mv5150's Orion processor returns abysmal results on LINPACK and similar FP-heavy applications, up to nearly one hundred times slower than the PA-8500 powered [HP VISUALIZE C3000](https://github.com/nfinit/ansibench/wiki/LINPACK-results#hp-visualize-c3000-9000785c3000) to which it otherwise roughly equals in integer performance based on its peak CoreMark score.
+
+#### GCC 3.4.4: 100 x 100 matrices
+
+| Options           | Single-precision  | Double-precision  |
+|:-----------------:|:-----------------:|:-----------------:|
+| none              | 4.874 MFLOPS      | 3.539 MFLOPS      |
+| `-O1`             | 5.653 MFLOPS      | 3.885 MFLOPS      |
+| `-O2`             | 5.570 MFLOPS      | **4.156 MFLOPS**  |
+| `-O3`             | **5.739 MFLOPS**  | 4.013 MFLOPS      |
+| `-O3 -ffast-math` | 5.653 MFLOPS      | 4.038 MFLOPS      |
+
+#### GCC 3.4.4: 1000 x 1000 matrices
+
+| Options           | Single-precision  | Double-precision  |
+|:-----------------:|:-----------------:|:-----------------:|
+| none              | 4.680 MFLOPS      | 3.304 MFLOPS      |
+| `-O1`             | 5.454 MFLOPS      | 3.729 MFLOPS      |
+| `-O2`             | 5.476 MFLOPS      | 3.775 MFLOPS      |
+| `-O3`             | 5.476 MFLOPS      | **3.800 MFLOPS**  |
+| `-O3 -ffast-math` | **5.484 MFLOPS**  | 3.799 MFLOPS      |
 
 
 ## Laptops and Portables
