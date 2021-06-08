@@ -31,6 +31,19 @@ The t5325 is a miniscule low-power thin client unveiled by HP in late 2009, desi
 | `-O2`             | 1873.54           |
 | `-O3`             | **2214.84**       |
 
+### HP Media Vault Pro mv5150
+HP's second-generation Media Vault network storage appliance, first released in 2008, based on a Marvell Orion 88F5182 system-on-a-chip implementing a Marvell designed ARMv5TE-compliant "Feroceon" processor core clocked at 500 MHz with independent 32 KiB instruction and data
+caches. All tests are performed under the Media Vault's embedded Linux 2.6.12.6 operating system, which has not been specifically configured
+for benchmarking.
+
+#### GCC 3.4.4: 40,000 iterations
+| Options           | Iterations/second |
+|:-----------------:|:-----------------:|
+| none              | 222.72            |
+| `-O1`             | 533.19            |
+| `-O2`             | 665.56            |
+| `-O3`             | **775.95**        |
+
 ## Laptops and Portables
 ### Apple iBook G4 (Mid-2005/1.33)
 The last and fastest of the 12'' consumer-oriented iBook G4 line, the mid-2005 model is built around the 32-bit PowerPC 7447a microprocessor fabricated by Freescale Semiconductor, then recently spun off from Motorola in the previous year. The 7447a is the final desktop iteration of the PowerPC 7400 'G4' microprocessor used by Apple in their systems, featuring two 32 KiB primary caches for instructions and data, a single 512 KiB on-die unified secondary cache, and some additional mobile-oriented features, such as dynamic frequency scaling and an on-chip thermal diode. As implied by the system model, the processor clock is 1.33 GHz. All tests are performed under Mac OS X 10.4 on a system not specifically configured for benchmarking.
