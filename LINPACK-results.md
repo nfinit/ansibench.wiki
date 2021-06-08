@@ -40,11 +40,11 @@ With no floating point unit of any kind, the t5325's Kirkwood processor returns 
 
 ### HP Media Vault Pro mv5150
 HP's second-generation Media Vault network storage appliance, first released in 2008, based on a Marvell Orion 88F5182 system-on-a-chip implementing a Marvell designed ARMv5TE-compliant "Feroceon" processor core clocked at 500 MHz with independent 32 KiB instruction and data
-caches. 
+caches. The Feroceon core does _not_ feature an on-chip floating point unit. 
 
 The mv5150 features 128 MiB of onboard DDR2 memory with 800 MT/s data rate, connected to the Orion SoC's on-die memory controller through a 16-bit interface. All tests are performed under the Media Vault's embedded Linux 2.6.12.6 operating system, which has not been specifically configured for benchmarking.
 
-With no floating point unit of any kind, the mv5150's Orion processor returns abysmal results on LINPACK and similar FP-heavy applications, up to nearly one hundred times slower than the PA-8500 powered [HP VISUALIZE C3000](https://github.com/nfinit/ansibench/wiki/LINPACK-results#hp-visualize-c3000-9000785c3000) to which it otherwise roughly equals in integer performance based on its peak CoreMark score.
+With no floating point unit of any kind, the mv5150's Orion processor returns abysmal results on LINPACK and similar FP-heavy applications, nearly eighty times slower than the PA-8500 powered [HP VISUALIZE C3000](https://github.com/nfinit/ansibench/wiki/LINPACK-results#hp-visualize-c3000-9000785c3000) to which it otherwise roughly equals in integer performance based on its peak CoreMark score.
 
 #### GCC 3.4.4: 100 x 100 matrices
 
