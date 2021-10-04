@@ -63,8 +63,6 @@ Announced at CES 2010 and launched on Verizon Wireless on March 2010, the Pre Pl
 | `-O2`             | 1211.02           |
 | `-O3`             | **1405.48**       |
 
-Increasing clocks from 500 MHz to 600 MHz results in a ~65% increase in performance
-
 #### GCC 4.2.3: 40,000 iterations, Palm default profile (1 GHz overclock)
 | Options           | Iterations/second |
 |:-----------------:|:-----------------:|
