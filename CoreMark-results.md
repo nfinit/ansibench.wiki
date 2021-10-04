@@ -2,7 +2,8 @@ This page stores various results obtained from running the CoreMark benchmark in
 
 The results presented on this page are strictly unofficial, please refer to [the CoreMark scores page on the EEMBC website](https://www.eembc.org/coremark/scores.php) for official results.
 
-_Jump to: [Embedded systems](https://github.com/nfinit/ansibench/wiki/CoreMark-results#embedded-systems),
+_Jump to: [Embedded Systems](https://github.com/nfinit/ansibench/wiki/CoreMark-results#embedded-systems),
+          [Mobile Devices](https://github.com/nfinit/ansibench/wiki/CoreMark-results#mobile-devices),
           [Laptops and Portables](https://github.com/nfinit/ansibench/wiki/CoreMark-results#laptops-and-portables),
           [Workstations](https://github.com/nfinit/ansibench/wiki/CoreMark-results#workstations),
           [Servers](https://github.com/nfinit/ansibench/wiki/CoreMark-results#servers)_
@@ -32,9 +33,7 @@ The t5325 is a miniscule low-power thin client unveiled by HP in late 2009, desi
 | `-O3`             | **2214.84**       |
 
 ### HP Media Vault Pro mv5150
-HP's second-generation Media Vault network storage appliance, first released in 2008, based on a Marvell Orion 88F5182 system-on-a-chip implementing a Marvell designed ARMv5TE-compliant "Feroceon" processor core clocked at 500 MHz with independent 32 KiB instruction and data
-caches. All tests are performed under the Media Vault's embedded Linux 2.6.12.6 operating system, which has not been specifically configured
-for benchmarking.
+HP's second-generation Media Vault network storage appliance, first released in 2008, based on a Marvell Orion 88F5182 system-on-a-chip implementing a Marvell designed ARMv5TE-compliant "Feroceon" processor core clocked at 500 MHz with independent 32 KiB instruction and data caches. All tests are performed under the Media Vault's embedded Linux 2.6.12.6 operating system, which has not been specifically configured for benchmarking.
 
 #### GCC 3.4.4: 40,000 iterations
 | Options           | Iterations/second |
@@ -43,6 +42,36 @@ for benchmarking.
 | `-O1`             | 533.19            |
 | `-O2`             | 665.56            |
 | `-O3`             | **775.95**        |
+
+## Mobile Devices
+### Palm Pre Plus
+Announced at CES 2010 and launched on Verizon Wireless on March 2010, the Pre Plus was an updated version of Palm's innovative Pre smartphone with double the RAM (512 MiB) and storage (16 GiB), as well as a new touch-based gesture area rather than the previous home button. Like the Pre, the Pre Plus is designed around Texas Instruments' OMAP3430 multimedia processor featuring an ARM Cortex-A8 core clocked at 500 MHz with independent 16 KiB instruction and data caches as well as a unified 256 KiB second-level cache. All tests are performed under WebOS 1.4.5 with WebOS Internals' *UberKernel* allowing for greater range of clock frequency tweaking, but otherwise no benchmarking-specific configuration.
+
+#### GCC 4.2.3: 20,000 iterations, Palm stock speed (500 MHz underclock)
+| Options           | Iterations/second |
+|:-----------------:|:-----------------:|
+| none              | 285.63            |
+| `-O1`             | 939.41            |
+| `-O2`             | 1014.71           |
+| `-O3`             | **1175.09**       |
+
+#### GCC 4.2.3: 20,000 iterations, OMAP3430 standard clock (600 MHz)
+| Options           | Iterations/second |
+|:-----------------:|:-----------------:|
+| none              | 341.76            | 17%
+| `-O1`             | 1123.28           |
+| `-O2`             | 1211.02           |
+| `-O3`             | **1405.48**       |
+
+Increasing clocks from 500 MHz to 600 MHz results in a ~65% increase in performance
+
+#### GCC 4.2.3: 40,000 iterations, Palm default profile (1 GHz overclock)
+| Options           | Iterations/second |
+|:-----------------:|:-----------------:|
+| none              | 565.29            |
+| `-O1`             | 1893.93           |
+| `-O2`             | 2009.04           | 
+| `-O3`             | **2358.49**       |
 
 ## Laptops and Portables
 ### Apple iBook G4 (Mid-2005/1.33)
