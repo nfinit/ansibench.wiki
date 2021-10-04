@@ -55,7 +55,7 @@ Announced at CES 2010 and launched on Verizon Wireless on March 2010, the Pre Pl
 | `-O2`             | 1014.71           |
 | `-O3`             | **1175.09**       |
 
-#### GCC 4.2.3: 20,000 iterations, OMAP3430 standard clock (600 MHz)
+****GCC 4.2.3: 20,000 iterations, OMAP3430 standard clock (600 MHz)****
 | Options           | Iterations/second |
 |:-----------------:|:-----------------:|
 | none              | 341.76            | 17%
@@ -63,7 +63,7 @@ Announced at CES 2010 and launched on Verizon Wireless on March 2010, the Pre Pl
 | `-O2`             | 1211.02           |
 | `-O3`             | **1405.48**       |
 
-#### GCC 4.2.3: 40,000 iterations, Palm default profile (1 GHz overclock)
+****GCC 4.2.3: 40,000 iterations, Palm default profile (1 GHz overclock)****
 | Options           | Iterations/second |
 |:-----------------:|:-----------------:|
 | none              | 565.29            |
@@ -75,7 +75,7 @@ Announced at CES 2010 and launched on Verizon Wireless on March 2010, the Pre Pl
 ### Apple iBook G4 (Mid-2005/1.33)
 The last and fastest of the 12'' consumer-oriented iBook G4 line, the mid-2005 model is built around the 32-bit PowerPC 7447a microprocessor fabricated by Freescale Semiconductor, then recently spun off from Motorola in the previous year. The 7447a is the final desktop iteration of the PowerPC 7400 'G4' microprocessor used by Apple in their systems, featuring two 32 KiB primary caches for instructions and data, a single 512 KiB on-die unified secondary cache, and some additional mobile-oriented features, such as dynamic frequency scaling and an on-chip thermal diode. As implied by the system model, the processor clock is 1.33 GHz. All tests are performed under Mac OS X 10.4 on a system not specifically configured for benchmarking.
 
-#### Apple GCC 4.0.1: 80,000 iterations
+****Apple GCC 4.0.1: 80,000 iterations****
 | Options           | Iterations/second |
 |:-----------------:|:-----------------:|
 | none              | 847.37            |
@@ -87,7 +87,7 @@ The last and fastest of the 12'' consumer-oriented iBook G4 line, the mid-2005 m
 ### Apple Power Mac G5 (Late 2005/2.3DC)
 The mid range of Apple's final generation of PowerPC-based professional systems, the 2.3DC was introduced in October 2005 and featured IBM's new dual-core 64-bit PowerPC 970MP processor, which featured two PowerPC 970 cores each with 32 KiB data cache, 64 KiB instruction cache, and a unified 1 MiB secondary cache. This system has a clock frequency of 2.3 GHz. All tests are performed under Mac OS 10.4.11, on a system not specifically configured for benchmarking.
 
-#### Apple GCC 4.0.1: 60,000 iterations
+****Apple GCC 4.0.1: 60,000 iterations****
 | Options           | Iterations/second |
 |:-----------------:|:-----------------:|
 | none              | 851.79            |
@@ -98,7 +98,7 @@ The mid range of Apple's final generation of PowerPC-based professional systems,
 ### HP VISUALIZE C3000 (9000/785/C3000)
 A mid-range Unix workstation released in 1999, based on HP's indigenous PA-8500 microprocessor with 1 MiB of on-die data cache, 512 KiB of on-die instruction cache and a clock frequency of 400 MHz. All tests are performed under HP-UX 11.11 (11i v1) on a system not specifically configured for benchmarking.
 
-#### HP C B.11.11.16: 20,000 iterations
+****HP C B.11.11.16: 20,000 iterations****
 | Options | Iterations/second |
 |:-------:|:-----------------:|
 | none    | 182.82            |
@@ -110,7 +110,7 @@ A mid-range Unix workstation released in 1999, based on HP's indigenous PA-8500 
 
 _Note: HP C `+O2` is roughly equivalent to GCC `-O1`_
 
-#### GCC 4.2.3: 20,000 iterations
+****GCC 4.2.3: 20,000 iterations****
 | Options           | Iterations/second |
 |:-----------------:|:-----------------:|
 | none              | 205.21            |
@@ -127,7 +127,7 @@ The Sun Fire T1000 is an entry-level 1U rackmounted server released in early 200
 
 All tests are performed on a T1000 with an 8-core UltraSPARC T1 running Solaris 10 10/09 with no specific configuration for benchmarking purposes. **Because the ANSIbench makefile is not yet set up to build CoreMark with multi-thread support, all results are for execution on one thread only.** Keep this in mind when interpreting these results, as the T1's single-thread performance can be incredibly weak, even weaker than many low-power embedded processors like the ARM9 chip found in the [HP t5325](https://github.com/nfinit/ansibench/wiki/CoreMark-results#hp-t5325) above.
 
-#### Sun Studio 12/Sun C 5.9: 20,000 iterations, 1 thread
+****Sun Studio 12/Sun C 5.9: 20,000 iterations, 1 thread****
 | Options | Iterations/second |
 |:-------:|:-----------------:|
 | none    | 594.71            |
@@ -138,7 +138,7 @@ All tests are performed on a T1000 with an 8-core UltraSPARC T1 running Solaris 
 | `-xO5`  | 1058.20           |
 | `-fast` | 1048.77           |
 
-#### GCC 5.5.0: 20,000 iterations, 1 thread
+****GCC 5.5.0: 20,000 iterations, 1 thread****
 | Options  | Iterations/second |
 |:--------:|:-----------------:|
 | none     | 253.07            |
