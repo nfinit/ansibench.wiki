@@ -3,7 +3,7 @@ This page stores various results obtained from running the CoreMark benchmark in
 The results presented on this page are strictly unofficial, please refer to [the CoreMark scores page on the EEMBC website](https://www.eembc.org/coremark/scores.php) for official results.
 
 _Jump to: [Embedded Systems](https://github.com/nfinit/ansibench/wiki/CoreMark-results#embedded-systems),
-          [Mobile Devices](https://github.com/nfinit/ansibench/wiki/CoreMark-results#mobile-devices),
+          [Mobile Phones](https://github.com/nfinit/ansibench/wiki/CoreMark-results#mobile-phones),
           [Laptops and Portables](https://github.com/nfinit/ansibench/wiki/CoreMark-results#laptops-and-portables),
           [Workstations](https://github.com/nfinit/ansibench/wiki/CoreMark-results#workstations),
           [Servers](https://github.com/nfinit/ansibench/wiki/CoreMark-results#servers)_
