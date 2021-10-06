@@ -1,6 +1,7 @@
 This page stores various results obtained from running the STREAM benchmark included in this package. **Bold** text indicates the best result in a given category.
 
 _Jump to: [Embedded Systems](https://github.com/nfinit/ansibench/wiki/STREAM-results#embedded-systems), 
+          [Mobile Phones](https://github.com/nfinit/ansibench/wiki/STREAM-results#mobile-phones), 
           [Laptops and Portables](https://github.com/nfinit/ansibench/wiki/STREAM-results#laptops-and-portables), 
           [Desktops/PCs](https://github.com/nfinit/ansibench/wiki/STREAM-results#desktopspersonal-computers), 
           [Workstations](https://github.com/nfinit/ansibench/wiki/STREAM-results#workstations), 
