@@ -34,6 +34,28 @@ Announced at CES 2010 and launched on Verizon Wireless on March 2010, the Pre Pl
 
 The Pre Plus features 512 MiB of 400MT/S LPDDR memory mounted directly on the OMAP3430 package and attached to its on-die memory controller via a 32-bit bus. All tests are performed under WebOS 1.4.5 with WebOS Internals' *UberKernel* allowing for greater range of clock frequency tweaking, but otherwise no benchmarking-specific configuration.
 
+**GCC 4.2.3, `-O2`, Palm default profile (500 MHz underclock)**
+
+*Overall index*
+| Index | Integer | Floating-point | Memory |
+|:-----:|:-------:|:--------------:|:------:|
+| K6    | 2.073   | 0.213          | 1.980  |
+| P90   | 8.147   | 0.384          | *N/A*  |
+
+*Result breakdown*
+| Test                     | Iterations/sec | P90 Index | K6 Index |
+|:------------------------:|:--------------:|:---------:|:--------:|
+| Numeric Sort             | 188.8          | 4.84      | 1.59     |
+| String Sort              | 22.343         | 9.98      | 1.55     |
+| Bitfield Manipulation    | 4.4853e+07     | 7.69      | 1.61     |
+| Floating-Point Emulation | 20.686         | 9.93      | 2.29     |
+| Fourier Coefficients     | 202.79         | 0.23      | 0.13     |
+| Assignment Algorithm     | 3.1689         | 12.06     | 3.13     |
+| Huffman Compression      | 441.38         | 6.75      | 2.00     |
+| IDEA Encryption          | 285.77         | 7.92      | 2.53     |
+| Neural Net               | 0.30925        | 0.50      | 0.21     |
+| LU Decomposition         | 9.5599         | 0.50      | 0.36     |
+
 **GCC 4.2.3, `-O2`, 1 GHz overclock**
 
 *Overall index*
