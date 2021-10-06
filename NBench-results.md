@@ -6,16 +6,15 @@ _Jump to: [Embedded Systems](https://github.com/nfinit/ansibench/wiki/NBench-res
 ### HP t5700
 Released in early 2003, the t5700 was among HP's first PC-compatible thin clients, featuring Transmeta's Crusoe TM5800 x86-compatible 128-bit VLIW microprocessor with independent 64 KiB instruction and data caches as well as a 512 KiB unified secondary cache. One of the Crusoe's dual on-die memory controllers is directly interfaced to 256 MiB of 266 MT/s DDR memory through a 64-bit wide data bus. All tests are performed under Debian 9.0.3 on a system not specifically configured for benchmarking.
 
-#### GCC 6.3.0, `-O2`
+**GCC 6.3.0, `-O2`**
 
-##### Overall index
+*Overall index*
 | Index | Integer | Floating-point | Memory |
 |:-----:|:-------:|:--------------:|:------:|
 | K6    | 5.679   | 2.966          | 4.171  |
 | P90   | 19.939  | 5.348          | *N/A*  |
 
-##### Test results
-
+*Result breakdown*
 | Test                     | Iterations/sec | P90 Index | K6 Index |
 |:------------------------:|:--------------:|:---------:|:--------:|
 | Numeric Sort             | 427.71         | 10.97     | 3.60     |
