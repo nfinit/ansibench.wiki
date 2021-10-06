@@ -18,7 +18,7 @@ The t5325 features 512 MiB of onboard DDR2 memory with 800 MT/s data rate, conne
 
 With no floating point unit of any kind, the t5325's Kirkwood processor returns abysmal results on LINPACK and similar FP-heavy applications despite its reasonable 1.2 GHz clock frequency and on-die secondary cache, even with maximal optimization.
 
-#### GCC 4.2.4: 100 x 100 matrices
+**GCC 4.2.4: 100 x 100 matrices**
 
 | Options           | Single-precision  | Double-precision  |
 |:-----------------:|:-----------------:|:-----------------:|
@@ -28,7 +28,7 @@ With no floating point unit of any kind, the t5325's Kirkwood processor returns 
 | `-O3`             | 18.650 MFLOPS     | **11.902 MFLOPS** |
 | `-O3 -ffast-math` | 18.384 MFLOPS     | 11.839 MFLOPS     |
 
-#### GCC 4.2.4: 1000 x 1000 matrices
+**GCC 4.2.4: 1000 x 1000 matrices**
 
 | Options           | Single-precision  | Double-precision  |
 |:-----------------:|:-----------------:|:-----------------:|
@@ -46,7 +46,7 @@ The mv5150 features 128 MiB of onboard DDR2 memory with 800 MT/s data rate, conn
 
 With no floating point unit of any kind, the mv5150's Orion processor returns abysmal results on LINPACK and similar FP-heavy applications, nearly eighty times slower than the PA-8500 powered [HP VISUALIZE C3000](https://github.com/nfinit/ansibench/wiki/LINPACK-results#hp-visualize-c3000-9000785c3000) to which it otherwise roughly equals in integer performance based on its peak CoreMark score.
 
-#### GCC 3.4.4: 100 x 100 matrices
+**GCC 3.4.4: 100 x 100 matrices**
 
 | Options           | Single-precision  | Double-precision  |
 |:-----------------:|:-----------------:|:-----------------:|
@@ -56,7 +56,7 @@ With no floating point unit of any kind, the mv5150's Orion processor returns ab
 | `-O3`             | **5.739 MFLOPS**  | 4.013 MFLOPS      |
 | `-O3 -ffast-math` | 5.653 MFLOPS      | 4.038 MFLOPS      |
 
-#### GCC 3.4.4: 1000 x 1000 matrices
+**GCC 3.4.4: 1000 x 1000 matrices**
 
 | Options           | Single-precision  | Double-precision  |
 |:-----------------:|:-----------------:|:-----------------:|
@@ -71,7 +71,7 @@ With no floating point unit of any kind, the mv5150's Orion processor returns ab
 ### Panasonic ToughBook U1
 The ToughBook U1 is a unique and highly ruggedized UMPC released by Panasonic in 2008, and built around Intel's hyper-threaded "Silverthorne" Atom microprocessor, featuring a 32 KiB instruction cache and a 24 KiB data cache, along with a unified 512 KiB secondary cache. The Z520 model featured in the U1 has a 1.33 GHz clock frequency, and is connected to an Intel US15W System Controller Hub using a 533 MHz front-side bus. The US15W SCH features an integrated memory controller connected to 1 GiB of on-board DDR2 memory, likely with 533 MT/s data rate, though 400 MT/s is possible. All tests are performed under Windows XP with the Cygwin environment, on a system not specifically configured for benchmarking.
 
-#### GCC 5.4.0: 100 x 100 matrices
+**GCC 5.4.0: 100 x 100 matrices**
 
 | Options  | Single-precision   | Double-precision   |
 |:--------:|:------------------:|:------------------:|
@@ -81,7 +81,7 @@ The ToughBook U1 is a unique and highly ruggedized UMPC released by Panasonic in
 | `-O3`    | **169.706 MFLOPS** | **165.363 MFLOPS** |
 | `-Ofast` | 160.667 MFLOPS     | 160.949 MFLOPS     |
 
-#### GCC 5.4.0: 1000 x 1000 matrices
+**GCC 5.4.0: 1000 x 1000 matrices**
 
 | Options  | Single-precision   | Double-precision   |
 |:--------:|:------------------:|:------------------:|
@@ -98,7 +98,7 @@ The E6420 is a midrange 14-inch business notebook introduced in early 2012, this
 
 **All results reflect single-threaded execution. This version of LINPACK does not take any advantage of multi-core and multi-threaded processors.**
 
-#### GCC 4.8.5: 100 x 100 matrices
+**GCC 4.8.5: 100 x 100 matrices**
 
 | Options  | Single-precision | Double-precision |
 |:--------:|:----------------:|:----------------:|
@@ -108,7 +108,7 @@ The E6420 is a midrange 14-inch business notebook introduced in early 2012, this
 | `-O3`    | **3.112 GFLOPS** | **2.731 GFLOPS** |
 | `-Ofast` | 2.731 GFLOPS     | 2.412 GFLOPS     |
 
-#### GCC 4.8.5: 1000 x 1000 matrices
+**GCC 4.8.5: 1000 x 1000 matrices**
 
 | Options  | Single-precision | Double-precision |
 |:--------:|:----------------:|:----------------:|
@@ -121,7 +121,7 @@ The E6420 is a midrange 14-inch business notebook introduced in early 2012, this
 ### Apple iBook G4 (Mid-2005/1.33)
 The last and fastest of the 12'' consumer-oriented iBook G4 line, the mid-2005 model is built around a 1.33 GHz-clocked, 32-bit PowerPC 7447a microprocessor fabricated by Freescale Semiconductor, then recently spun off from Motorola in the previous year. The 7447a is the final desktop iteration of the PowerPC 7400 'G4' microprocessor used by Apple in their systems, featuring two 32 KiB primary caches for instructions and data, a single 512 KiB on-die unified secondary cache, and some additional mobile-oriented features, such as dynamic frequency scaling and an on-chip thermal diode. The 7447a is interfaced to 512 MiB of on-board 333 MT/s DDR memory through the Intrepid ASIC, to which it is attached via a 133 MHz, 64-bit wide data bus. Intrepid also provides I/O device control and most other functionality to the complete system. All tests are performed under Mac OS X 10.4 on a system not specifically configured for benchmarking.
 
-#### Apple GCC 4.0.1: 100 x 100 Matrices
+**Apple GCC 4.0.1: 100 x 100 Matrices**
 
 | Options  | Single-precision   | Double-precision   |
 |:--------:|:------------------:|:------------------:|
@@ -130,7 +130,7 @@ The last and fastest of the 12'' consumer-oriented iBook G4 line, the mid-2005 m
 | `-O2`    | 441.236 MFLOPS     | 433.309 MFLOPS     |
 | `-O3`    | **502.518 MFLOPS** | **509.596 MFLOPS** |
 
-#### Apple GCC 4.0.1: 1000 x 1000 Matrices
+**Apple GCC 4.0.1: 1000 x 1000 Matrices**
 
 | Options  | Single-precision   | Double-precision   |
 |:--------:|:------------------:|:------------------:|
@@ -145,7 +145,7 @@ Released in late 2006 as one of Lenovo's first entries into the United States ma
 
 **All results reflect single-threaded execution. This version of LINPACK does not take any advantage of multi-core processors.**
 
-#### GCC 4.8.5: 100 x 100 matrices
+**GCC 4.8.5: 100 x 100 matrices**
 
 | Options  | Single-precision | Double-precision |
 |:--------:|:----------------:|:----------------:|
@@ -155,7 +155,7 @@ Released in late 2006 as one of Lenovo's first entries into the United States ma
 | `-O3`    | 1.234 GFLOPS     | **1.005 GFLOPS** |
 | `-Ofast` | **1.304 GFLOPS** | **1.005 GFLOPS** |
 
-#### GCC 4.8.5: 1000 x 1000 matrices
+**GCC 4.8.5: 1000 x 1000 matrices**
 
 | Options  | Single-precision   | Double-precision   |
 |:--------:|:------------------:|:------------------:|
@@ -173,8 +173,9 @@ Apple's flagship Power Macintosh through the year 2000, featuring dual Motorola 
 
 All tests are performed under Mac OS 9.0.4 unless noted otherwise.
 
-#### Metrowerks CodeWarrior 6.0
-##### _Level 4 optimizations + AltiVec target, G4-specific instructions, peephole optimization, FMADD & FMSUB instructions, instruction scheduling_
+**Metrowerks CodeWarrior 6.0**
+
+_Level 4 optimizations + AltiVec target, G4-specific instructions, peephole optimization, FMADD & FMSUB instructions, instruction scheduling_
 
 | _n_   | Single-precision | Double-precision |
 |:-----:|:----------------:|:----------------:|
@@ -187,7 +188,7 @@ The mid-range offering of Apple's final generation of PowerPC-based professional
 
 All tests are performed under Mac OS 10.4.11, on a system not specifically configured for benchmarking. 
 
-#### Apple GCC 4.0.1: 100 x 100 Matrices
+**Apple GCC 4.0.1: 100 x 100 Matrices**
 
 | Options  | Single-precision   | Double-precision |
 |:--------:|:------------------:|:----------------:|
@@ -196,7 +197,7 @@ All tests are performed under Mac OS 10.4.11, on a system not specifically confi
 | `-O2`    | 904.534 MFLOPS     | 927.726 MFLOPS   |
 | `-O3`    | **936.734 MFLOPS** | **1.019 GFLOPS** |
 
-#### Apple GCC 4.0.1: 1000 x 1000 Matrices
+**Apple GCC 4.0.1: 1000 x 1000 Matrices**
 
 | Options  | Single-precision   | Double-precision   |
 |:--------:|:------------------:|:------------------:|
@@ -208,7 +209,7 @@ All tests are performed under Mac OS 10.4.11, on a system not specifically confi
 ### HP VISUALIZE C3000 (9000/785/C3000)
 A mid-range Unix workstation released in 1999, based on HP's indigenous PA-8500 microprocessor with 1 MiB of on-die data cache, 512 KiB of on-die instruction cache and a clock frequency of 400 MHz. The C3000's microprocessor is interfaced to the "Astro" chipset through a 120 MHz Runway+ bus. The particular system tested had 2,560 megabytes of SDRAM, also running at 120 MHz, and was _not_ specifically configured for benchmarking. All tests are performed under HP-UX 11.11 (11i v1).
 
-#### GCC 4.2.3: 100 x 100 matrices
+**GCC 4.2.3: 100 x 100 matrices**
 
 | Options | Single-precision   | Double-precision   |
 |:-------:|:------------------:|:------------------:|
@@ -217,7 +218,7 @@ A mid-range Unix workstation released in 1999, based on HP's indigenous PA-8500 
 | `-O2`   | 211.587 MFLOPS     | 215.045 MFLOPS     |
 | `-O3`   | **223.342 MFLOPS** | **228.996 MFLOPS** |
  
-#### GCC 4.2.3: 1000 x 1000 matrices
+**GCC 4.2.3: 1000 x 1000 matrices**
 
 | Options | Single-precision   | Double-precision   |
 |:-------:|:------------------:|:------------------:|
@@ -228,7 +229,7 @@ A mid-range Unix workstation released in 1999, based on HP's indigenous PA-8500 
 
 _Note: `-Ofast` is only available in GCC >=4.7_
 
-#### HP C B.11.11.16: 100 x 100 matrices
+**HP C B.11.11.16: 100 x 100 matrices**
 
 | Options | Single-precision   | Double-precision     |
 |:-------:|:------------------:|:--------------------:|
@@ -239,7 +240,7 @@ _Note: `-Ofast` is only available in GCC >=4.7_
 | `+O4`   | 144.725 MFLOPS     | 148.284 MFLOPS       |
 | `-fast` | **291.785 MFLOPS** | **235.709 MFLOPS**   |
 
-#### HP C B.11.11.16: 1000 x 1000 matrices
+**HP C B.11.11.16: 1000 x 1000 matrices**
 
 | Options | Single-precision   | Double-precision     |
 |:-------:|:------------------:|:--------------------:|
@@ -260,7 +261,7 @@ The Vectra XU 6/200 was first released in early 1996, succeeding the XU 6/150 as
 
 The particular example tested was equipped with dual 200 MHz Pentium Pro microprocessors with 512 KiB secondary caches and 128 MiB of memory running at 66 MHz. This system was freshly configured, but not specifically customized for optimal benchmark performance. All tests are performed under Windows NT 4.0, service pack 6.
 
-#### Microsoft Visual C++ 5.0: 100 x 100 matrices
+**Microsoft Visual C++ 5.0: 100 x 100 matrices**
 
 | Options                             | Single-precision  | Double-precision  |
 |:-----------------------------------:|:-----------------:|:-----------------:|
@@ -270,7 +271,7 @@ The particular example tested was equipped with dual 200 MHz Pentium Pro micropr
 | Full optimization, Pentium Pro code | 65.737 MFLOPS     | **48.319 MFLOPS** | 
 | Full optimization, blended code     | **67.138 MFLOPS** | **48.319 MFLOPS** |
 
-#### Microsoft Visual C++ 5.0: 1000 x 1000 matrices
+**Microsoft Visual C++ 5.0: 1000 x 1000 matrices**
 
 | Options                             | Single-precision  | Double-precision  |
 |:-----------------------------------:|:-----------------:|:-----------------:|
@@ -286,14 +287,14 @@ _Build notes: No modifications to the LINPACK sources are required for Visual C+
 
 Introduced by DEC in 1991 as the most inexpensive entry in the new VAXstation 4000 line, the VLC was the smallest full-featured VAX ever built, designed around DEC's highly integrated CVAX "SOC" microprocessor with a 1 KiB shared primary instruction/data cache and an innovative on-die 8 KiB DRAM secondary cache. Through a 32-bit data bus, the SOC attaches to the DC7201 "S-chip" ASIC which provides a 32-bit interface to up to 24 MiB of error-correcting memory to the CPU, as well as ethernet and SCSI subsystems via DMA channels.
 
-#### DEC C/C++ 1.2: 100 x 100 matrices
+**DEC C/C++ 1.2: 100 x 100 matrices**
 
 | Options         | Single-precision | Double-precision   |
 |:---------------:|:----------------:|:------------------:|
 | None            | **1.055 MFLOPS** | **706.667 KFLOPS** |
 | `/OPTIMIZE=ALL` | **1.055 MFLOPS** | 681.124 KFLOPS     |
 
-#### DEC C/C++ 1.2: 1000 x 1000 matrices
+**DEC C/C++ 1.2: 1000 x 1000 matrices**
 
 | Options         | Single-precision | Double-precision   |
 |:---------------:|:----------------:|:------------------:|
@@ -312,7 +313,7 @@ All tests are performed on a T1000 with an 8-core UltraSPARC T1 running Solaris 
 
 Although the ANSIbench-packaged LINPACK sources do not support multi-threading, it probably doesn't make much difference due to the T1 only having a single floating-point unit shared among all eight cores.
 
-#### GCC 5.5.0: 100 x 100 matrices
+**GCC 5.5.0: 100 x 100 matrices**
 
 | Options  | Single-precision   | Double-precision   |
 |:--------:|:------------------:|:------------------:|
@@ -322,7 +323,7 @@ Although the ANSIbench-packaged LINPACK sources do not support multi-threading, 
 | `-O3`    | 21.862 MFLOPS      | 20.510 MFLOPS      |
 | `-Ofast` | **22.170 MFLOPS**  | 20.558 MFLOPS      |
 
-#### GCC 5.5.0: 1000 x 1000 matrices
+**GCC 5.5.0: 1000 x 1000 matrices**
 
 | Options  | Single-precision   | Double-precision   |
 |:--------:|:------------------:|:------------------:|
@@ -332,7 +333,7 @@ Although the ANSIbench-packaged LINPACK sources do not support multi-threading, 
 | `-O3`    | 21.903 MFLOPS      | 20.262 MFLOPS      |
 | `-Ofast` | **21.917 MFLOPS**  | 20.299 MFLOPS      |
 
-#### Sun Studio 12/Sun C 5.9: 100 x 100 matrices
+**Sun Studio 12/Sun C 5.9: 100 x 100 matrices**
 
 | Options | Single-precision   | Double-precision     |
 |:-------:|:------------------:|:--------------------:|
@@ -344,7 +345,7 @@ Although the ANSIbench-packaged LINPACK sources do not support multi-threading, 
 | `-xO5`  | 22.170 MFLOPS      | 20.465 MFLOPS        |
 | `-fast` | 21.955 MFLOPS      | 21.134 MFLOPS        |       
 
-#### Sun Studio 12/Sun C 5.9: 1000 x 1000 matrices
+**Sun Studio 12/Sun C 5.9: 1000 x 1000 matrices**
 
 | Options | Single-precision   | Double-precision     |
 |:-------:|:------------------:|:--------------------:|
