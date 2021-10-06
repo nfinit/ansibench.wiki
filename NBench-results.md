@@ -27,3 +27,31 @@ Released in early 2003, the t5700 was among HP's first PC-compatible thin client
 | IDEA Encryption          | 1550           | 19.45     | 6.21     |
 | Neural Net               | 3.3733         | 5.42      | 2.28     |
 | LU Decomposition         | 124.82         | 6.47      | 4.67     |
+
+## Mobile Phones
+### Palm Pre Plus
+Announced at CES 2010 and launched on Verizon Wireless on March 2010, the Pre Plus was an updated version of Palm's innovative Pre smartphone with double the RAM (512 MiB) and storage (16 GiB), as well as a new touch-based gesture area rather than the previous home button. Like the original Pre, the Pre Plus is designed around Texas Instruments' OMAP3430 multimedia processor featuring an ARM Cortex-A8 core clocked at 500 MHz with independent 16 KiB instruction and data caches as well as a unified 256 KiB second-level cache.
+
+The Pre Plus features 512 MiB of 400MT/S LPDDR memory mounted directly on the OMAP3430 package and attached to its on-die memory controller via a 32-bit bus. All tests are performed under WebOS 1.4.5 with WebOS Internals' *UberKernel* allowing for greater range of clock frequency tweaking, but otherwise no benchmarking-specific configuration.
+
+**GCC 4.2.3, `-O2`, 1 GHz overclock**
+
+*Overall index*
+| Index | Integer | Floating-point | Memory |
+|:-----:|:-------:|:--------------:|:------:|
+| K6    | 4.1     | 0.432          | 4.003  |
+| P90   | 16.262  | 0.779          | *N/A*  |
+
+*Result breakdown*
+| Test                     | Iterations/sec | P90 Index | K6 Index |
+|:------------------------:|:--------------:|:---------:|:--------:|
+| Numeric Sort             | 378.04         | 9.70      | 3.18     |  
+| String Sort              | 45.32          | 20.25     | 3.13     |
+| Bitfield Manipulation    | 9.1075e+07     | 15.62     | 3.26     |
+| Floating-Point Emulation | 41.397         | 19.86     | 4.58     |
+| Fourier Coefficients     | 408.1          | 0.46      | 0.26     |
+| Assignment Algorithm     | 6.356          | 24.19     | 6.27     |
+| Huffman Compression      | 879.67         | 13.45     | 3.99     |
+| IDEA Encryption          | 547.09         | 15.17     | 4.84     |
+| Neural Net               | 0.63352        | 1.02      | 0.43     |
+| LU Decomposition         | 19.291         | 1.00      | 0.72     |
