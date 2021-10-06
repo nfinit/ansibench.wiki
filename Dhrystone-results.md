@@ -33,7 +33,7 @@ The mid-range offering of Apple's final generation of PowerPC-based professional
 
 All tests are performed under Mac OS 10.4.11, on a system not specifically configured for benchmarking.
 
-#### Apple GCC 4.0.1: 50,000,000 loops, without register variables
+**Apple GCC 4.0.1: 50,000,000 loops, without register variables**
 | Options           | Dhrystones/second | VAX MIPS      |
 |:-----------------:|:-----------------:|:-------------:|
 | none              | 1,515,151.5       | 862.4         |
@@ -41,7 +41,7 @@ All tests are performed under Mac OS 10.4.11, on a system not specifically confi
 | `-O2`             | 5,000,000.0       | 2,845.8       |
 | `-O3`             | ***6,250,000.0*** | ***3,557.2*** |
 
-#### Apple GCC 4.0.1: 50,000,000 loops, without register variables
+**Apple GCC 4.0.1: 50,000,000 loops, without register variables**
 | Options           | Dhrystones/second | VAX MIPS      |
 |:-----------------:|:-----------------:|:-------------:|
 | none              | 1,612,903.2       | 918.0         |
@@ -54,7 +54,7 @@ A mid-range Unix workstation released in 1999, based on HP's indigenous PA-8500 
 
 The differences in performance between Dhrystone run with and without register variables is minimal, likely due to the PA-8500's large number of general-purpose registers (32 general-purpose and 32 floating-point) and fast, spacious on-die caches.
 
-#### HP C B.11.11.16: 50,000,000 loops, without register variables
+**HP C B.11.11.16: 50,000,000 loops, without register variables**
 | Options | Dhrystones/second | VAX MIPS    |
 |:-------:|:-----------------:|:-----------:|
 | none    | 442,477.9         | 251.8       |
@@ -64,7 +64,7 @@ The differences in performance between Dhrystone run with and without register v
 | `+O4`   | ***1,851,851.9*** | ***1,054*** |
 | `-fast` | 1,470,588.2       | 837         |
 
-#### HP C B.11.11.16: 50,000,000 loops, with register variables
+**HP C B.11.11.16: 50,000,000 loops, with register variables**
 | Options | Dhrystones/second | VAX MIPS      |
 |:-------:|:-----------------:|:-------------:|
 | none    | 495,049.5         | 281.8         |
@@ -76,7 +76,7 @@ The differences in performance between Dhrystone run with and without register v
 
 _Note: HP C `+O2` is roughly equivalent to GCC `-O1`_
 
-#### GCC 4.2.3: 50,000,000 loops, without register variables
+**GCC 4.2.3: 50,000,000 loops, without register variables**
 | Options           | Dhrystones/second | VAX MIPS    |
 |:-----------------:|:-----------------:|:-----------:|
 | none              | 431,034.5         | 245.3       |
@@ -85,7 +85,7 @@ _Note: HP C `+O2` is roughly equivalent to GCC `-O1`_
 | `-O3`             | ***1,136,363.6*** | ***646.8*** |
 | `-O3 -ffast-math` | ***1,136,363.6*** | ***646.8*** |
 
-#### GCC 4.2.3: 50,000,000 loops, with register variables
+**GCC 4.2.3: 50,000,000 loops, with register variables**
 | Options           | Dhrystones/second | VAX MIPS    |
 |:-----------------:|:-----------------:|:-----------:|
 | none              | 438,596.5         | 249.6       |
@@ -102,7 +102,7 @@ The Sun Fire T1000 is an entry-level 1U rackmounted server released in early 200
 
 All tests are performed on a T1000 with an 8-core UltraSPARC T1 running Solaris 10 10/09 with no specific configuration for benchmarking purposes. **Because Dhrystone does not support multiple threads/processors, all results are for execution on one thread only.** Keep this in mind when interpreting these results, as the T1's single-thread performance can be incredibly weak.
 
-#### Sun Studio 12/Sun C 5.9: 10,000,000 loops, without register variables
+**Sun Studio 12/Sun C 5.9: 10,000,000 loops, without register variables**
 | Options | Dhrystones/second | VAX MIPS      |
 |:-------:|:-----------------:|:-------------:|
 | none    | 625,000           | 355.7         |
@@ -113,7 +113,7 @@ All tests are performed on a T1000 with an 8-core UltraSPARC T1 running Solaris 
 | `-xO5`  | **1,000,000**     | **569.2**     |
 | `-fast` | 909,090.9         | 517.4         |
 
-#### Sun Studio 12/Sun C 5.9: 10,000,000 loops, with register variables
+**Sun Studio 12/Sun C 5.9: 10,000,000 loops, with register variables**
 | Options | Dhrystones/second | VAX MIPS      |
 |:-------:|:-----------------:|:-------------:|
 | none    | 666,666.7         | 379.4         |
@@ -124,7 +124,7 @@ All tests are performed on a T1000 with an 8-core UltraSPARC T1 running Solaris 
 | `-xO5`  | 909,090.9         | 517.4         |
 | `-fast` | 909,090.9         | 517.4         |
 
-#### GCC 5.5.0: 20,000 loops, without register variables
+**GCC 5.5.0: 20,000 loops, without register variables**
 | Options  | Dhrystones/second | VAX MIPS      |
 |:--------:|:-----------------:|:-------------:|
 | none     | 434,782.6         | 247.5         |
@@ -133,7 +133,7 @@ All tests are performed on a T1000 with an 8-core UltraSPARC T1 running Solaris 
 | `-O3`    | **1,000,000**     | **569.2**     |
 | `-Ofast` | **1,000,000**     | **569.2**     |
 
-#### GCC 5.5.0: 20,000 loops, with register variables
+**GCC 5.5.0: 20,000 loops, with register variables**
 | Options  | Dhrystones/second | VAX MIPS      |
 |:--------:|:-----------------:|:-------------:|
 | none     | 500,000           | 284.6         |
