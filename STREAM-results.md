@@ -34,6 +34,29 @@ Because the Kirkwood memory controller's external interface is only 16 bits wide
 |:----------:|:----------:|:----------:|:--------------:|
 | 784.0 MB/s | 184.2 MB/s | 178.6 MB/s | **114.1 MB/s** |
 
+## Mobile Phones
+### Palm Pre Plus
+Announced at CES 2010 and launched on Verizon Wireless on March 2010, the Pre Plus was an updated version of Palm's innovative Pre smartphone with double the RAM (512 MiB) and storage (16 GiB), as well as a new touch-based gesture area rather than the previous home button. Like the original Pre, the Pre Plus is designed around Texas Instruments' OMAP3430 multimedia processor featuring an ARM Cortex-A8 core clocked at 500 MHz with independent 16 KiB instruction and data caches as well as a unified 256 KiB second-level cache. Although the OMAP3430 does contain a VFP floating-point unit within its NEON SIMD coprocessor, this "VFPLite" implementation is not a fully fledged design like that found on most other Cortex-A8s and is significantly slower. 
+
+The Pre Plus features 512 MiB of 400MT/S LPDDR memory mounted directly on the OMAP3430 package and attached to its on-die memory controller via a 32-bit bus. All tests are performed under WebOS 1.4.5 with WebOS Internals' *UberKernel* allowing for greater range of clock frequency tweaking, but otherwise no benchmarking-specific configuration.
+
+In addition to having a diminished floating-point unit, the Optware toolchain running on the Pre Plus for these tests does not have *any* support for hardware floating-point instructions, therefore all of these results gauge the OMAP3430's performance using *software* emulated floating-point routines. In spite of this and the resulting abysmal performance, it's interesting to note that, even when hobbled by the standard 500 MHz underclock, the Cortex-A8 core of the OMAP3430 still delivers performance nearly rivaling that of the Marvell Sheeva-based Kirkwood SoC (up to that time a performance leader among ARM implementations) found in the HP t5325 above at more than double the frequency.
+
+**GCC 4.2.3: `-O2`, 10,000,000 element array, Palm default profile (500 MHz underclock)**
+| Copy       | Scale      | Add        | **Triad**     |
+|:----------:|:----------:|:----------:|:-------------:|
+| 337.6 MB/s | 97.4 MB/s  | 128.9 MB/s | **66.4 MB/s** |
+
+**GCC 4.2.3: `-O2`, 10,000,000 element array, OMAP3430 standard clock (600 MHz)**
+| Copy       | Scale      | Add        | **Triad**     |
+|:----------:|:----------:|:----------:|:-------------:|
+| 361.7 MB/s | 113.8 MB/s | 141.2 MB/s | **91.6 MB/s** |
+
+**GCC 4.2.3: `-O2`, 10,000,000 element array, 1 GHz overclock**
+| Copy       | Scale      | Add        | **Triad**      |
+|:----------:|:----------:|:----------:|:--------------:|
+| 429.3 MB/s | 172.3 MB/s | 206.1 MB/s | **143.2 MB/s** |
+
 ## Laptops and Portables
 ### Panasonic ToughBook U1
 The ToughBook U1 is a unique and highly ruggedized UMPC released by Panasonic in 2008, and built around Intel's hyper-threaded "Silverthorne" Atom microprocessor, featuring a 32 KiB instruction cache and a 24 KiB data cache, along with a unified 512 KiB secondary cache. The Z520 model featured in the U1 has a 1.33 GHz clock frequency, and is connected to an Intel US15W System Controller Hub using a 533 MHz front-side bus. The US15W SCH features an integrated memory controller connected to 1 GiB of on-board DDR2 memory, likely with 533 MT/s data rate, though 400 MT/s is possible. All tests are performed under Windows XP with the Cygwin environment, on a system not specifically configured for benchmarking.
