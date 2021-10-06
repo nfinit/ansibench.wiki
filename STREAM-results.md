@@ -6,7 +6,8 @@ _Jump to: [Embedded Systems](https://github.com/nfinit/ansibench/wiki/STREAM-res
           [Desktops/PCs](https://github.com/nfinit/ansibench/wiki/STREAM-results#desktopspersonal-computers), 
           [Workstations](https://github.com/nfinit/ansibench/wiki/STREAM-results#workstations), 
           [ (+non-unix)](https://github.com/nfinit/ansibench/wiki/STREAM-results#non-unix-workstations),
-          [Servers](https://github.com/nfinit/ansibench/wiki/STREAM-results#servers)_
+          [Servers](https://github.com/nfinit/ansibench/wiki/STREAM-results#servers), 
+          [Summary](https://github.com/nfinit/ansibench/wiki/STREAM-results#summary)_
 
 ## Embedded Systems
 ### HP t5700
@@ -222,3 +223,50 @@ All tests are performed on a T1000 with an 8-core UltraSPARC T1 running Solaris 
 | Copy       | Scale      | Add        | **Triad**      |
 |:----------:|:----------:|:----------:|:--------------:|
 | 4.148 GB/s | 1.598 GB/s | 2.383 GB/s | **1.199 GB/s** |
+
+## Summary
+
+### Embedded Systems
+
+| System   | Copy       | Scale      | Add        | **Triad**      | Year |
+|:--------:|:----------:|:----------:|:----------:|:--------------:|:----:|
+| HP t5700 | 345.6 MB/s | 338.2 MB/s | 408.2 MB/s | **408.5 MB/s** | 2003 |
+| HP t5325 | 784.0 MB/s | 184.2 MB/s | 178.6 MB/s | **114.1 MB/s** | 2009 |
+
+
+### Mobile Phones
+
+| System                  | Copy       | Scale      | Add        | **Triad**      | Year |
+|:-----------------------:|:----------:|:----------:|:----------:|:--------------:|:----:|
+| Palm Pre Plus (500 MHz) | 337.6 MB/s | 97.4 MB/s  | 128.9 MB/s | **66.4 MB/s**  | 2010 |
+| Palm Pre Plus (600 MHz) | 361.7 MB/s | 113.8 MB/s | 141.2 MB/s | **91.6 MB/s**  | 2010 |
+| Palm Pre Plus (1 GHz)   | 429.3 MB/s | 172.3 MB/s | 206.1 MB/s | **143.2 MB/s** | 2010 |
+
+### Laptops and Portables
+
+| System                 | Copy       | Scale      | Add        | **Triad**      | Year |
+|:----------------------:|:----------:|:----------:|:----------:|:--------------:|:----:|
+| Apple iBook G4         | 425.6 MB/s | 421.7 MB/s | 433.4 MB/s | **450.7 MB/s** | 2005 |
+| Panasonic ToughBook U1 | 1.506 GB/s | 1.506 GB/s | 1.746 GB/s | **1.746 GB/s** | 2008 |
+| Dell Latitude E6420    | 8.647 GB/s | 6.333 GB/s | 7.117 GB/s | **7.115 GB/s** | 2012 |
+
+### Desktops/PCs
+
+| System              | Copy       | Scale      | Add        | **Triad**      | Year |
+|:-------------------:|:----------:|:----------:|:----------:|:--------------:|:----:|
+| Apple iMac G5 (1.6) | 1.209 GB/s | 1.224 GB/s | 1.347 GB/s | **1.350 GB/s** | 2004 |
+| Lenovo 3000 J115    | 4.164 GB/s | 2.296 GB/s | 2.444 GB/s | **2.410 GB/s** | 2006 |
+
+### Workstations
+
+| System                     | Copy       | Scale      | Add        | **Triad**      | Year |
+|:--------------------------:|:----------:|:----------:|:----------:|:--------------:|:----:|
+| DEC VAXstation 4000 VLC    | 8.9 MB/s   | 8.4 MB/s   | 10.0 MB/s  | **7.7 MB/s**   | 1991 |
+| HP VISUALIZE C3000         | 732.1 MB/s | 681.1 MB/s | 631.6 MB/s | **625.6 MB/s** | 1999 |
+| Apple Power Mac G5 (2.3DC) | 2.759 GB/s | 2.767 GB/s | 3.227 GB/s | **3.225 GB/s** | 2005 |
+
+### Servers
+
+| System         | Copy       | Scale      | Add        | **Triad**      | Year |
+|:--------------:|:----------:|:----------:|:----------:|:--------------:|:----:|
+| Sun Fire T1000 | 4.148 GB/s | 1.598 GB/s | 2.383 GB/s | **1.199 GB/s** | 2006 |
