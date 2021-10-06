@@ -24,7 +24,7 @@ Released in early 2003, the t5700 was among HP's first PC-compatible thin client
 ### HP t5325
 The t5325 is a miniscule low-power thin client unveiled by HP in late 2009, designed around a Marvell Kirkwood 88F6281 system-on-a-chip implementing a Marvell designed ARMv5TE-compliant "Sheeva" processor core clocked at 1.2 GHz with independent 16 KiB instruction and data caches and a 256 KiB unified secondary cache. All tests are performed under the HP "ThinPro" operating system, a lightly customized variant of Debian Lenny, on a system not specifically configured for benchmarking.
 
-****GCC 4.2.4: 40,000 iterations****
+**GCC 4.2.4: 40,000 iterations**
 | Options           | Iterations/second |
 |:-----------------:|:-----------------:|
 | none              | 551.95            |
@@ -35,7 +35,7 @@ The t5325 is a miniscule low-power thin client unveiled by HP in late 2009, desi
 ### HP Media Vault Pro mv5150
 HP's second-generation Media Vault network storage appliance, first released in 2008, based on a Marvell Orion 88F5182 system-on-a-chip implementing a Marvell designed ARMv5TE-compliant "Feroceon" processor core clocked at 500 MHz with independent 32 KiB instruction and data caches. All tests are performed under the Media Vault's embedded Linux 2.6.12.6 operating system, which has not been specifically configured for benchmarking.
 
-****GCC 3.4.4: 40,000 iterations****
+**GCC 3.4.4: 40,000 iterations**
 | Options           | Iterations/second |
 |:-----------------:|:-----------------:|
 | none              | 222.72            |
@@ -47,7 +47,7 @@ HP's second-generation Media Vault network storage appliance, first released in 
 ### Palm Pre Plus
 Announced at CES 2010 and launched on Verizon Wireless on March 2010, the Pre Plus was an updated version of Palm's innovative Pre smartphone with double the RAM (512 MiB) and storage (16 GiB), as well as a new touch-based gesture area rather than the previous home button. Like the Pre, the Pre Plus is designed around Texas Instruments' OMAP3430 multimedia processor featuring an ARM Cortex-A8 core clocked at 500 MHz with independent 16 KiB instruction and data caches as well as a unified 256 KiB second-level cache. All tests are performed under WebOS 1.4.5 with WebOS Internals' *UberKernel* allowing for greater range of clock frequency tweaking, but otherwise no benchmarking-specific configuration.
 
-****GCC 4.2.3: 20,000 iterations, Palm default profile (500 MHz underclock)****
+**GCC 4.2.3: 20,000 iterations, Palm default profile (500 MHz underclock)**
 | Options           | Iterations/second |
 |:-----------------:|:-----------------:|
 | none              | 285.63            |
@@ -55,7 +55,7 @@ Announced at CES 2010 and launched on Verizon Wireless on March 2010, the Pre Pl
 | `-O2`             | 1014.71           |
 | `-O3`             | **1175.09**       |
 
-****GCC 4.2.3: 20,000 iterations, OMAP3430 standard clock (600 MHz)****
+**GCC 4.2.3: 20,000 iterations, OMAP3430 standard clock (600 MHz)**
 | Options           | Iterations/second |
 |:-----------------:|:-----------------:|
 | none              | 341.76            | 17%
@@ -63,7 +63,7 @@ Announced at CES 2010 and launched on Verizon Wireless on March 2010, the Pre Pl
 | `-O2`             | 1211.02           |
 | `-O3`             | **1405.48**       |
 
-****GCC 4.2.3: 40,000 iterations, 1 GHz overclock****
+**GCC 4.2.3: 40,000 iterations, 1 GHz overclock**
 | Options           | Iterations/second |
 |:-----------------:|:-----------------:|
 | none              | 565.29            |
@@ -75,7 +75,7 @@ Announced at CES 2010 and launched on Verizon Wireless on March 2010, the Pre Pl
 ### Apple iBook G4 (Mid-2005/1.33)
 The last and fastest of the 12'' consumer-oriented iBook G4 line, the mid-2005 model is built around the 32-bit PowerPC 7447a microprocessor fabricated by Freescale Semiconductor, then recently spun off from Motorola in the previous year. The 7447a is the final desktop iteration of the PowerPC 7400 'G4' microprocessor used by Apple in their systems, featuring two 32 KiB primary caches for instructions and data, a single 512 KiB on-die unified secondary cache, and some additional mobile-oriented features, such as dynamic frequency scaling and an on-chip thermal diode. As implied by the system model, the processor clock is 1.33 GHz. All tests are performed under Mac OS X 10.4 on a system not specifically configured for benchmarking.
 
-****Apple GCC 4.0.1: 80,000 iterations****
+**Apple GCC 4.0.1: 80,000 iterations**
 | Options           | Iterations/second |
 |:-----------------:|:-----------------:|
 | none              | 847.37            |
@@ -87,7 +87,7 @@ The last and fastest of the 12'' consumer-oriented iBook G4 line, the mid-2005 m
 ### Apple Power Mac G5 (Late 2005/2.3DC)
 The mid range of Apple's final generation of PowerPC-based professional systems, the 2.3DC was introduced in October 2005 and featured IBM's new dual-core 64-bit PowerPC 970MP processor, which featured two PowerPC 970 cores each with 32 KiB data cache, 64 KiB instruction cache, and a unified 1 MiB secondary cache. This system has a clock frequency of 2.3 GHz. All tests are performed under Mac OS 10.4.11, on a system not specifically configured for benchmarking.
 
-****Apple GCC 4.0.1: 60,000 iterations****
+**Apple GCC 4.0.1: 60,000 iterations**
 | Options           | Iterations/second |
 |:-----------------:|:-----------------:|
 | none              | 851.79            |
@@ -98,7 +98,7 @@ The mid range of Apple's final generation of PowerPC-based professional systems,
 ### HP VISUALIZE C3000 (9000/785/C3000)
 A mid-range Unix workstation released in 1999, based on HP's indigenous PA-8500 microprocessor with 1 MiB of on-die data cache, 512 KiB of on-die instruction cache and a clock frequency of 400 MHz. All tests are performed under HP-UX 11.11 (11i v1) on a system not specifically configured for benchmarking.
 
-****HP C B.11.11.16: 20,000 iterations****
+**HP C B.11.11.16: 20,000 iterations**
 | Options | Iterations/second |
 |:-------:|:-----------------:|
 | none    | 182.82            |
@@ -110,7 +110,7 @@ A mid-range Unix workstation released in 1999, based on HP's indigenous PA-8500 
 
 _Note: HP C `+O2` is roughly equivalent to GCC `-O1`_
 
-****GCC 4.2.3: 20,000 iterations****
+**GCC 4.2.3: 20,000 iterations**
 | Options           | Iterations/second |
 |:-----------------:|:-----------------:|
 | none              | 205.21            |
@@ -127,7 +127,7 @@ The Sun Fire T1000 is an entry-level 1U rackmounted server released in early 200
 
 All tests are performed on a T1000 with an 8-core UltraSPARC T1 running Solaris 10 10/09 with no specific configuration for benchmarking purposes. **Because the ANSIbench makefile is not yet set up to build CoreMark with multi-thread support, all results are for execution on one thread only.** Keep this in mind when interpreting these results, as the T1's single-thread performance can be incredibly weak, even weaker than many low-power embedded processors like the ARM9 chip found in the [HP t5325](https://github.com/nfinit/ansibench/wiki/CoreMark-results#hp-t5325) above.
 
-****Sun Studio 12/Sun C 5.9: 20,000 iterations, 1 thread****
+**Sun Studio 12/Sun C 5.9: 20,000 iterations, 1 thread**
 | Options | Iterations/second |
 |:-------:|:-----------------:|
 | none    | 594.71            |
@@ -138,7 +138,7 @@ All tests are performed on a T1000 with an 8-core UltraSPARC T1 running Solaris 
 | `-xO5`  | 1058.20           |
 | `-fast` | 1048.77           |
 
-****GCC 5.5.0: 20,000 iterations, 1 thread****
+**GCC 5.5.0: 20,000 iterations, 1 thread**
 | Options  | Iterations/second |
 |:--------:|:-----------------:|
 | none     | 253.07            |
