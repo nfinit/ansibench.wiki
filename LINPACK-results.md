@@ -3,6 +3,7 @@ This page stores various results obtained from running the LINPACK benchmark inc
 Please note that this version of LINPACK is single-threaded, and all results are reflective of **one processor** only unless otherwise noted.
 
 _Jump to: [Embedded Systems](https://github.com/nfinit/ansibench/wiki/LINPACK-results#embedded-systems), 
+          [Mobile Phones](https://github.com/nfinit/ansibench/wiki/CoreMark-results#mobile-phones),
           [Laptops and Portables](https://github.com/nfinit/ansibench/wiki/LINPACK-results#laptops-and-portables), 
           [Desktops/PCs](https://github.com/nfinit/ansibench/wiki/LINPACK-results#desktopspersonal-computers)
           [ (+non-unix)](https://github.com/nfinit/ansibench/wiki/LINPACK-results#non-unix-desktops),
@@ -66,6 +67,73 @@ With no floating point unit of any kind, the mv5150's Orion processor returns ab
 | `-O3`             | 5.476 MFLOPS      | **3.800 MFLOPS**  |
 | `-O3 -ffast-math` | **5.484 MFLOPS**  | 3.799 MFLOPS      |
 
+## Mobile Phones
+### Palm Pre Plus
+Announced at CES 2010 and launched on Verizon Wireless on March 2010, the Pre Plus was an updated version of Palm's innovative Pre smartphone with double the RAM (512 MiB) and storage (16 GiB), as well as a new touch-based gesture area rather than the previous home button. Like the original Pre, the Pre Plus is designed around Texas Instruments' OMAP3430 multimedia processor featuring an ARM Cortex-A8 core clocked at 500 MHz with independent 16 KiB instruction and data caches as well as a unified 256 KiB second-level cache. Although the OMAP3430 does contain a VFP floating-point unit within its NEON SIMD coprocessor, this "VFPLite" implementation is not a fully fledged design like that found on most other Cortex-A8s and is significantly slower. 
+
+The Pre Plus features 512 MiB of 400MT/S LPDDR memory mounted directly on the OMAP3430 package and attached to its on-die memory controller via a 32-bit bus. All tests are performed under WebOS 1.4.5 with WebOS Internals' *UberKernel* allowing for greater range of clock frequency tweaking, but otherwise no benchmarking-specific configuration.
+
+In addition to having a diminished floating-point unit, the Optware toolchain running on the Pre Plus for these tests does not have *any* support for hardware floating-point instructions, therefore all of these results gauge the OMAP3430's performance using *software* emulated floating-point routines. In spite of this and the resulting abysmal performance, it's interesting to note that, even when hobbled by the standard 500 MHz underclock, the Cortex-A8 core of the OMAP3430 still delivers performance nearly rivaling that of the Marvell Sheeva-based Kirkwood SoC (up to that time a performance leader among ARM implementations) found in the HP t5325 above at more than double the frequency.
+
+**GCC 4.2.3: 100 x 100 matrices, Palm default profile (500 MHz underclock)**
+
+| Options           | Single-precision  | Double-precision |
+|:-----------------:|:-----------------:|:----------------:|
+| none              |  8.833 MFLOPS     | 5.482 MFLOPS     |
+| `-O1`             | 11.626 MFLOPS     | 6.622 MFLOPS     |
+| `-O2`             | 12.290 MFLOPS     | 6.730 MFLOPS     |
+| `-O3`             | **12.425 MFLOPS** | 6.781 MFLOPS     |
+| `-O3 -ffast-math` | 12.290 MFLOPS     | **6.979 MFLOPS** |
+
+**GCC 4.2.3: 100 x 100 matrices, OMAP3430 standard clock (600 MHz)**
+
+| Options           | Single-precision  | Double-precision |
+|:-----------------:|:-----------------:|:----------------:|
+| none              | 13.460 MFLOPS     | 7.640 MFLOPS     |
+| `-O1`             | 13.959 MFLOPS     | 7.962 MFLOPS     |
+| `-O2`             | 15.076 MFLOPS     | 8.314 MFLOPS     |
+| `-O3`             | **16.038 MFLOPS** | **8.437 MFLOPS** |
+| `-O3 -ffast-math` | 14.684 MFLOPS     | 8.134 MFLOPS     |
+
+**GCC 4.2.3: 100 x 100 matrices, 1 GHz overclock**
+
+| Options           | Single-precision  | Double-precision  |
+|:-----------------:|:-----------------:|:-----------------:|
+| none              | 17.667 MFLOPS     | 11.085 MFLOPS     |
+| `-O1`             | 24.580 MFLOPS     | 13.622 MFLOPS     |
+| `-O2`             | 24.580 MFLOPS     | **13.787 MFLOPS** |
+| `-O3`             | **27.746 MFLOPS** | 13.622 MFLOPS     |
+| `-O3 -ffast-math` | 24.580 MFLOPS     | 13.561 MFLOPS     |
+
+**GCC 4.2.3: 1000 x 1000 matrices, Palm default profile (500 MHz underclock)**
+
+| Options           | Single-precision  | Double-precision |
+|:-----------------:|:-----------------:|:----------------:|
+| none              | 8.425 MFLOPS      | 5.248 MFLOPS     |
+| `-O1`             | 10.740 MFLOPS     | 6.126 MFLOPS     |
+| `-O2`             | 11.170 MFLOPS     | 6.242 MFLOPS     |
+| `-O3`             | 11.253 MFLOPS     | 6.203 MFLOPS     |
+| `-O3 -ffast-math` | **11.563 MFLOPS** | **6.291 MFLOPS** |
+
+**GCC 4.2.3: 1000 x 1000 matrices, OMAP3430 standard clock (600 MHz)**
+
+| Options           | Single-precision  | Double-precision |
+|:-----------------:|:-----------------:|:----------------:|
+| none              | 10.337 MFLOPS     | 6.254 MFLOPS     |
+| `-O1`             | 13.202 MFLOPS     | 7.293 MFLOPS     |
+| `-O2`             | 13.709 MFLOPS     | 7.422 MFLOPS     |
+| `-O3`             | **13.949 MFLOPS** | 7.441 MFLOPS     |
+| `-O3 -ffast-math` | 13.777 MFLOPS     | **7.461 MFLOPS** |
+
+**GCC 4.2.3: 1000 x 1000 matrices, 1 GHz overclock**
+
+| Options           | Single-precision  | Double-precision  |
+|:-----------------:|:-----------------:|:-----------------:|
+| none              | 16.568 MFLOPS     | 10.076 MFLOPS     |
+| `-O1`             | 21.413 MFLOPS     | 11.344 MFLOPS     |
+| `-O2`             | 22.323 MFLOPS     | **12.011 MFLOPS** |
+| `-O3`             | **22.542 MFLOPS** | 11.942 MFLOPS     |
+| `-O3 -ffast-math` | 22.296 MFLOPS     | 11.968 MFLOPS     |
 
 ## Laptops and Portables
 ### Panasonic ToughBook U1
