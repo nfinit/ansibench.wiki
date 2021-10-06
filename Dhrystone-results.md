@@ -10,7 +10,7 @@ _Jump to: [Embedded Systems](https://github.com/nfinit/ansibench/wiki/Dhrystone-
 ### HP t5325
 The t5325 is a miniscule low-power thin client unveiled by HP in late 2009, designed around a Marvell Kirkwood 88F6281 system-on-a-chip implementing a Marvell designed ARMv5TE-compliant "Sheeva" processor core clocked at 1.2 GHz with independent 16 KiB instruction and data caches and a 256 KiB unified secondary cache. All tests are performed under the HP "ThinPro" operating system, a lightly customized variant of Debian Lenny, on a system not specifically configured for benchmarking.
 
-#### GCC 4.2.4: 10,000,000 loops, without register variables
+***GCC 4.2.4: 10,000,000 loops, without register variables***
 | Options           | Dhrystones/second | VAX MIPS    |
 |:-----------------:|:-----------------:|:-----------:|
 | none              | 714,285.7         | 406.5       |
@@ -19,7 +19,7 @@ The t5325 is a miniscule low-power thin client unveiled by HP in late 2009, desi
 | `-O3`             | ***1,666,666.7*** | ***948.6*** |
 | `-O3 -ffast-math` | ***1,666,666.7*** | ***948.6*** |
 
-#### GCC 4.2.4: 10,000,000 loops, with register variables
+***GCC 4.2.4: 10,000,000 loops, with register variables***
 | Options           | Dhrystones/second | VAX MIPS    |
 |:-----------------:|:-----------------:|:-----------:|
 | none              | 769,230.8         | 437.8       |
