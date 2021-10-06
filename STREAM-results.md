@@ -11,12 +11,12 @@ _Jump to: [Embedded Systems](https://github.com/nfinit/ansibench/wiki/STREAM-res
 ### HP t5700
 Released in early 2003, the t5700 was among HP's first PC-compatible thin clients, featuring Transmeta's Crusoe TM5800 x86-compatible 128-bit VLIW microprocessor with independent 64 KiB instruction and data caches as well as a 512 KiB unified secondary cache. One of the Crusoe's dual on-die memory controllers is directly interfaced to 256 MiB of 266 MT/s DDR memory through a 64-bit wide data bus. All tests are performed under Debian 9.0.3 on a system not specifically configured for benchmarking.
 
-#### GCC 6.3.0 **w/ OpenMP**, 1 thread, `-O2`: 5,000 element array
+**GCC 6.3.0 **w/ OpenMP**, 1 thread, `-O2`: 5,000 element array**
 | Copy       | Scale      | Add        | **Triad**      |
 |:----------:|:----------:|:----------:|:--------------:|
 | 1.194 GB/s | 1.375 GB/s | 1.603 GB/s | **1.485 GB/s** |
 
-#### GCC 6.3.0 **w/ OpenMP**, 1 thread, `-O2`: 500,000 element array
+**GCC 6.3.0 **w/ OpenMP**, 1 thread, `-O2`: 500,000 element array**
 | Copy       | Scale      | Add        | **Triad**      |
 |:----------:|:----------:|:----------:|:--------------:|
 | 345.6 MB/s | 338.2 MB/s | 408.2 MB/s | **408.5 MB/s** |
@@ -28,7 +28,7 @@ The t5325 is a miniscule low-power thin client unveiled by HP in late 2009, desi
 
 Because the Kirkwood memory controller's external interface is only 16 bits wide, the t5325's bandwidth is severely limited despite the fast 800 MT/s DDR2 memory it uses, barely able to sustain triad rates at a fraction of even SDR-based systems like the [HP VISUALIZE C3000](https://github.com/nfinit/ansibench/wiki/STREAM-results#hp-visualize-c3000-9000785c3000).
 
-#### GCC 4.2.4 **w/ OpenMP**, 1 thread, `-O2`: 10,000,000 element array
+**GCC 4.2.4 **w/ OpenMP**, 1 thread, `-O2`: 10,000,000 element array**
 
 | Copy       | Scale      | Add        | **Triad**      |
 |:----------:|:----------:|:----------:|:--------------:|
@@ -38,7 +38,7 @@ Because the Kirkwood memory controller's external interface is only 16 bits wide
 ### Panasonic ToughBook U1
 The ToughBook U1 is a unique and highly ruggedized UMPC released by Panasonic in 2008, and built around Intel's hyper-threaded "Silverthorne" Atom microprocessor, featuring a 32 KiB instruction cache and a 24 KiB data cache, along with a unified 512 KiB secondary cache. The Z520 model featured in the U1 has a 1.33 GHz clock frequency, and is connected to an Intel US15W System Controller Hub using a 533 MHz front-side bus. The US15W SCH features an integrated memory controller connected to 1 GiB of on-board DDR2 memory, likely with 533 MT/s data rate, though 400 MT/s is possible. All tests are performed under Windows XP with the Cygwin environment, on a system not specifically configured for benchmarking.
 
-#### GCC 5.4.0 **w/ OpenMP**, 2 threads, `-O2`: 25,000,000 element array
+**GCC 5.4.0 **w/ OpenMP**, 2 threads, `-O2`: 25,000,000 element array**
 
 | Copy       | Scale      | Add        | **Triad**      |
 |:----------:|:----------:|:----------:|:--------------:|
@@ -49,7 +49,7 @@ The ToughBook U1 is a unique and highly ruggedized UMPC released by Panasonic in
 ### Dell Latitude E6420
 The E6420 is a midrange 14-inch business notebook introduced in early 2012, this particular configuration features Intel's dual-core, hyper-threaded Core i5 "Sandy Bridge" microprocessor with 32+32 KiB per-core instruction and data caches, 256 KiB per-core second level cache, a 3 MiB shared tertiary cache and a standard 2.6 GHz clock and maximum frequency of 3.3 GHz. All models of the E6420 are built around Intel's QM67 express chipset, connected to the system processor through a 5 GT/s Direct Media Interface. This system is configured with 4 GiB of DDR3 SDRAM clocked at 667 MHz (for 1333 MT/s data rate) and directly interfaced to the processor's on-die memory controller. All tests are performed under CentOS 7.5.1804 on a system not specifically configured for benchmarking.
 
-#### GCC 4.8.5 **w/ OpenMP**, 4 threads, `-O3`: 10,000,000 element array
+**GCC 4.8.5 **w/ OpenMP**, 4 threads, `-O3`: 10,000,000 element array**
 
 | Copy       | Scale      | Add        | **Triad**      |
 |:----------:|:----------:|:----------:|:--------------:|
@@ -60,7 +60,7 @@ The E6420 is a midrange 14-inch business notebook introduced in early 2012, this
 ### Apple iBook G4 (Mid-2005/1.33)
 The last and fastest of the 12'' consumer-oriented iBook G4 line, the mid-2005 model is built around a 1.33 GHz-clocked, 32-bit PowerPC 7447a microprocessor fabricated by Freescale Semiconductor, then recently spun off from Motorola in the previous year. The 7447a is the final desktop iteration of the PowerPC 7400 'G4' microprocessor used by Apple in their systems, featuring two 32 KiB primary caches for instructions and data, a single 512 KiB on-die unified secondary cache, and some additional mobile-oriented features, such as dynamic frequency scaling and an on-chip thermal diode. The 7447a is interfaced to 512 MiB of on-board 333 MT/s DDR memory through the Intrepid ASIC, to which it is attached via a 133 MHz, 64-bit wide data bus. Intrepid also provides I/O device control and most other functionality to the complete system. All tests are performed under Mac OS X 10.4 on a system not specifically configured for benchmarking.
 
-#### Apple GCC 4.0.1, `-O2`: 10,000,000 element array
+**Apple GCC 4.0.1, `-O2`: 10,000,000 element array**
 
 | Copy       | Scale      | Add        | **Triad**      |
 |:----------:|:----------:|:----------:|:--------------:|
@@ -70,7 +70,7 @@ The last and fastest of the 12'' consumer-oriented iBook G4 line, the mid-2005 m
 ### Lenovo 3000 J115 (7387-26U)
 Released in late 2006 as one of Lenovo's first entries into the United States market under their own name; a fairly average entry-level PC built around AMD's dual-core Athlon 64 X2 microprocessor with 64+64 KiB shared instruction and data caches, 512 KiB per-core second level cache and a 2 GHz clock frequency (model 3800+). The 3000 J115 employs NVIDIA's nForce 410 chipset, which connects to the system processor through a 1 GHz HyperTransport bus. This system is configured with 1 GiB of DDR2 SDRAM clocked at 266 MHz (for 533 MT/s data rate) and directly interfaced to the Athlon 64 X2's on-die memory controller. All tests are performed under CentOS 7.5.1804 on a system not specifically configured for benchmarking.
 
-#### GCC 4.8.5 **w/ OpenMP**, 2 threads, `-O3`: 10,000,000 element array
+**GCC 4.8.5 **w/ OpenMP**, 2 threads, `-O3`: 10,000,000 element array**
 
 | Copy       | Scale      | Add        | **Triad**      |
 |:----------:|:----------:|:----------:|:--------------:|
@@ -81,7 +81,7 @@ Introduced with the original lineup in August 2004, the 1.6 GHz 17'' model was t
 
 All tests are performed under Mac OS 10.3.5, on a system not specifically configured for benchmarking. 
 
-#### Apple GCC 3.3, `-O2`: 1,000,000 element array
+**Apple GCC 3.3, `-O2`: 1,000,000 element array**
 
 | Copy       | Scale      | Add        | **Triad**      |
 |:----------:|:----------:|:----------:|:--------------:|
@@ -94,7 +94,7 @@ The mid-range offering of Apple's final generation of PowerPC-based professional
 
 All tests are performed under Mac OS 10.4.11, on a system not specifically configured for benchmarking. Note that the version of GCC 4.0.1 that ships with 10.4's Xcode tools does not support OpenMP.
 
-#### Apple GCC 4.0.1, **1 thread**, `-O2`: 10,000,000 element array
+**Apple GCC 4.0.1, **1 thread**, `-O2`: 10,000,000 element array**
 
 | Copy       | Scale      | Add        | **Triad**      |
 |:----------:|:----------:|:----------:|:--------------:|
@@ -103,13 +103,13 @@ All tests are performed under Mac OS 10.4.11, on a system not specifically confi
 ### HP VISUALIZE C3000 (9000/785/C3000)
 A mid-range Unix workstation released in 1999, based on HP's indigenous PA-8500 microprocessor with 1 MiB of on-die data cache, 512 KiB of on-die instruction cache and a clock frequency of 400 MHz. The C3000's microprocessor is interfaced to the "Astro" chipset through a 120 MHz Runway+ bus. The particular system tested had 2,560 megabytes of SDRAM, also running at 120 MHz, and was _not_ specifically configured for benchmarking. All tests are performed under HP-UX 11.11 (11i v1).
 
-#### HP C B.11.11.16, `+O4`: 10,000,000 element array
+**HP C B.11.11.16, `+O4`: 10,000,000 element array**
 
 | Copy       | Scale      | Add        | **Triad**      |
 |:----------:|:----------:|:----------:|:--------------:|
 | 732.1 MB/s | 681.1 MB/s | 631.6 MB/s | **625.6 MB/s** |
 
-#### GCC 4.2.3, `-O3`: 10,000,000 element array
+**GCC 4.2.3, `-O3`: 10,000,000 element array**
 
 | Copy       | Scale      | Add        | **Triad**      |
 |:----------:|:----------:|:----------:|:--------------:|
@@ -122,7 +122,8 @@ The following results are from workstations not running a Unix-like operating sy
 Introduced by DEC in 1991 as the most inexpensive entry in the new VAXstation 4000 line, the VLC was the smallest full-featured VAX ever built, designed around DEC's highly integrated CVAX "SOC" microprocessor with a 1 KiB shared primary instruction/data cache and an innovative on-die 8 KiB DRAM secondary cache. Through a 32-bit data bus, the SOC attaches to the DC7201 "S-chip" ASIC which provides a 32-bit interface to up to 24 MiB of error-correcting memory to the CPU, as well as ethernet and SCSI subsystems via DMA channels.
 
 This test was run under OpenVMS 6.1, with no specific configuration for benchmarking.
-#### DEC C/C++ 1.2, `/OPTIMIZE=ALL`: 100,000 element array
+
+**DEC C/C++ 1.2, `/OPTIMIZE=ALL`: 100,000 element array**
 
 | Copy     | Scale    | Add       | **Triad**    |
 |:--------:|:--------:|:---------:|:------------:|
@@ -137,6 +138,7 @@ _Due to the various differences of the OpenVMS environment, building STREAM on t
    not clear if this was the original of this code
 
    mangled to kill the timezone pieces */
+
 /*      
  *      Provide the UNIX gettimeofday() function for VMS C.
  *      The timezone is currently unsupported.
@@ -187,13 +189,13 @@ The 8-core T1 utilized in this T1000 is clocked at 1 GHz, and is directly interf
 
 All tests are performed on a T1000 with an 8-core UltraSPARC T1 running Solaris 10 10/09 with no specific configuration for benchmarking purposes.
 
-#### Sun Studio 12/Sun C 5.9 **w/ OpenMP**, 1 thread, `-xO3`: 10,000,000 element array
+**Sun Studio 12/Sun C 5.9 **w/ OpenMP**, 1 thread, `-xO3`: 10,000,000 element array**
 
 | Copy       | Scale      | Add        | **Triad**      |
 |:----------:|:----------:|:----------:|:--------------:|
 | 542.1 MB/s | 273.4 MB/s | 301.1 MB/s | **220.8 MB/s** |
 
-#### Sun Studio 12/Sun C 5.9 **w/ OpenMP**, 32 threads, `-xO3`: 10,000,000 element array
+**Sun Studio 12/Sun C 5.9 **w/ OpenMP**, 32 threads, `-xO3`: 10,000,000 element array**
 
 | Copy       | Scale      | Add        | **Triad**      |
 |:----------:|:----------:|:----------:|:--------------:|
