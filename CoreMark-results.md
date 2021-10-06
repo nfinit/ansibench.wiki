@@ -47,7 +47,7 @@ HP's second-generation Media Vault network storage appliance, first released in 
 ### Palm Pre Plus
 Announced at CES 2010 and launched on Verizon Wireless on March 2010, the Pre Plus was an updated version of Palm's innovative Pre smartphone with double the RAM (512 MiB) and storage (16 GiB), as well as a new touch-based gesture area rather than the previous home button. Like the Pre, the Pre Plus is designed around Texas Instruments' OMAP3430 multimedia processor featuring an ARM Cortex-A8 core clocked at 500 MHz with independent 16 KiB instruction and data caches as well as a unified 256 KiB second-level cache. All tests are performed under WebOS 1.4.5 with WebOS Internals' *UberKernel* allowing for greater range of clock frequency tweaking, but otherwise no benchmarking-specific configuration.
 
-****GCC 4.2.3: 20,000 iterations, Palm stock speed (500 MHz underclock)****
+****GCC 4.2.3: 20,000 iterations, Palm default profile (500 MHz underclock)****
 | Options           | Iterations/second |
 |:-----------------:|:-----------------:|
 | none              | 285.63            |
@@ -63,7 +63,7 @@ Announced at CES 2010 and launched on Verizon Wireless on March 2010, the Pre Pl
 | `-O2`             | 1211.02           |
 | `-O3`             | **1405.48**       |
 
-****GCC 4.2.3: 40,000 iterations, Palm default profile (1 GHz overclock)****
+****GCC 4.2.3: 40,000 iterations, 1 GHz overclock****
 | Options           | Iterations/second |
 |:-----------------:|:-----------------:|
 | none              | 565.29            |
