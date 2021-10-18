@@ -1,6 +1,8 @@
 This page hosts various results obtained from running the NBench benchmark included in this package.
 
-_Jump to: [Embedded Systems](https://github.com/nfinit/ansibench/wiki/NBench-results#embedded-systems)_
+_Jump to: [Embedded Systems](https://github.com/nfinit/ansibench/wiki/NBench-results#embedded-systems),
+          [Mobile Phones](https://github.com/nfinit/ansibench/wiki/NBench-results#mobile-phones),
+          [Workstations](https://github.com/nfinit/ansibench/wiki/NBench-results#workstations)_
 
 ## Embedded Systems
 ### HP t5700
@@ -77,3 +79,28 @@ The Pre Plus features 512 MiB of 400MT/S LPDDR memory mounted directly on the OM
 | IDEA Encryption          | 547.09         | 15.17     | 4.84     |
 | Neural Net               | 0.63352        | 1.02      | 0.43     |
 | LU Decomposition         | 19.291         | 1.00      | 0.72     |
+
+## Workstations
+### HP VISUALIZE C3000 (9000/785/C3000)
+A mid-range Unix workstation released in 1999, based on HP's indigenous PA-8500 microprocessor with 1 MiB of on-die data cache, 512 KiB of on-die instruction cache and a clock frequency of 400 MHz. The C3000's microprocessor is interfaced to the "Astro" chipset through a 120 MHz Runway+ bus. The particular system tested had 2,560 megabytes of SDRAM, also running at 120 MHz, and was _not_ specifically configured for benchmarking. All tests are performed under HP-UX 11.11 (11i v1).
+
+**GCC 4.2.3, `-O2`**
+*Overall index*
+| Index | Integer | Floating-point | Memory |
+|:-----:|:-------:|:--------------:|:------:|
+| K6    | 1.788   | 4.813          | 2.262  |
+| P90   | 7.925   | 8.678          | *N/A*  |
+
+*Result breakdown*
+| Test                     | Iterations/sec | P90 Index | K6 Index |
+|:------------------------:|:--------------:|:---------:|:--------:|
+| Numeric Sort             | 157.22         | 4.03      | 1.32     |
+| String Sort              | 33.493         | 14.97     | 2.32     |
+| Bitfield Manipulation    | 4.3017e+07     | 7.38      | 1.54     |
+| Floating-Point Emulation | 19.142         | 9.19      | 2.12     |
+| Fourier Coefficients     | 3943.6         | 4.49      | 2.52     |
+| Assignment Algorithm     | 3.2838         | 12.50     | 3.24     |
+| Huffman Compression      | 373.65         | 10.36     | 3.31     |
+| IDEA Encryption          | 242.46         | 3.71      | 1.10     |
+| Neural Net               | 5.9469         | 9.55      | 4.02     |
+| LU Decomposition         | 294.48         | 15.26     | 11.02    |
