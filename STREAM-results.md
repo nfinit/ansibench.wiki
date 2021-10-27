@@ -36,6 +36,15 @@ Because the Kirkwood memory controller's external interface is only 16 bits wide
 |:----------:|:----------:|:----------:|:--------------:|
 | 784.0 MB/s | 184.2 MB/s | 178.6 MB/s | **114.1 MB/s** |
 
+---
+### GL.iNet GL-MT1300 "Beryl"
+
+**GCC 7.4.0, 1 thread, `-O2`: 5,000,000 element array**
+
+| Copy       | Scale      | Add        | **Triad**      |
+|:----------:|:----------:|:----------:|:--------------:|
+| 259.8 MB/s | 79.8 MB/s  | 158 MB/s   | **68.3 MB/s**  |
+
 ## Mobile Phones
 ### Palm Pre Plus
 Announced at CES 2010 and launched on Verizon Wireless on March 2010, the Pre Plus was an updated version of Palm's innovative Pre smartphone with double the RAM (512 MiB) and storage (16 GiB), as well as a new touch-based gesture area rather than the previous home button. Like the original Pre, the Pre Plus is designed around Texas Instruments' OMAP3430 multimedia processor featuring an ARM Cortex-A8 core clocked at 500 MHz with independent 16 KiB instruction and data caches as well as a unified 256 KiB second-level cache. Although the OMAP3430 does contain a VFP floating-point unit within its NEON SIMD coprocessor, this "VFPLite" implementation is not a fully fledged design like that found on most other Cortex-A8s and is significantly slower. 
