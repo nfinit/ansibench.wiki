@@ -67,6 +67,24 @@ With no floating point unit of any kind, the mv5150's Orion processor returns ab
 | `-O3`             | 5.476 MFLOPS      | **3.800 MFLOPS**  |
 | `-O3 -ffast-math` | **5.484 MFLOPS**  | 3.799 MFLOPS      |
 
+### Cobalt Qube 2
+Released in 1999, the Qube 2 is the second generation of Cobalt Networks' innovative series of turnkey network appliances designed to provide small business customers with a simple, graphically-managed solution for self-hosted email, web and file services. The Qube 2's main improvement over its predecessor is its employment of a much faster QED RM5231 microprocessor. A 64-bit MIPS IV implementation derived from the R5000, the RM5231 features larger independent 32 KiB instruction and data caches over its predecessor and a higher clock frequency ceiling, with the Qube 2 using the top-end 250 MHz offering.
+
+The Qube 2 supports up to 256 MiB of EDO memory interfaced to a Galileo GT-64111 Universal System Controller through a 32-bit wide, 66 MT/s bus. The system controller further interfaces to the RM5231 microprocessor through a 32-bit, 66 MHz SysAD bus.
+
+All tests are performed under NetBSD/cobalt 9.2 on a 64 MiB Qube 2 with no specific configuration for benchmarking. CPU performance on this system under NetBSD appears to be extremely erratic when tested, with LINPACK often delivering sub-1 MFLOPS performance on par with that of the significantly older
+[VAXstation 4000 VLC](https://github.com/nfinit/ansibench/wiki/LINPACK-results#dec-vaxstation-4000vlc) during test runs. The results below were obtained through multiple rebuilds and reruns until a reasonable peak result was achieved, with unoptimized single-precision remaining an outlier.
+
+**GCC 7.5.0: 100 x 100 matrices**
+
+| Options           | Single-precision  | Double-precision  |
+|:-----------------:|:-----------------:|:-----------------:|
+| none              | *5.139 MFLOPS*    | 13.147 MFLOPS     |
+| `-O1`             | 32.773 MFLOPS     | 25.697 MFLOPS     |
+| `-O2`             | 38.328 MFLOPS     | 27.245 MFLOPS     |
+| `-O3`             | 41.115 MFLOPS     | 27.725 MFLOPS     |
+| `-Ofast`          | **42.667 MFLOPS** | **28.807 MFLOPS** |
+
 ## Mobile Phones
 ### Palm Pre Plus
 Announced at CES 2010 and launched on Verizon Wireless on March 2010, the Pre Plus was an updated version of Palm's innovative Pre smartphone with double the RAM (512 MiB) and storage (16 GiB), as well as a new touch-based gesture area rather than the previous home button. Like the original Pre, the Pre Plus is designed around Texas Instruments' OMAP3430 multimedia processor featuring an ARM Cortex-A8 core clocked at 500 MHz with independent 16 KiB instruction and data caches as well as a unified 256 KiB second-level cache. Although the OMAP3430 does contain a VFP floating-point unit within its NEON SIMD coprocessor, this "VFPLite" implementation is not a fully fledged design like that found on most other Cortex-A8s and is significantly slower. 
