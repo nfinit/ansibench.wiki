@@ -52,7 +52,7 @@ Because the Kirkwood memory controller's external interface is only 16 bits wide
 
 | Copy       | Scale      | Add        | **Triad**       |
 |:----------:|:----------:|:----------:|:---------------:|
-| 147.4 MB/s | 125.8 MB/s | 132.6 MB/s | ** 118.9 MB/s** |
+| 147.4 MB/s | 125.8 MB/s | 132.6 MB/s | **118.9 MB/s** |
 
 ## Mobile Phones
 ### Palm Pre Plus
