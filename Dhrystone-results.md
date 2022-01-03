@@ -28,6 +28,26 @@ The t5325 is a miniscule low-power thin client unveiled by HP in late 2009, desi
 | `-O3`             | ***1,428,571.4*** | ***813.1*** |
 | `-O3 -ffast-math` | ***1,428,571.4*** | ***813.1*** |
 
+### I-O DATA USL-5P
+
+No data is available for `-O1` due to a compiler bug interfering with register allocation.
+
+**GCC 4.2.1: 10,000,000 loops, without register variables**
+| Options           | Dhrystones/second | VAX MIPS    |
+|:-----------------:|:-----------------:|:-----------:|
+| none              | 158,730.2         | 90.3        |
+| `-O1`             | *N/A*             | *N/A*       |
+| `-O2`             | 277,777.8         | 158.1       |
+| `-O3`             | ***333,333.3***   | ***189.7*** |
+
+**GCC 4.2.1: 10,000,000 loops, with register variables**
+| Options           | Dhrystones/second | VAX MIPS    |
+|:-----------------:|:-----------------:|:-----------:|
+| none              | 169,491.5         | 96.5        |
+| `-O1`             | *N/A*             | *N/A*       |
+| `-O2`             | 285,714.3         | 162.6       |
+| `-O3`             | ***344,827.6***   | ***196.3*** |
+
 ## Workstations
 The mid-range offering of Apple's final generation of PowerPC-based professional systems, the 2.3DC was introduced in October 2005 and was designed around IBM's new dual-core 64-bit PowerPC 970MP processor, which featured two PowerPC 970 cores each with 32 KiB data cache, 64 KiB instruction cache, and a unified 1 MiB secondary cache, all running at a clock frequency of 2.3 GHz. The 970MP is interfaced to an off-chip DDR2 memory controller by a 1.15 GHz, 64-bit data bus composed of two separate 32-bit uni-directional buses. This system is outfitted with 8 GiB of error-correcting DDR2 memory clocked at 266 MHz (with an effective 533 MT/s data rate.)
 
