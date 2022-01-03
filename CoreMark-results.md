@@ -43,6 +43,18 @@ HP's second-generation Media Vault network storage appliance, first released in 
 | `-O2`             | 665.56            |
 | `-O3`             | **775.95**        |
 
+### I-O DATA USL-5P
+
+No data is available for `-O1` due to a compiler bug interfering with register allocation.
+
+**GCC 4.2.1: 20,000 iterations**
+| Options           | Iterations/second |
+|:-----------------:|:-----------------:|
+| none              | 114.31            |
+| `-O1`             | *N/A*             |
+| `-O2`             | 421.41            |
+| `-O3`             | **518.54**        |
+
 ## Mobile Phones
 ### Palm Pre Plus
 Announced at CES 2010 and launched on Verizon Wireless on March 2010, the Pre Plus was an updated version of Palm's innovative Pre smartphone with double the RAM (512 MiB) and storage (16 GiB), as well as a new touch-based gesture area rather than the previous home button. Like the Pre, the Pre Plus is designed around Texas Instruments' OMAP3430 multimedia processor featuring an ARM Cortex-A8 core clocked at 500 MHz with independent 16 KiB instruction and data caches as well as a unified 256 KiB second-level cache. All tests are performed under WebOS 1.4.5 with WebOS Internals' *UberKernel* allowing for greater range of clock frequency tweaking, but otherwise no benchmarking-specific configuration.
