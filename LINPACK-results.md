@@ -85,6 +85,26 @@ All tests are performed under NetBSD/cobalt 9.2 on a 64 MiB Qube 2 with no speci
 | `-O3`             | 41.115 MFLOPS     | 27.725 MFLOPS     |
 | `-Ofast`          | **42.667 MFLOPS** | **28.807 MFLOPS** |
 
+### I-O DATA USL-5P
+
+*Note: `-O1` data unavailable due to a compiler bug causing problems with register allocation*
+
+**GCC 4.2.1: 100 x 100 matrices**
+
+| Options           | Single-precision  | Double-precision  |
+|:-----------------:|:-----------------:|:-----------------:|
+| none              | 10.186 MFLOPS     | 7.538 MFLOPS      |
+| `-O2`             | 49.974 MFLOPS     | **21.955 MFLOPS** |
+| `-O3`             | **52.589 MFLOPS** | 21.743 MFLOPS     |
+
+**GCC 4.2.1: 1000 x 1000 matrices**
+
+| Options           | Single-precision  | Double-precision  |
+|:-----------------:|:-----------------:|:-----------------:|
+| none              | 10.350 MFLOPS     | 7.236 MFLOPS      |
+| `-O2`             | 37.426 MFLOPS     | 17.109 MFLOPS     |
+| `-O3`             | **37.720 MFLOPS** | **17.303 MFLOPS** |
+
 ## Mobile Phones
 ### Palm Pre Plus
 Announced at CES 2010 and launched on Verizon Wireless on March 2010, the Pre Plus was an updated version of Palm's innovative Pre smartphone with double the RAM (512 MiB) and storage (16 GiB), as well as a new touch-based gesture area rather than the previous home button. Like the original Pre, the Pre Plus is designed around Texas Instruments' OMAP3430 multimedia processor featuring an ARM Cortex-A8 core clocked at 500 MHz with independent 16 KiB instruction and data caches as well as a unified 256 KiB second-level cache. Although the OMAP3430 does contain a VFP floating-point unit within its NEON SIMD coprocessor, this "VFPLite" implementation is not a fully fledged design like that found on most other Cortex-A8s and is significantly slower. 
